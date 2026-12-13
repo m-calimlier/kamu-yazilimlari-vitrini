@@ -1524,12 +1524,17 @@
 
     .fan-left {
       z-index: 1;
-      transform: translateX(-85%) rotate(-12deg) scale(0.84);
+      transform: translateX(-100%) rotate(-14deg) scale(0.82);
     }
 
     .fan-right {
       z-index: 2;
-      transform: translateX(-15%) rotate(12deg) scale(0.84);
+      transform: translateX(-25%) rotate(6deg) scale(0.88);
+    }
+
+    .fan-far-right {
+      z-index: 1;
+      transform: translateX(0%) rotate(14deg) scale(0.82);
     }
 
     .fan-center {
@@ -1564,6 +1569,11 @@
     .fan-right:hover,
     .fan-right:focus-visible {
       transform: translateX(-27%) translateY(-26px) rotate(3deg) scale(0.98);
+    }
+
+    .fan-far-right:hover,
+    .fan-far-right:focus-visible {
+      transform: translateX(-10%) translateY(-26px) rotate(3deg) scale(0.98);
     }
 
     .gallery-selection {
@@ -2382,6 +2392,7 @@
       .fan-left { rotate: -1.5deg; }
       .fan-center { rotate: 0deg; width: 100%; }
       .fan-right { rotate: 1.5deg; }
+      .fan-far-right { rotate: 1.5deg; }
 
       .row {
         flex-direction: column;
@@ -2782,7 +2793,7 @@
           <p>Gerçek ekranları inceleyin. Kartlara tıklayarak veya aşağıdaki sekmelerden ihtiyacınıza uygun programı yakından tanıyın.</p>
         </div>
 
-        <!-- 3'lü Yelpaze Ekran Galerisi -->
+        <!-- Program ekranları yelpazesi -->
         <div class="fan-gallery" aria-label="Gerçek program ekranları">
           <button type="button" class="fan-card fan-left" data-program="0" aria-pressed="false">
             <span class="fan-card-bar">
@@ -2859,6 +2870,20 @@
                 <b>DoğruTemin</b>
               </span>
               <span class="fan-version-tag" data-ver-badge="2">v4.5.0</span>
+            </span>
+          </button>
+          <button type="button" class="fan-card fan-far-right" data-program="3" aria-pressed="false">
+            <span class="fan-card-bar">
+              <i></i><i></i><i></i>
+              <span>TEHYS — Hakediş Oluştur</span>
+              <span class="fan-zoom-pill" data-open-lightbox="3">Büyüt ⤢</span>
+            </span>
+            <span class="fan-card-screen">
+              <img src="tehys-gercek.png" data-program-key="tehys" data-file="tehys-gercek.png" data-compact="1" width="1907" height="1023" alt="TEHYS Hakediş Oluştur ekranı">
+            </span>
+            <span class="fan-card-caption">
+              <span class="fan-card-meta"><span>04 / TAŞIMALI EĞİTİM HAKEDİŞ</span><b>TEHYS</b></span>
+              <span class="fan-version-tag" data-ver-badge="3">v0.1.6+setup.1</span>
             </span>
           </button>
         </div>
@@ -3222,7 +3247,7 @@
         image: 'dogrufatura-gercek.png',
         fallbackKey: 'dogrufatura',
         description: 'Fatura ve kurum bilgilerini kaydedin, KDV matrahı ve damga vergisi hesabını aynı ekranda tek fatura türüne kilitli ödeme listeleriyle takip edin.',
-        features: ['Canlı KDV & Damga Vergisi', 'Tek Fatura Türü Kilidi', 'Kurum Hizmet No Hafızası']
+        features: ['Okullara yönelik', 'Canlı KDV & Damga Vergisi', 'Kurum Hizmet No Hafızası']
       },
       {
         name: 'Ek Ders Hakediş Sistemi (EDHS)',
@@ -3232,7 +3257,7 @@
         image: 'ek-ders-gercek.png',
         fallbackKey: 'edhs',
         description: 'Ücretli öğretmen ve usta öğreticilerin bilgilerini, dönem sabitlerini ve aylık ders girişlerini tek ekrandan yönetin; kişisel bordro ve çıktıları hazırlayın.',
-        features: ['Temel Eğitim & DYK Modülleri', 'SGK Meslek Kodu & IBAN Kaydı', 'Anlık Önizleme & Kişisel Bordro']
+        features: ['Millî eğitim müdürlüklerine yönelik', 'Temel Eğitim & DYK Modülleri', 'Anlık Önizleme & Kişisel Bordro']
       },
       {
         name: 'DoğruTemin',
@@ -3242,7 +3267,17 @@
         image: 'dogrutemin-gercek.png',
         fallbackKey: 'dogrutemin',
         description: 'Mal ve hizmet kalemlerini, firma tekliflerini, onay belgelerini ve harcama tutanaklarını doğrudan temin sürecine uygun olarak bir arada yönetin.',
-        features: ['Yaklaşık Maliyet & Teklif Kıyaslama', 'Onay & Harcama Belgesi Takibi', 'Resmî Piyasa Araştırma Çıktıları']
+        features: ['Okullara yönelik', 'Yaklaşık Maliyet & Teklif Kıyaslama', 'Resmî Piyasa Araştırma Çıktıları']
+      },
+      {
+        name: 'Taşımalı Eğitim Hakediş Yönetim Sistemi (TEHYS)',
+        version: 'v0.1.6+setup.1',
+        repo: 'TEHYS',
+        url: 'https://github.com/m-calimlier/TEHYS/releases/tag/v0.1.6%2Bsetup.1',
+        image: 'tehys-gercek.png',
+        fallbackKey: 'tehys',
+        description: 'Millî eğitim müdürlükleri için taşımalı eğitim hakediş hesaplama, icmal ve raporlama masaüstü programı. Yazılım ekibi: Murat ÇALIMLIER ve Aşkın KESKİNBALTA.',
+        features: ['Millî eğitim müdürlüklerine yönelik', 'Hakediş ve icmal işlemleri', 'Yazılım ekibi: Murat ÇALIMLIER ve Aşkın KESKİNBALTA']
       },
       {
         name: 'Görev Yollukları',
@@ -3832,7 +3867,7 @@
     const lbNextBtn = document.querySelector('#lb-next');
     const lbCloseBtn = document.querySelector('#lb-close');
 
-    const visualPrograms = [0, 1, 2];
+    const visualPrograms = [0, 1, 2, 3];
     let currentLightboxIndex = 1;
     let lastFocusedElement = null;
 
