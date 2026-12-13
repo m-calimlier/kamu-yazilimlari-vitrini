@@ -1,45 +1,4216 @@
-<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Murat Çalımlıer | Masaüstü programları</title>
-<style>
-*{box-sizing:border-box}html{scroll-behavior:smooth;color-scheme:dark}body{margin:0;background:#081320;color:#f8f5ef;font:17px/1.55 'Segoe UI',sans-serif}main,header,footer{max-width:1350px;margin:auto;padding:28px 6vw}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:18px}header{border-bottom:1px solid #31404e}strong{letter-spacing:.05em}a,button{color:inherit}a{text-decoration:none}nav{gap:25px}section{padding:55px 0;border-bottom:1px solid #37434d}.gold,small,figcaption{color:#efbf62}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.04;margin:18px 0}h1{font-size:clamp(52px,7vw,104px);letter-spacing:-.055em}h2{font-size:clamp(36px,4vw,64px)}p{color:#c2ccd7;max-width:44ch}.hero{display:grid;grid-template-columns:.85fr 1.25fr;gap:5vw;align-items:center;min-height:540px}figure{margin:0;padding:30px 18px;background:radial-gradient(ellipse at center,#38424a,#101e30 72%);border:1px solid #3f4c57;border-radius:7px}img{display:block;max-width:100%;max-height:350px;margin:auto;object-fit:contain;box-shadow:0 18px 40px #03081099}figcaption{margin:0 auto;width:85%;padding-top:27px;font-size:15px}figcaption:before{content:'↖';font-size:26px;margin-right:10px}button,.cta{display:inline-block;background:#f4c969;color:#111b26;border:0;padding:12px 18px;border-radius:4px;font:inherit;cursor:pointer}.tabs{display:flex;gap:10px;flex-wrap:wrap}.tabs button{background:#162638;color:white;border:1px solid #3c4c5c}.tabs button[aria-pressed=true]{border-color:#e8bb64;color:#f4cb78}.row{padding:15px 0;border-bottom:1px solid #293647}.row span{color:#bdc8d2}footer{color:#eabf68;font-size:15px}@media(max-width:800px){.hero{grid-template-columns:1fr;gap:25px}nav a:first-child{display:none}section{padding:35px 0}header{font-size:15px}}
-</style><style>
-nav a:first-child{display:inline}nav a[aria-current]{color:#ffd377}header{padding-block:19px}header strong{font-family:Georgia,serif}.intro{position:relative;isolation:isolate;overflow:hidden;max-width:1550px;margin:auto;min-height:72vh;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;padding:clamp(34px,6vw,100px);gap:5vw;background:radial-gradient(ellipse at 85% 45%,#293e50,transparent 50%),linear-gradient(115deg,#091421,#122436)}.intro h1{font-size:clamp(54px,6.8vw,108px);margin:22px 0;line-height:1.02}.intro em{display:block;color:#ffcf70}.intro p{max-width:52ch;margin:22px 0 32px}.intro small{letter-spacing:.14em;font-weight:650}.paper{position:relative;transform:rotate(3deg);background:linear-gradient(135deg,#faf1db,#dbc99d);color:#243345;padding:clamp(22px,3vw,48px);box-shadow:9px 10px 0 -2px #988568,20px 25px 65px #030a13aa;border-top:7px solid #c39845}.paper strong{display:block;font:italic clamp(27px,3.2vw,49px) Georgia,serif;margin:12px 0 30px}.paper span{display:block;border-top:1px solid #998e75;padding:12px 0}.paper small{color:#49515a}.purpose{max-width:900px;margin:auto;padding:44px 6vw}.purpose h2{font-size:clamp(32px,4vw,52px)}.purpose p{max-width:70ch}[hidden]{display:none!important}@media(max-width:720px){.intro{grid-template-columns:1fr}.paper{margin:10px 8px 18px}.paper strong{margin-bottom:14px}header{flex-wrap:wrap}nav{gap:16px}}
-</style><link rel="stylesheet" href="vitrin.css?v=13"><header class="site-header"><a class="brand" href="#anasayfa" aria-label="Murat ÇALIMLIER — Ana sayfa"><svg class="signature-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 4 32 16 24 32H16L8 16 20 4Z" fill="currentColor" fill-opacity=".06"/><path d="M20 4 32 16 24 32H16L8 16 20 4Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M20 5V17m0 6v9" stroke="currentColor" stroke-width="1.3"/><circle cx="20" cy="20" r="3" stroke="currentColor" stroke-width="1.3"/><path d="M15 36h10" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg><span class="brand-copy"><strong>Murat <span>ÇALIMLIER</span></strong><span>MASAÜSTÜ YAZILIM ATÖLYESİ</span></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>Menü</button><nav id="primary-navigation" aria-label="Ana menü"><a href="#anasayfa">Ana sayfa</a><a href="#urunler">Programlar</a><a href="#hakkinda">Hakkında</a><a class="download-link" href="#indir"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 15v5h14v-5"/></svg>İndirmeler</a><span class="nav-divider" aria-hidden="true"></span><a class="contact-link" href="https://wa.me/905537843860" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp üzerinden iletişim — yeni sekmede açılır"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-2 2 1.8-6A8.5 8.5 0 1 1 21 11.5Z"/><path d="M7 10h10M7 14h6"/></svg>İletişim<span aria-hidden="true">↗</span></a></nav></header><div id="home"><section class="intro"><article><small>MİLLÎ EĞİTİM İÇİN MASAÜSTÜ YAZILIMLARI</small><h1>Evraka daha az,<em>eğitime daha çok zaman.</em></h1><p>Ek ders ödemeleri, faturalar ve görev yollukları okulda her ay yeniden masaya gelir. Bu işler için geliştirilen programlarla tutarları takip edin, hesapları tamamlayın ve cetvellerinizi hazırlayın.</p><a class="cta" href="#urunler">Ürünleri keşfet</a></article><div class="bridge" aria-hidden="true"><i></i><i></i><i></i></div>
-<div class="showcase real-showcase" aria-label="Ek Ders Hakediş Sistemi (EDHS) gerçek program ekranı">
-<div class="windowbar"><span class="mark" aria-hidden="true">▦</span><span>Ek Ders Hakediş Sistemi (EDHS)</span><span class="previewlabel">Gerçek program ekranı</span></div>
-<img class="real-program-screen" src="ek-ders-gercek.png" width="1920" height="1080" alt="Ek Ders Hakediş Sistemi (EDHS): öğretmen bilgileri ve aylık ders bilgilerinin girildiği gerçek uygulama ekranı" fetchpriority="high">
-</div></section><section class="purpose" id="hakkinda"><h2>Bir cetvelin arkasında pek çok işlem var.</h2><p>Bir öğretmenin ek ders hakedişini kontrol ederken ödenek ve SGK tutarlarını birlikte görmek gerekir. Bir görev dönüşünde ise yolculuk bilgilerini hesaplayıp PDF cetveline aktarmak gerekir. Programlar, bu adımları işi yapan kişinin çalışma sırasına göre bir araya getirir.</p></section></div><main hidden><section id="urunler" class="products-gallery"><div class="gallery-heading"><small>OKULLARIN İŞİNİ KOLAYLAŞTIRAN YAZILIMLAR</small><h1>Her işin arkasında,<br><em>doğru bir program.</em></h1><p>Gerçek ekranları inceleyin. İhtiyacınıza uygun programı yakından tanıyın.</p></div><div class="fan-gallery" aria-label="Gerçek program ekranları">
-<button type="button" class="fan-card fan-left" data-program="0" aria-pressed="false"><span class="fan-card-bar"><i></i><i></i><i></i><span>DoğruFatura</span></span><img src="dogrufatura-gercek.png" width="1906" height="1026" alt="DoğruFatura gerçek fatura girişi ekranı"><span class="fan-card-caption"><span>01 / FATURA İŞLEMLERİ</span><b>DoğruFatura</b></span></button>
-<button type="button" class="fan-card fan-center is-selected" data-program="1" aria-pressed="true"><span class="fan-card-bar"><i></i><i></i><i></i><span>Ek Ders Hakediş Sistemi (EDHS)</span></span><img src="ek-ders-gercek.png" width="1920" height="1080" alt="Ek Ders Hakediş Sistemi gerçek veri girişi ekranı"><span class="fan-card-caption"><span>02 / EK DERS VE HAKEDİŞ</span><b>Ek Ders Hakediş Sistemi (EDHS)</b></span></button>
-<button type="button" class="fan-card fan-right" data-program="2" aria-pressed="false"><span class="fan-card-bar"><i></i><i></i><i></i><span>DoğruTemin</span></span><img src="dogrutemin-gercek.png" width="3840" height="2160" alt="DoğruTemin gerçek mal ve hizmet bilgisi ekranı"><span class="fan-card-caption"><span>03 / DOĞRUDAN TEMİN</span><b>DoğruTemin</b></span></button></div><div class="gallery-selection"><span class="selection-label">PROGRAMI YAKINDAN TANIYIN</span><div class="tabs" aria-label="Program seçimi"></div><div class="selected-summary" aria-live="polite"><h2 id="product"></h2><p id="desc"></p><a class="cta" id="download-cta" href="#indir">İndirme bilgileri <span aria-hidden="true">↗</span></a></div></div></section><section id="indir"><h2>Programları indirin</h2><p>Windows için kararlı sürümleri GitHub üzerinden indirin.</p><div id="rows"></div></section></main><footer>Created by Murat ÇALIMLIER</footer>
-<script>
-const programs=[
- ['DoğruFatura','Fatura ve kurum bilgilerini kaydedin, vergi hesabını aynı ekranda takip edin.','https://github.com/m-calimlier/DogruFatura/releases/tag/v1.2.1'],
- ['Ek Ders Hakediş Sistemi (EDHS)','Öğretmen bilgilerini ve aylık ders girişlerini tek ekrandan yönetin.','https://github.com/m-calimlier/Ek-Ders-Hakedis-Sistemi/releases/tag/v1.0.20'],
- ['DoğruTemin','Mal ve hizmet kalemlerini, firma tekliflerini ve alım belgelerini bir arada yönetin.','https://github.com/m-calimlier/DogruTemin/releases/tag/v4.5.0'],
- ['Görev Yollukları','Geçici ve sürekli görev yolluğunu hesaplayın, sonucu PDF cetveli olarak alın.',null]
-];
-const tabs=document.querySelector('.tabs');
-function select(i){const [name,description,url]=programs[i];document.querySelector('#product').textContent=name;document.querySelector('#desc').textContent=description;const cta=document.querySelector('#download-cta');cta.href=url||'#indir';cta.target=url?'_blank':'';cta.rel=url?'noopener noreferrer':'';cta.firstChild.textContent=url?'GitHub sürümünü indir ':'İndirme bilgileri ';Array.from(tabs.children).forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)));document.querySelectorAll('.fan-card').forEach(card=>{const selected=Number(card.dataset.program)===i;card.classList.toggle('is-selected',selected);card.setAttribute('aria-pressed',String(selected));});}
-programs.forEach(([name,,url],i)=>{const button=document.createElement('button');button.type='button';button.textContent=name;button.addEventListener('click',()=>select(i));tabs.append(button);const row=document.createElement('div');row.className='row';const label=document.createElement('b');label.textContent=name;row.append(label);if(url){const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noopener noreferrer';link.textContent='GitHub’da indir ↗';row.append(link)}else{const note=document.createElement('span');note.textContent='Sürüm yakında';row.append(note)}document.querySelector('#rows').append(row);});
-document.querySelectorAll('.fan-card').forEach(card=>card.addEventListener('click',()=>select(Number(card.dataset.program))));select(1);
-const menuToggle=document.querySelector('.menu-toggle');
-const siteHeader=document.querySelector('.site-header');
-function closeMenu(){siteHeader.classList.remove('menu-open');menuToggle.setAttribute('aria-expanded','false');}
-menuToggle.addEventListener('click',()=>{const open=siteHeader.classList.toggle('menu-open');menuToggle.setAttribute('aria-expanded',String(open));});
-document.addEventListener('keydown',event=>{if(event.key==='Escape'&&siteHeader.classList.contains('menu-open')){closeMenu();menuToggle.focus();}});
-document.addEventListener('click',event=>{if(!siteHeader.contains(event.target))closeMenu();});
-document.querySelectorAll('#primary-navigation a').forEach(link=>link.addEventListener('click',closeMenu));
-function route(){
- const page=['#urunler','#programlar','#indir','#hakkinda'].includes(location.hash)?location.hash:'#anasayfa';
- const home=page==='#anasayfa'||page==='#hakkinda';
- document.querySelector('#home').hidden=!home;
- document.querySelector('main').hidden=home;
- document.querySelectorAll('#primary-navigation a').forEach(a=>{if(a.hash===page||(page==='#programlar'&&a.hash==='#urunler'))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
- if(page==='#indir'||page==='#hakkinda')document.querySelector(page).scrollIntoView();else window.scrollTo(0,0);
- closeMenu();
-}
-window.addEventListener('hashchange',route);route();
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Murat ÇALIMLIER | Masaüstü Yazılım Atölyesi — Kamu Yazılımları Vitrini</title>
+  <meta name="description" content="Murat ÇALIMLIER tarafından il/ilçe millî eğitim müdürlükleri ve okullardaki personelin işlerini kolaylaştırmak için geliştirilen masaüstü programlarının tanıtım vitrini.">
 
-// Refresh an open preview when a new published revision is available.
-const original=document.documentElement.outerHTML;let initialSource;async function check(){try{const r=await fetch(location.pathname,{cache:'no-store'});if(!r.ok)return;const html=await r.text();if(initialSource&&html!==initialSource){location.reload();return}initialSource=html}catch{}}check();setInterval(check,1000)
-</script></html>
+  <!-- WhatsApp / Open Graph & Sosyal Paylaşım Kartı Meta Etiketleri -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Murat ÇALIMLIER | Masaüstü Yazılım Atölyesi">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Murat ÇALIMLIER | Millî Eğitim Masaüstü Yazılımları">
+  <meta property="og:description" content="Ek ders hakedişleri, fatura damga vergisi hesapları ve doğrudan temin süreçleri için geliştirilen hızlı, çevrimdışı Windows masaüstü yazılımları.">
+  <meta property="og:url" content="https://kamu-yazilimlari-vitrini.vercel.app/">
+  <meta property="og:image" content="https://kamu-yazilimlari-vitrini.vercel.app/arma.jpg">
+  <meta property="og:image:alt" content="Murat ÇALIMLIER — Masaüstü Yazılım Atölyesi Altın Arması">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Murat ÇALIMLIER | Millî Eğitim Masaüstü Yazılımları">
+  <meta name="twitter:description" content="Evraka daha az, eğitime daha çok zaman. EDHS, DoğruFatura ve DoğruTemin masaüstü yazılımları.">
+  <meta name="twitter:image" content="https://kamu-yazilimlari-vitrini.vercel.app/arma.jpg">
+  <meta name="theme-color" content="#081320">
+
+  <!-- Özel Altın MÇ Mührü Tarayıcı Sekmesi İkonu (Favicon) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ffe6a3'/%3E%3Cstop offset='50%25' stop-color='%23d8b05c'/%3E%3Cstop offset='100%25' stop-color='%2399722c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='30' fill='%23081320' stroke='url(%23g)' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='25' fill='none' stroke='url(%23g)' stroke-width='1' stroke-opacity='0.75'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='url(%23g)' font-family='Georgia,serif' font-weight='700' font-size='21' letter-spacing='-1'%3EM%C3%87%3C/text%3E%3Cpath d='M32 43l3 5-3 6-3-6z' fill='url(%23g)'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23081320'/%3E%3Ccircle cx='32' cy='32' r='27' fill='none' stroke='%23e8c683' stroke-width='2.5'/%3E%3Ctext x='32' y='39' text-anchor='middle' fill='%23ffd27a' font-family='Georgia,serif' font-weight='700' font-size='22'%3EM%C3%87%3C/text%3E%3C/svg%3E">
+
+  <!-- Kurumsal & Mimari Tipografi (Google Fonts + Yerel Sistem Yedekleri) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       1. TASARIM SİSTEMİ DEĞİŞKENLERİ & TEMEL RESET
+       ========================================================================== */
+    :root {
+      --bg-navy: #081320;
+      --bg-deep: #060e18;
+      --bg-surface: #0f1f34;
+      --bg-glass: rgba(8, 19, 32, 0.84);
+      --gold-bright: #ffd27a;
+      --gold-champagne: #e8c683;
+      --gold-antique: #c99d47;
+      --text-primary: #f7f3eb;
+      --text-secondary: #c2cedd;
+      --text-muted: #8fa2ba;
+      --border-subtle: rgba(186, 203, 224, 0.16);
+      --border-gold: rgba(232, 198, 131, 0.34);
+      --border-gold-strong: rgba(255, 210, 122, 0.65);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --font-crest: 'Cinzel', Georgia, 'Times New Roman', serif;
+      --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+      --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      color-scheme: dark;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 18% 8%, rgba(26, 48, 80, 0.55), transparent 46%),
+        radial-gradient(circle at 82% 24%, rgba(201, 157, 71, 0.08), transparent 42%),
+        var(--bg-navy);
+      color: var(--text-primary);
+      font: 400 16px/1.6 var(--font-sans);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    .mono-num {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    /* ==========================================================================
+       2. SAYFA KAYDIRMA İLERLEME ÇUBUĞU, ARKA PLAN TUVALİ & YÜZEN PUSULA
+       ========================================================================== */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 2.5px;
+      z-index: 95;
+      background: linear-gradient(90deg, var(--gold-antique), var(--gold-bright), var(--gold-champagne));
+      box-shadow: 0 0 14px rgba(255, 210, 122, 0.72);
+      transform-origin: 0 50%;
+      transform: scaleX(0);
+      pointer-events: none;
+    }
+
+    #ambient-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.74;
+    }
+
+    /* Alt Orta Yüzen Cam Bölüm Pusulası */
+    .section-compass {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 55;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px;
+      border-radius: 999px;
+      background: rgba(8, 19, 32, 0.84);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(232, 198, 131, 0.34);
+      box-shadow: 0 14px 38px rgba(2, 6, 14, 0.72), inset 0 1px 0 rgba(255, 240, 194, 0.12);
+    }
+
+    .compass-glider {
+      position: absolute;
+      top: 5px;
+      bottom: 5px;
+      left: 5px;
+      width: 84px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(255, 224, 148, 0.24), rgba(201, 157, 71, 0.14));
+      border: 1px solid rgba(255, 210, 122, 0.65);
+      box-shadow: 0 0 16px rgba(255, 210, 122, 0.24);
+      transition: transform 0.38s var(--ease-spring), width 0.38s var(--ease-spring);
+      pointer-events: none;
+    }
+
+    .compass-link {
+      position: relative;
+      z-index: 1;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #b8c6d8;
+      white-space: nowrap;
+      transition: color 0.22s ease;
+    }
+
+    .compass-link:hover {
+      color: #fff2d4;
+    }
+
+    .compass-link.is-active {
+      color: var(--gold-bright);
+    }
+
+    .site-header, main, footer {
+      position: relative;
+      z-index: 3;
+    }
+
+    /* ==========================================================================
+       3. ÜST BANT (STICKY GLASSMORPHIC MASTHEAD & MÇ ARMASI)
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      min-height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 10px max(4%, calc((100% - 1340px) / 2));
+      background: var(--bg-glass);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(232, 198, 131, 0.24);
+      box-shadow: 0 12px 38px rgba(2, 6, 14, 0.48);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 13px;
+      flex-shrink: 0;
+      padding: 2px 0;
+    }
+
+    .header-crest-wrap {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      position: relative;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 0 18px rgba(232, 198, 131, 0.25);
+      transition: transform 0.45s var(--ease-spring), box-shadow 0.35s ease;
+    }
+
+    .brand:hover .header-crest-wrap {
+      transform: scale(1.07) rotate(4deg);
+      box-shadow: 0 0 26px rgba(255, 210, 122, 0.45);
+    }
+
+    .header-crest-wrap img,
+    .header-crest-wrap svg {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .brand-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand-copy strong,
+    .brand-copy strong > span {
+      font-family: var(--font-crest);
+      font-size: 18.5px;
+      font-weight: 700;
+      line-height: 1.15;
+      letter-spacing: 0.04em;
+      color: #f6ecd7;
+      white-space: nowrap;
+    }
+
+    .brand-copy strong > span {
+      color: var(--gold-champagne);
+      margin-left: 3px;
+    }
+
+    .brand-sub {
+      font-size: 9.5px;
+      letter-spacing: 0.22em;
+      color: #bda371;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .site-header nav {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 13.5px;
+      font-weight: 500;
+    }
+
+    .site-header nav a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 38px;
+      padding: 7px 11px;
+      border-radius: var(--radius-sm);
+      color: #c2cedd;
+      white-space: nowrap;
+      transition: color 0.2s ease, background 0.2s ease;
+    }
+
+    .site-header nav a:hover {
+      color: #fff4d8;
+      background: rgba(255, 255, 255, 0.055);
+    }
+
+    .site-header nav a[aria-current="page"]:not(.contact-link) {
+      color: var(--gold-bright);
+      background: rgba(232, 198, 131, 0.1);
+      box-shadow: inset 0 -2px 0 var(--gold-champagne);
+    }
+
+    .nav-divider {
+      width: 1px;
+      height: 22px;
+      background: rgba(255, 255, 255, 0.16);
+      margin: 0 7px;
+    }
+
+    .site-header nav .contact-link {
+      padding: 8px 16px;
+      border: 1px solid #efd085;
+      background: linear-gradient(130deg, #ffe094, #c99d47);
+      color: #0b1626;
+      font-weight: 700;
+      box-shadow: 0 4px 18px rgba(232, 198, 131, 0.24);
+      transition: transform 0.22s var(--ease-spring), box-shadow 0.22s ease, background 0.22s ease;
+    }
+
+    .site-header nav .contact-link:hover {
+      background: linear-gradient(130deg, #ffebb3, #deb157);
+      color: #060e1a;
+      box-shadow: 0 8px 26px rgba(255, 210, 122, 0.38);
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      gap: 7px;
+      min-height: 38px;
+      padding: 7px 11px;
+      border: 1px solid #3c4b62;
+      border-radius: var(--radius-sm);
+      background: #132136;
+      color: #ecd8ae;
+      font-size: 13px;
+    }
+
+    /* ==========================================================================
+       4. HERO BÖLÜMÜ, ANITSAL ALTIN ARMA & 3B SHOWCASE
+       ========================================================================== */
+    .intro {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      text-align: center;
+      padding: clamp(42px, 6vw, 82px) 4.5vw 60px;
+      background: radial-gradient(ellipse at 50% 58%, rgba(35, 60, 94, 0.56) 0%, transparent 64%);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .intro-inner {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .hero-medallion-stage {
+      perspective: 900px;
+      width: clamp(118px, 12.5vw, 148px);
+      height: clamp(118px, 12.5vw, 148px);
+      margin: 0 auto 24px;
+    }
+
+    .hero-medallion {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      position: relative;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background: radial-gradient(circle, rgba(232, 198, 131, 0.18), transparent 72%);
+      box-shadow:
+        0 20px 48px rgba(2, 6, 14, 0.82),
+        0 0 38px rgba(232, 198, 131, 0.26);
+      transform-style: preserve-3d;
+      transition: transform 0.28s var(--ease-spring), box-shadow 0.35s ease;
+      cursor: pointer;
+    }
+
+    .hero-medallion::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: linear-gradient(
+        115deg,
+        transparent 28%,
+        rgba(255, 245, 214, 0.38) 48%,
+        rgba(255, 210, 122, 0.14) 54%,
+        transparent 72%
+      );
+      transform: translateX(-130%) rotate(12deg);
+      animation: medallionSheen 6.5s ease-in-out infinite;
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    @keyframes medallionSheen {
+      0%, 45% { transform: translateX(-140%) rotate(12deg); }
+      72%, 100% { transform: translateX(140%) rotate(12deg); }
+    }
+
+    .hero-medallion:hover {
+      box-shadow:
+        0 24px 56px rgba(2, 6, 14, 0.9),
+        0 0 46px rgba(255, 210, 122, 0.42);
+    }
+
+    .hero-medallion img,
+    .hero-medallion svg {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 6px 15px;
+      border-radius: 999px;
+      background: rgba(232, 198, 131, 0.09);
+      border: 1px solid rgba(232, 198, 131, 0.28);
+      color: var(--gold-champagne);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold-bright);
+      box-shadow: 0 0 10px var(--gold-bright);
+    }
+
+    .intro h1 {
+      font: 700 clamp(38px, 5.8vw, 78px)/1.06 var(--font-sans);
+      letter-spacing: -0.042em;
+      margin: 20px auto 18px;
+      color: var(--text-primary);
+    }
+
+    .intro h1 em {
+      display: block;
+      font-family: var(--font-display);
+      font-style: italic;
+      font-weight: 600;
+      font-size: 1.12em;
+      letter-spacing: -0.02em;
+      color: var(--gold-bright);
+      text-shadow: 0 10px 38px rgba(255, 210, 122, 0.22);
+    }
+
+    .intro-lead {
+      max-width: 64ch;
+      margin: 0 auto 28px;
+      color: var(--text-secondary);
+      font-size: clamp(16px, 1.25vw, 18px);
+      line-height: 1.68;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 24px;
+      border-radius: 9px;
+      border: 1px solid #efd085;
+      background: linear-gradient(135deg, #ffe094, #c99d47);
+      color: #0b1626;
+      font-weight: 700;
+      font-size: 15px;
+      box-shadow: 0 8px 26px rgba(201, 157, 71, 0.28);
+      transition: transform 0.22s var(--ease-spring), box-shadow 0.22s ease, background 0.22s ease;
+    }
+
+    .cta:hover {
+      background: linear-gradient(135deg, #ffebb3, #deb157);
+      box-shadow: 0 14px 34px rgba(255, 210, 122, 0.38);
+    }
+
+    .cta-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 21px;
+      border-radius: 9px;
+      border: 1px solid rgba(195, 206, 220, 0.28);
+      background: rgba(17, 34, 56, 0.8);
+      color: #eaf0f8;
+      font-weight: 600;
+      font-size: 15px;
+      transition: border-color 0.2s ease, background 0.2s ease, transform 0.22s var(--ease-spring);
+    }
+
+    .cta-secondary:hover {
+      border-color: var(--border-gold-strong);
+      background: rgba(23, 45, 73, 0.95);
+      color: var(--gold-bright);
+    }
+
+    .hero-badges {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+      margin-bottom: 10px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 13px;
+      color: #bcc9da;
+      padding: 5px 13px;
+      border-radius: 7px;
+      background: rgba(255, 255, 255, 0.038);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    .hero-badge svg {
+      color: var(--gold-bright);
+      flex-shrink: 0;
+    }
+
+    /* Altın Akış Köprüsü */
+    .bridge {
+      height: clamp(50px, 5.5vw, 80px);
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+    }
+
+    .bridge i {
+      width: min(28vw, 320px);
+      height: 100%;
+      border: 1px solid rgba(197, 157, 78, 0.36);
+      border-top: 0;
+      border-left: 0;
+      border-radius: 0 0 90% 0;
+      position: absolute;
+      right: 50%;
+      overflow: hidden;
+    }
+
+    .bridge i:last-child {
+      right: auto;
+      left: 50%;
+      transform: scaleX(-1);
+    }
+
+    .bridge i:nth-child(2) {
+      width: 1px;
+      border: none;
+      background: rgba(197, 157, 78, 0.36);
+    }
+
+    .bridge i::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 40%, #ffd27a 98%, transparent);
+      animation: energyFlow 3.1s ease-in-out infinite;
+    }
+
+    .bridge i:not(:nth-child(2))::after {
+      border-radius: inherit;
+      background: none;
+      border-bottom: 2px solid #ffd27a;
+    }
+
+    @keyframes energyFlow {
+      0% { clip-path: inset(0 100% 0 0); opacity: 0; }
+      50% { opacity: 1; }
+      100% { clip-path: inset(0 0 0 0); opacity: 0; }
+    }
+
+    /* 3B Tilt & Specular Glow Showcase Penceresi */
+    .showcase-perspective {
+      perspective: 1700px;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    @property --beam-angle {
+      syntax: '<angle>';
+      initial-value: 0deg;
+      inherits: false;
+    }
+
+    @keyframes perimeterBeam {
+      to { --beam-angle: 360deg; }
+    }
+
+    .real-showcase {
+      --mx: 50%;
+      --my: 50%;
+      position: relative;
+      text-align: left;
+      border: 1px solid rgba(114, 134, 164, 0.45);
+      border-top-color: rgba(255, 210, 122, 0.74);
+      border-radius: var(--radius-lg);
+      background: #0b1627;
+      box-shadow:
+        0 36px 90px rgba(2, 5, 12, 0.88),
+        0 0 0 1px rgba(232, 198, 131, 0.08);
+      overflow: hidden;
+      transform-style: preserve-3d;
+      transition: transform 0.35s var(--ease-spring), box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+
+    .real-showcase::before,
+    .fan-card.is-selected::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1.5px;
+      background: conic-gradient(
+        from var(--beam-angle),
+        transparent 0deg,
+        transparent 255deg,
+        rgba(232, 198, 131, 0.35) 295deg,
+        #ffe7a8 330deg,
+        rgba(232, 198, 131, 0.25) 352deg,
+        transparent 360deg
+      );
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      animation: perimeterBeam 6.5s linear infinite;
+      pointer-events: none;
+      z-index: 6;
+    }
+
+    .real-showcase::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(
+        650px circle at var(--mx) var(--my),
+        rgba(255, 210, 122, 0.14),
+        transparent 55%
+      );
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      z-index: 4;
+    }
+
+    .real-showcase:hover::after {
+      opacity: 1;
+    }
+
+    .real-showcase:hover {
+      border-color: rgba(255, 210, 122, 0.65);
+      box-shadow:
+        0 42px 100px rgba(2, 5, 12, 0.92),
+        0 0 40px rgba(232, 198, 131, 0.15);
+    }
+
+    .windowbar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 18px;
+      background: linear-gradient(90deg, #16253c, #0f1b2e);
+      border-bottom: 1px solid rgba(76, 95, 124, 0.45);
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .window-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-right: 4px;
+    }
+
+    .window-dots span {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #4e607a;
+    }
+
+    .window-dots span:first-child {
+      background: var(--gold-bright);
+    }
+
+    .mark {
+      color: var(--gold-bright);
+    }
+
+    .window-actions {
+      margin-left: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .previewlabel {
+      font-size: 12px;
+      color: #a9b8cb;
+      font-weight: 400;
+    }
+
+    .inspect-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 6px;
+      border: 1px solid rgba(232, 198, 131, 0.38);
+      background: rgba(232, 198, 131, 0.11);
+      color: var(--gold-bright);
+      font-size: 12px;
+      font-weight: 600;
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .inspect-trigger:hover {
+      background: rgba(232, 198, 131, 0.22);
+      border-color: var(--gold-bright);
+    }
+
+    .screen-frame {
+      position: relative;
+      cursor: zoom-in;
+      background: #081221;
+      overflow: hidden;
+    }
+
+    .real-program-screen {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    /* ==========================================================================
+       GERÇEKÇİ MASAÜSTÜ PROGRAM ARAYÜZÜ REPLİKASI (TIER 3 YEDEK GÖRÜNÜM)
+       ========================================================================== */
+    .mock-desktop-shell {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #07111e;
+      color: #e9eff7;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      display: grid;
+      grid-template-columns: 185px 1fr;
+      overflow: hidden;
+      text-align: left;
+      user-select: none;
+      font-size: clamp(9px, 0.82vw, 12px);
+    }
+
+    .mock-desktop-shell.is-compact {
+      font-size: clamp(7px, 0.56vw, 9.5px);
+      grid-template-columns: 132px 1fr;
+    }
+
+    .mock-sidebar {
+      background: #091424;
+      border-right: 1px solid #1d2e47;
+      padding: 10px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mock-app-brand {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 4px 6px 10px;
+      border-bottom: 1px solid #1a2a42;
+      margin-bottom: 4px;
+    }
+
+    .mock-app-badge {
+      width: 22px;
+      height: 22px;
+      border-radius: 5px;
+      background: linear-gradient(135deg, #f3cb74, #b68a38);
+      color: #091424;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      font-size: 10px;
+      flex-shrink: 0;
+    }
+
+    .mock-app-brand strong {
+      font-size: 1.05em;
+      color: #f6efe0;
+      line-height: 1.15;
+    }
+
+    .mock-menu-group {
+      font-size: 0.78em;
+      letter-spacing: 0.08em;
+      color: #778ca8;
+      padding: 5px 6px 2px;
+      font-weight: 600;
+    }
+
+    .mock-nav-item {
+      padding: 5px 8px;
+      border-radius: 5px;
+      color: #b4c2d4;
+      font-size: 0.88em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .mock-nav-item.is-active {
+      background: linear-gradient(90deg, rgba(232, 198, 131, 0.22), rgba(232, 198, 131, 0.06));
+      border-left: 2.5px solid #ffd27a;
+      color: #ffd27a;
+      font-weight: 600;
+    }
+
+    .mock-sidebar-foot {
+      margin-top: auto;
+      padding: 7px 8px;
+      border-radius: 6px;
+      background: #0c1a2e;
+      border: 1px solid #263956;
+      font-size: 0.78em;
+      color: #aebed1;
+    }
+
+    .mock-sidebar-foot b {
+      display: block;
+      color: #ffd27a;
+      margin-top: 3px;
+      font-family: Georgia, serif;
+    }
+
+    .mock-main {
+      padding: 10px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      background: radial-gradient(circle at 85% 15%, rgba(28, 49, 79, 0.45), transparent 60%), #081322;
+      overflow: hidden;
+    }
+
+    .mock-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .mock-pill-box {
+      flex: 1;
+      padding: 6px 10px;
+      border-radius: 6px;
+      background: #102036;
+      border: 1px solid #283c5c;
+      color: #eef3fa;
+      font-size: 0.9em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .mock-pill-gold {
+      padding: 6px 10px;
+      border-radius: 6px;
+      background: #13253e;
+      border: 1px solid #b89146;
+      color: #ffd27a;
+      font-weight: 600;
+      font-size: 0.88em;
+      white-space: nowrap;
+    }
+
+    .mock-heading h4 {
+      margin: 0;
+      font-size: 1.32em;
+      color: #ffd27a;
+      font-weight: 600;
+    }
+
+    .mock-heading p {
+      margin: 2px 0 0;
+      font-size: 0.85em;
+      color: #96a8bf;
+    }
+
+    .mock-cols {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 10px;
+      min-height: 0;
+    }
+
+    .mock-card {
+      background: #0d1b30;
+      border: 1px solid #233654;
+      border-radius: 8px;
+      padding: 9px 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      overflow: hidden;
+    }
+
+    .mock-card-title {
+      color: #ffd27a;
+      font-weight: 600;
+      font-size: 0.98em;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #1d2f4b;
+    }
+
+    .mock-field-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+
+    .mock-field {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .mock-field.is-full {
+      grid-column: span 2;
+    }
+
+    .mock-field label {
+      font-size: 0.78em;
+      color: #8fa3bd;
+    }
+
+    .mock-input-box {
+      padding: 4px 7px;
+      border-radius: 4px;
+      background: #142640;
+      border: 1px solid #2e4569;
+      color: #f4f7fb;
+      font-size: 0.88em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .mock-stat-box {
+      padding: 7px 9px;
+      border-radius: 6px;
+      background: #12233c;
+      border: 1px solid #2d4366;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .mock-stat-box span {
+      color: #b4c3d6;
+      font-size: 0.86em;
+    }
+
+    .mock-stat-box strong {
+      color: #ffd27a;
+      font-size: 1.15em;
+      font-family: var(--font-mono);
+    }
+
+    .mock-ok-bar {
+      margin-top: auto;
+      padding: 5px 8px;
+      border-radius: 5px;
+      background: #144434;
+      border: 1px solid #27795c;
+      color: #c8f5e3;
+      font-size: 0.82em;
+    }
+
+    .mock-gold-btn {
+      padding: 5px 10px;
+      border-radius: 5px;
+      background: linear-gradient(135deg, #f6d27e, #c69a44);
+      color: #0b1626;
+      font-weight: 700;
+      font-size: 0.86em;
+      text-align: center;
+    }
+
+    .mock-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82em;
+    }
+
+    .mock-table th {
+      text-align: left;
+      color: #9eb0c7;
+      padding: 3px 4px;
+      border-bottom: 1px solid #253957;
+    }
+
+    .mock-table td {
+      padding: 4px;
+      border-bottom: 1px solid #18273e;
+      color: #e4ecf7;
+    }
+
+    /* ==========================================================================
+       5. CANLI HESAPLAMA MOTORU (INTERACTIVE SANDBOX)
+       ========================================================================== */
+    .simulator-section {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: clamp(56px, 7vw, 88px) 5vw 16px;
+      scroll-margin-top: 80px;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 36px;
+    }
+
+    .section-head h2 {
+      font: 600 clamp(32px, 4vw, 52px)/1.08 var(--font-display);
+      margin: 14px 0 12px;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .section-head p {
+      margin: 0 auto;
+      color: var(--text-secondary);
+      font-size: 16px;
+    }
+
+    .sim-shell {
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(17, 34, 56, 0.92), rgba(9, 18, 33, 0.97));
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 26px 70px rgba(2, 6, 14, 0.65);
+      overflow: hidden;
+    }
+
+    .sim-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 16px 20px;
+      background: rgba(11, 23, 40, 0.88);
+      border-bottom: 1px solid rgba(186, 203, 224, 0.14);
+    }
+
+    .sim-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 9px;
+      border: 1px solid rgba(186, 203, 224, 0.2);
+      background: rgba(23, 45, 73, 0.55);
+      color: #c8d4e3;
+      font-size: 13.5px;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .sim-tab:hover {
+      border-color: var(--border-gold);
+      color: var(--gold-bright);
+    }
+
+    .sim-tab[aria-selected="true"] {
+      border-color: var(--gold-bright);
+      background: linear-gradient(135deg, rgba(232, 198, 131, 0.18), rgba(197, 157, 78, 0.08));
+      color: var(--gold-bright);
+      box-shadow: 0 4px 18px rgba(232, 198, 131, 0.15);
+    }
+
+    .sim-panel {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 28px;
+      padding: clamp(22px, 3.5vw, 36px);
+      align-items: stretch;
+    }
+
+    .sim-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .sim-panel-title {
+      margin: 0 0 4px;
+      font: 600 18px/1.3 var(--font-sans);
+      color: var(--gold-bright);
+    }
+
+    .sim-panel-sub {
+      margin: 0 0 8px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .field-label-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .field-label-row strong {
+      color: var(--gold-bright);
+      font-weight: 600;
+    }
+
+    .sim-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 8px;
+      border: 1px solid rgba(186, 203, 224, 0.25);
+      background: #0a1526;
+      color: var(--text-primary);
+      font-size: 16px;
+      font-weight: 600;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .sim-input:focus {
+      outline: none;
+      border-color: var(--gold-bright);
+      box-shadow: 0 0 0 3px rgba(232, 198, 131, 0.16);
+    }
+
+    .rate-pills {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .rate-pill {
+      padding: 9px 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(186, 203, 224, 0.22);
+      background: #0b1628;
+      color: #c8d4e3;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+
+    .rate-pill[aria-pressed="true"] {
+      border-color: var(--gold-bright);
+      background: rgba(232, 198, 131, 0.16);
+      color: var(--gold-bright);
+    }
+
+    .sim-range {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 6px;
+      border-radius: 999px;
+      background: #1b2f4d;
+      outline: none;
+    }
+
+    .sim-range::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold-antique));
+      border: 2px solid #081320;
+      cursor: pointer;
+      box-shadow: 0 0 12px rgba(255, 210, 122, 0.5);
+    }
+
+    .sim-range::-moz-range-thumb {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold-antique));
+      border: 2px solid #081320;
+      cursor: pointer;
+    }
+
+    .bid-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .bid-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 9px;
+      border: 1px solid rgba(186, 203, 224, 0.18);
+      background: #0a1526;
+      text-align: left;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .bid-item.is-lowest {
+      border-color: var(--gold-bright);
+      background: rgba(232, 198, 131, 0.09);
+    }
+
+    .bid-item-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .bid-item-info b {
+      font-size: 14px;
+      color: var(--text-primary);
+    }
+
+    .bid-item-info span {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .bid-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(232, 198, 131, 0.18);
+      border: 1px solid rgba(232, 198, 131, 0.45);
+      color: var(--gold-bright);
+    }
+
+    .sim-results {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 20px;
+      border-radius: var(--radius-md);
+      background: #08111f;
+      border: 1px solid rgba(186, 203, 224, 0.16);
+    }
+
+    .metric-card {
+      padding: 13px 16px;
+      border-radius: 9px;
+      background: linear-gradient(145deg, rgba(23, 45, 73, 0.72), rgba(12, 24, 42, 0.88));
+      border: 1px solid rgba(186, 203, 224, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .metric-card.is-primary {
+      border-color: var(--gold-antique);
+      background: linear-gradient(145deg, rgba(35, 56, 86, 0.85), rgba(16, 29, 50, 0.96));
+    }
+
+    .metric-label {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .metric-label span {
+      font-size: 13px;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .metric-label small {
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .metric-value {
+      font-family: var(--font-mono);
+      font-size: clamp(18px, 2vw, 24px);
+      font-weight: 600;
+      color: var(--text-primary);
+      white-space: nowrap;
+    }
+
+    .metric-card.is-primary .metric-value {
+      color: var(--gold-bright);
+      font-size: clamp(21px, 2.3vw, 28px);
+    }
+
+    .sim-status-bar {
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: rgba(24, 78, 59, 0.35);
+      border: 1px solid rgba(52, 168, 124, 0.45);
+      color: #bff2dc;
+      font-size: 12.5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* ==========================================================================
+       6. PROGRAMLAR & 3B YELPAZE GALERİSİ (#urunler)
+       ========================================================================== */
+    .catalog-shell {
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 0 4vw 48px;
+    }
+
+    .products-gallery {
+      padding-top: clamp(54px, 6.5vw, 84px);
+      overflow: clip;
+      scroll-margin-top: 78px;
+    }
+
+    .gallery-heading {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .gallery-heading h2 {
+      font: 700 clamp(34px, 4.4vw, 58px)/1.08 var(--font-sans);
+      letter-spacing: -0.04em;
+      margin: 16px 0 14px;
+    }
+
+    .gallery-heading em {
+      font: italic 600 1.12em var(--font-display);
+      color: var(--gold-bright);
+      letter-spacing: -0.01em;
+    }
+
+    .gallery-heading p {
+      margin: 0 auto;
+      color: var(--text-secondary);
+      font-size: 16px;
+    }
+
+    .fan-gallery {
+      position: relative;
+      isolation: isolate;
+      width: 100%;
+      height: clamp(410px, 45vw, 620px);
+      margin: 34px auto 0;
+      perspective: 1500px;
+    }
+
+    .fan-gallery::before {
+      content: "";
+      position: absolute;
+      inset: 14% 8% -10%;
+      z-index: -1;
+      background: radial-gradient(ellipse, rgba(232, 198, 131, 0.16), transparent 66%);
+      pointer-events: none;
+    }
+
+    .fan-card {
+      position: absolute;
+      top: 8%;
+      left: 50%;
+      width: 56%;
+      padding: 0;
+      background: #0b1627;
+      border: 1px solid rgba(112, 130, 158, 0.52);
+      border-radius: var(--radius-md);
+      color: #e6ecf5;
+      box-shadow: 0 26px 68px rgba(0, 0, 0, 0.68);
+      overflow: hidden;
+      text-align: left;
+      transform-origin: 50% 100%;
+      transition:
+        transform 0.48s var(--ease-spring),
+        border-color 0.3s ease,
+        box-shadow 0.35s ease;
+    }
+
+    .fan-card-screen {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #081221;
+      overflow: hidden;
+    }
+
+    .fan-card img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      background: #081221;
+    }
+
+    .fan-card-bar {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      height: 32px;
+      padding: 0 12px;
+      background: linear-gradient(90deg, #1f2e45, #131f32);
+      border-bottom: 1px solid #394860;
+    }
+
+    .fan-card-bar > i {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #687a94;
+    }
+
+    .fan-card-bar > i:first-child {
+      background: var(--gold-bright);
+    }
+
+    .fan-card-bar > span {
+      font-size: 11px;
+      color: #bcc8d9;
+      margin-left: 7px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .fan-zoom-pill {
+      margin-left: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: rgba(232, 198, 131, 0.14);
+      border: 1px solid rgba(232, 198, 131, 0.34);
+      color: var(--gold-bright);
+      font-size: 10px;
+      font-weight: 600;
+    }
+
+    .fan-card-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 18px;
+      background: linear-gradient(100deg, #15243a, #0b1626);
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .fan-card-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .fan-card-meta > span {
+      font-size: 9.5px;
+      letter-spacing: 0.17em;
+      color: #cfa968;
+      font-weight: 600;
+    }
+
+    .fan-card-meta > b {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .fan-version-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(232, 198, 131, 0.12);
+      border: 1px solid rgba(232, 198, 131, 0.3);
+      color: var(--gold-bright);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .fan-left {
+      z-index: 1;
+      transform: translateX(-85%) rotate(-12deg) scale(0.84);
+    }
+
+    .fan-right {
+      z-index: 2;
+      transform: translateX(-15%) rotate(12deg) scale(0.84);
+    }
+
+    .fan-center {
+      z-index: 3;
+      transform: translateX(-50%) translateY(-12px) scale(0.95);
+    }
+
+    .fan-card.is-selected {
+      z-index: 4;
+      border-color: var(--gold-bright);
+      box-shadow:
+        0 30px 75px rgba(0, 0, 0, 0.82),
+        0 0 0 1px rgba(232, 198, 131, 0.32);
+    }
+
+    .fan-card:hover,
+    .fan-card:focus-visible {
+      z-index: 6;
+      border-color: var(--gold-bright);
+    }
+
+    .fan-center:hover,
+    .fan-center:focus-visible {
+      transform: translateX(-50%) translateY(-28px) rotate(0deg) scale(1.01);
+    }
+
+    .fan-left:hover,
+    .fan-left:focus-visible {
+      transform: translateX(-73%) translateY(-26px) rotate(-3deg) scale(0.98);
+    }
+
+    .fan-right:hover,
+    .fan-right:focus-visible {
+      transform: translateX(-27%) translateY(-26px) rotate(3deg) scale(0.98);
+    }
+
+    .gallery-selection {
+      position: relative;
+      max-width: 880px;
+      margin: 18px auto 0;
+      text-align: center;
+    }
+
+    .selection-label {
+      display: block;
+      font-size: 10px;
+      letter-spacing: 0.22em;
+      color: #a69574;
+      font-weight: 600;
+    }
+
+    .tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin: 16px 0 26px;
+    }
+
+    .tabs button {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(132, 152, 180, 0.34);
+      background: rgba(17, 34, 56, 0.72);
+      color: #d6e0ec;
+      font-size: 13px;
+      font-weight: 500;
+      transition: all 0.22s ease;
+    }
+
+    .tabs button:hover {
+      border-color: var(--border-gold);
+      color: var(--gold-bright);
+    }
+
+    .tabs button[aria-pressed="true"] {
+      border-color: var(--gold-bright);
+      background: rgba(232, 198, 131, 0.16);
+      color: var(--gold-bright);
+      box-shadow: 0 4px 18px rgba(232, 198, 131, 0.16);
+    }
+
+    .selected-summary {
+      padding: clamp(24px, 3.5vw, 36px);
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(20, 37, 62, 0.9), rgba(11, 20, 36, 0.96));
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 22px 55px rgba(2, 6, 14, 0.55);
+    }
+
+    .version-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(232, 198, 131, 0.13);
+      border: 1px solid rgba(232, 198, 131, 0.36);
+      color: var(--gold-bright);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .selected-summary h3 {
+      font: 600 clamp(28px, 3.4vw, 44px)/1.12 var(--font-display);
+      margin: 12px 0;
+      color: var(--text-primary);
+    }
+
+    .selected-summary p {
+      margin: 0 auto 20px;
+      max-width: 62ch;
+      font-size: 15.5px;
+      color: var(--text-secondary);
+    }
+
+    .feature-pills {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .feature-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 7px;
+      background: rgba(8, 19, 32, 0.76);
+      border: 1px solid rgba(186, 203, 224, 0.16);
+      color: #d6e1ee;
+      font-size: 12.5px;
+    }
+
+    .feature-pill::before {
+      content: "✓";
+      color: var(--gold-bright);
+      font-weight: 700;
+    }
+
+    .blueprint-banner {
+      margin: 0 auto 22px;
+      padding: 16px 18px;
+      max-width: 620px;
+      border-radius: 10px;
+      background: repeating-linear-gradient(
+        -45deg,
+        rgba(232, 198, 131, 0.05),
+        rgba(232, 198, 131, 0.05) 10px,
+        rgba(14, 26, 45, 0.65) 10px,
+        rgba(14, 26, 45, 0.65) 20px
+      );
+      border: 1px dashed rgba(232, 198, 131, 0.44);
+      color: #e6d5b2;
+      font-size: 13.5px;
+    }
+
+    .summary-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* ==========================================================================
+       7. "3 ADIMDA KULLANIMA BAŞLA" ETKİLEŞİMLİ SÜREÇ (#nasil-calisir)
+       ========================================================================== */
+    .workflow-section {
+      max-width: 1160px;
+      margin: 34px auto 0;
+      padding: clamp(46px, 6vw, 76px) 0 12px;
+      scroll-margin-top: 80px;
+    }
+
+    .workflow-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      position: relative;
+    }
+
+    .step-card {
+      position: relative;
+      padding: 28px 24px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(17, 34, 56, 0.86), rgba(10, 19, 34, 0.94));
+      border: 1px solid var(--border-subtle);
+      text-align: left;
+      transition: transform 0.3s var(--ease-spring), border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .step-card:hover,
+    .step-card.is-active {
+      transform: translateY(-5px);
+      border-color: var(--border-gold-strong);
+      box-shadow: 0 20px 48px rgba(2, 6, 14, 0.62);
+    }
+
+    .step-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+    }
+
+    .step-num {
+      font-family: var(--font-crest);
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--gold-bright);
+    }
+
+    .step-tag {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(232, 198, 131, 0.12);
+      border: 1px solid rgba(232, 198, 131, 0.32);
+      color: var(--gold-champagne);
+    }
+
+    .step-card h3 {
+      font: 700 18px/1.3 var(--font-sans);
+      margin: 0 0 8px;
+      color: var(--text-primary);
+    }
+
+    .step-card p {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.64;
+      color: var(--text-secondary);
+    }
+
+    /* ==========================================================================
+       8. MİMARİ BENTO GRID ("NEDEN BU YAZILIMLAR?" / #avantajlar)
+       ========================================================================== */
+    .bento-section {
+      max-width: 1160px;
+      margin: 24px auto 0;
+      padding: clamp(44px, 6vw, 72px) 0 18px;
+      scroll-margin-top: 82px;
+      position: relative;
+    }
+
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .bento-card {
+      --bx: 50%;
+      --by: 50%;
+      position: relative;
+      overflow: hidden;
+      padding: 28px 26px;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(155deg, rgba(17, 34, 56, 0.88), rgba(10, 19, 34, 0.94));
+      border: 1px solid var(--border-subtle);
+      transition: transform 0.3s var(--ease-spring), border-color 0.3s ease;
+    }
+
+    .bento-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(
+        420px circle at var(--bx) var(--by),
+        rgba(255, 210, 122, 0.14),
+        transparent 60%
+      );
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .bento-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-gold);
+    }
+
+    .bento-card:hover::before {
+      opacity: 1;
+    }
+
+    .bento-span-7 { grid-column: span 7; }
+    .bento-span-5 { grid-column: span 5; }
+
+    .bento-icon {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: rgba(232, 198, 131, 0.11);
+      border: 1px solid rgba(232, 198, 131, 0.3);
+      color: var(--gold-bright);
+      margin-bottom: 18px;
+    }
+
+    .bento-card h3 {
+      font: 700 18px/1.3 var(--font-sans);
+      margin: 0 0 9px;
+      color: var(--text-primary);
+    }
+
+    .bento-card p {
+      margin: 0;
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--text-secondary);
+    }
+
+    /* ==========================================================================
+       9. CANLI GITHUB İNDİRME MERKEZİ (#indir) & SIK SORULAN SORULAR (#sss)
+       ========================================================================== */
+    .downloads-section {
+      max-width: 1160px;
+      margin: 40px auto 0;
+      padding: 46px clamp(20px, 4vw, 44px);
+      border-radius: var(--radius-lg);
+      background: linear-gradient(165deg, rgba(17, 34, 56, 0.88), rgba(9, 17, 30, 0.96));
+      border: 1px solid var(--border-subtle);
+      scroll-margin-top: 84px;
+    }
+
+    .downloads-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid rgba(186, 203, 224, 0.14);
+      margin-bottom: 10px;
+    }
+
+    .downloads-header h2 {
+      font: 600 clamp(30px, 3.6vw, 44px)/1.1 var(--font-display);
+      margin: 8px 0 6px;
+    }
+
+    .downloads-header p {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 15px;
+    }
+
+    .os-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 13px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.11);
+      color: #c5d1e0;
+      font-size: 12.5px;
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      padding: 20px 8px;
+      border-bottom: 1px solid rgba(186, 203, 224, 0.12);
+      transition: background 0.2s ease;
+    }
+
+    .row:last-child {
+      border-bottom: none;
+      padding-bottom: 6px;
+    }
+
+    .row:hover {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .row-info {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .row-title-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .row-title-line b {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .row-version {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: rgba(232, 198, 131, 0.13);
+      border: 1px solid rgba(232, 198, 131, 0.34);
+      color: var(--gold-bright);
+      font-weight: 600;
+    }
+
+    .row-live-stat {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: rgba(52, 168, 124, 0.16);
+      border: 1px solid rgba(52, 168, 124, 0.36);
+      color: #9ae8c8;
+    }
+
+    .row-desc {
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .row-download-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--gold-bright);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 9px 16px;
+      border: 1px solid #b58f48;
+      border-radius: 8px;
+      background: rgba(232, 198, 131, 0.07);
+      white-space: nowrap;
+      transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .row-download-btn:hover {
+      background: linear-gradient(135deg, #ffe094, #c99d47);
+      color: #0b1626;
+      border-color: var(--gold-bright);
+      transform: translateY(-1px);
+    }
+
+    .row-soon-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(186, 203, 224, 0.18);
+      color: #a9b8ca;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    /* Sık Sorulan Sorular (Akordeon) */
+    .faq-section {
+      max-width: 1160px;
+      margin: 44px auto 0;
+      padding: clamp(36px, 5vw, 60px) 0 10px;
+      scroll-margin-top: 84px;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      border-radius: var(--radius-md);
+      background: linear-gradient(155deg, rgba(17, 34, 56, 0.85), rgba(10, 19, 34, 0.94));
+      border: 1px solid var(--border-subtle);
+      overflow: hidden;
+      transition: border-color 0.25s ease;
+    }
+
+    .faq-item[open] {
+      border-color: var(--border-gold);
+    }
+
+    .faq-question {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 22px;
+      font-weight: 600;
+      font-size: 16px;
+      color: var(--text-primary);
+      cursor: pointer;
+    }
+
+    .faq-question::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-chevron {
+      color: var(--gold-bright);
+      font-family: var(--font-mono);
+      font-size: 18px;
+      transition: transform 0.25s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-item[open] .faq-chevron {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      padding: 14px 22px 20px;
+      color: var(--text-secondary);
+      font-size: 14.5px;
+      line-height: 1.68;
+      border-top: 1px solid rgba(186, 203, 224, 0.08);
+    }
+
+    /* Hızlı WhatsApp Destek Şeridi */
+    .support-banner {
+      max-width: 1160px;
+      margin: 42px auto 0;
+      padding: 28px clamp(20px, 4vw, 38px);
+      border-radius: var(--radius-lg);
+      background: linear-gradient(125deg, rgba(23, 45, 73, 0.9), rgba(11, 23, 40, 0.96));
+      border: 1px solid var(--border-gold);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .support-banner h3 {
+      font: 600 clamp(22px, 2.6vw, 30px)/1.2 var(--font-display);
+      margin: 0 0 6px;
+      color: var(--gold-bright);
+    }
+
+    .support-banner p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      max-width: 60ch;
+    }
+
+    /* Kurumsal Alt Bilgi (Footer) */
+    footer {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 28px max(4%, 24px) 44px;
+      border-top: 1px solid rgba(232, 198, 131, 0.24);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      color: var(--gold-champagne);
+      font-size: 14.5px;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-crest {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .footer-crest img,
+    .footer-crest svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-bright);
+    }
+
+    /* ==========================================================================
+       10. TAM EKRAN LIGHTBOX İNCELEME MODALI
+       ========================================================================== */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(12px, 3vw, 32px);
+      background: rgba(4, 9, 17, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      animation: fadeIn 0.22s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .lightbox-dialog {
+      width: min(1240px, 100%);
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      border-radius: var(--radius-lg);
+      background: #0b1627;
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 32px 90px rgba(0, 0, 0, 0.92);
+      overflow: hidden;
+    }
+
+    .lightbox-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 12px 18px;
+      background: #132238;
+      border-bottom: 1px solid rgba(186, 203, 224, 0.16);
+    }
+
+    .lightbox-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--text-primary);
+    }
+
+    .lightbox-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .lb-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 6px;
+      border: 1px solid rgba(186, 203, 224, 0.24);
+      background: rgba(255, 255, 255, 0.05);
+      color: #e4ecf7;
+      font-size: 13px;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .lb-btn:hover {
+      border-color: var(--gold-bright);
+      background: rgba(232, 198, 131, 0.16);
+      color: var(--gold-bright);
+    }
+
+    .lightbox-stage {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #060d18;
+      padding: 12px;
+      overflow: auto;
+    }
+
+    .lightbox-stage img {
+      max-width: 100%;
+      max-height: 70vh;
+      width: auto;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.65);
+    }
+
+    .lightbox-stage .mock-desktop-shell {
+      width: min(1140px, 100%);
+      border-radius: 8px;
+      border: 1px solid #2b3f5e;
+      font-size: clamp(10px, 1vw, 13.5px);
+    }
+
+    .lightbox-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 13px 18px;
+      background: #0f1c30;
+      border-top: 1px solid rgba(186, 203, 224, 0.14);
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    /* ==========================================================================
+       11. SCROLL REVEAL & DUYARLI (RESPONSIVE) KURALLAR
+       ========================================================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.72s var(--ease-out-expo), transform 0.72s var(--ease-out-expo);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1060px) {
+      .brand-sub {
+        display: none;
+      }
+
+      .brand-copy strong,
+      .brand-copy strong > span {
+        font-size: 17px;
+      }
+
+      .sim-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .workflow-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .bento-span-7,
+      .bento-span-5 {
+        grid-column: span 12;
+      }
+
+      .fan-gallery {
+        height: 44vw;
+        min-height: 340px;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .site-header {
+        min-height: 62px;
+        flex-wrap: wrap;
+        padding: 9px 16px;
+        gap: 0;
+      }
+
+      .header-crest-wrap {
+        width: 40px;
+        height: 40px;
+      }
+
+      .brand-copy strong,
+      .brand-copy strong > span {
+        font-size: 16px;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .site-header nav {
+        display: none;
+        width: 100%;
+        padding-top: 12px;
+        margin-top: 10px;
+        border-top: 1px solid rgba(186, 203, 224, 0.16);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+      }
+
+      .site-header.menu-open nav {
+        display: flex;
+      }
+
+      .site-header nav a {
+        justify-content: flex-start;
+        padding: 10px 12px;
+      }
+
+      .site-header nav .contact-link {
+        justify-content: center;
+        margin-top: 6px;
+      }
+
+      .nav-divider,
+      .section-compass {
+        display: none;
+      }
+
+      .intro {
+        padding-inline: 16px;
+      }
+
+      .previewlabel {
+        display: none;
+      }
+
+      .fan-gallery {
+        height: auto;
+        min-height: 0;
+        display: grid;
+        gap: 18px;
+        padding: 6px 4px;
+      }
+
+      .fan-card {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: 96%;
+        margin: 0 auto;
+        transform: none !important;
+      }
+
+      .fan-left { rotate: -1.5deg; }
+      .fan-center { rotate: 0deg; width: 100%; }
+      .fan-right { rotate: 1.5deg; }
+
+      .row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      #ambient-canvas {
+        display: none;
+      }
+
+      .bridge i::after,
+      .hero-medallion::before,
+      .real-showcase::before,
+      .fan-card.is-selected::before {
+        animation: none;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+
+      .fan-card,
+      .real-showcase,
+      .cta,
+      .cta-secondary,
+      .bento-card,
+      .step-card {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Üst Altın Kaydırma İlerleme Çubuğu -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- İnteraktif Mimari Izgara & Altın Takımyıldızı Tuvali -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Alt Orta Yüzen Cam Bölüm Pusulası -->
+  <nav class="section-compass" aria-label="Hızlı bölüm pusulası">
+    <span class="compass-glider" id="compass-glider" aria-hidden="true"></span>
+    <a class="compass-link is-active" href="#anasayfa" data-compass="anasayfa">Ana Sayfa</a>
+    <a class="compass-link" href="#simulator" data-compass="simulator">Hesaplama</a>
+    <a class="compass-link" href="#urunler" data-compass="urunler">Programlar</a>
+    <a class="compass-link" href="#indir" data-compass="indir">İndirmeler</a>
+  </nav>
+
+  <!-- Üst Sabit Cam Efektli Gezinme Çubuğu -->
+  <header class="site-header">
+    <a class="brand" href="#anasayfa" aria-label="Murat ÇALIMLIER — Masaüstü Yazılım Atölyesi Ana sayfa">
+      <span class="header-crest-wrap" data-crest-slot="header"></span>
+      <span class="brand-copy">
+        <strong>Murat <span>ÇALIMLIER</span></strong>
+        <span class="brand-sub">Masaüstü Yazılım Atölyesi</span>
+      </span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <path d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+      Menü
+    </button>
+
+    <nav id="primary-navigation" aria-label="Ana menü">
+      <a href="#anasayfa">Ana sayfa</a>
+      <a href="#simulator">Hesaplama</a>
+      <a href="#urunler">Programlar</a>
+      <a href="#nasil-calisir">Nasıl Çalışır</a>
+      <a href="#indir">İndirmeler</a>
+      <a href="#sss">SSS</a>
+      <span class="nav-divider" aria-hidden="true"></span>
+      <a class="contact-link magnetic" href="https://wa.me/905537843860" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp üzerinden iletişim — yeni sekmede açılır">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true">
+          <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-2 2 1.8-6A8.5 8.5 0 1 1 21 11.5Z"/>
+          <path d="M7 10h10M7 14h6"/>
+        </svg>
+        İletişim <span aria-hidden="true">↗</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- 1. BÖLÜM: HERO, ALTIN ARMA MÜHRÜ & 3B GERÇEK UYGULAMA VİTRİNİ -->
+  <section class="intro" id="anasayfa">
+    <div class="intro-inner reveal is-visible">
+      <div class="hero-medallion-stage">
+        <div class="hero-medallion" id="hero-medallion" data-crest-slot="hero" aria-label="Murat ÇALIMLIER — Masaüstü Yazılım Atölyesi Arması"></div>
+      </div>
+
+      <span class="eyebrow">
+        <span class="eyebrow-dot" aria-hidden="true"></span>
+        MİLLÎ EĞİTİM İÇİN MASAÜSTÜ YAZILIMLARI
+      </span>
+      <h1>Evraka daha az,<em>eğitime daha çok zaman.</em></h1>
+      <p class="intro-lead">
+        Ek ders ödemeleri, faturalar ve görev yollukları okulda her ay yeniden masaya gelir.
+        Bu işler için geliştirilen programlarla tutarları takip edin, hesapları tamamlayın ve cetvellerinizi hazırlayın.
+      </p>
+
+      <div class="hero-actions">
+        <a class="cta magnetic" href="#urunler">
+          Ürünleri keşfet
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M5 12h14m-6-6 6 6-6 6"/>
+          </svg>
+        </a>
+        <a class="cta-secondary magnetic" href="#simulator">
+          Canlı Hesapla
+        </a>
+      </div>
+
+      <div class="hero-badges" aria-label="Öne çıkan özellikler">
+        <span class="hero-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+          Windows Masaüstü
+        </span>
+        <span class="hero-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+          Çevrimdışı Hız
+        </span>
+        <span class="hero-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+          Tek Tıkla Resmi Cetvel
+        </span>
+      </div>
+    </div>
+
+    <div class="bridge" aria-hidden="true"><i></i><i></i><i></i></div>
+
+    <!-- Gerçek Uygulama Penceresi -->
+    <div class="showcase-perspective reveal is-visible">
+      <div class="real-showcase" id="hero-showcase" aria-label="Ek Ders Hakediş Sistemi (EDHS) gerçek program ekranı">
+        <div class="windowbar">
+          <span class="window-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="mark" aria-hidden="true">▦</span>
+          <span>Ek Ders Hakediş Sistemi (EDHS)</span>
+          <div class="window-actions">
+            <span class="previewlabel">Gerçek program ekranı</span>
+            <button type="button" class="inspect-trigger" data-open-lightbox="1">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+              </svg>
+              Tam Ekran İncele
+            </button>
+          </div>
+        </div>
+        <div class="screen-frame" id="hero-screen-slot" role="button" tabindex="0" data-open-lightbox="1" aria-label="Ek Ders Hakediş Sistemi (EDHS) ekran görüntüsünü tam ekranda aç">
+          <img
+            class="real-program-screen"
+            src="ek-ders-gercek.png"
+            data-program-key="edhs"
+            data-file="ek-ders-gercek.png"
+            width="1920"
+            height="1080"
+            alt="Ek Ders Hakediş Sistemi (EDHS) gerçek uygulama ekranı"
+            fetchpriority="high"
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- 2. BÖLÜM: CANLI HESAPLAMA MOTORU (INTERACTIVE SANDBOX) -->
+    <section id="simulator" class="simulator-section reveal">
+      <div class="section-head">
+        <span class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          CANLI HESAPLAMA MOTORU
+        </span>
+        <h2>Programların hesaplama gücünü tarayıcıda deneyin.</h2>
+        <p>Masaüstü yazılımlarımızda kullanılan gerçek vergi, hakediş ve doğrudan temin formüllerini anlık olarak test edin.</p>
+      </div>
+
+      <div class="sim-shell">
+        <div class="sim-tabs" role="tablist" aria-label="Hesaplama modülü seçimi">
+          <button type="button" class="sim-tab" role="tab" aria-selected="true" data-sim-tab="0">
+            01 • DoğruFatura — Canlı Vergi &amp; Damga Hesabı
+          </button>
+          <button type="button" class="sim-tab" role="tab" aria-selected="false" data-sim-tab="1">
+            02 • EDHS — Ek Ders Hakediş Simülatörü
+          </button>
+          <button type="button" class="sim-tab" role="tab" aria-selected="false" data-sim-tab="2">
+            03 • DoğruTemin — Teklif Kıyaslama &amp; Yaklaşık Maliyet
+          </button>
+        </div>
+
+        <!-- Sekme 1: DoğruFatura -->
+        <div class="sim-panel" id="sim-panel-0" role="tabpanel">
+          <div class="sim-controls">
+            <div>
+              <h3 class="sim-panel-title">Fatura ve Vergi Parametreleri</h3>
+              <p class="sim-panel-sub">Ara değerler tam hassasiyetle korunur; damga vergisi oranı 0,00948 olarak uygulanır.</p>
+            </div>
+
+            <div class="field-group">
+              <div class="field-label-row">
+                <label for="df-amount">Ödenecek Fatura Tutarı (KDV Dâhil)</label>
+                <strong class="mono-num" id="df-amount-label">1.200,00 TL</strong>
+              </div>
+              <input id="df-amount" class="sim-input mono-num" type="number" min="0" max="1000000000" step="10" value="1200">
+            </div>
+
+            <div class="field-group">
+              <div class="field-label-row">
+                <span>KDV Oranı Seçimi</span>
+                <strong class="mono-num" id="df-rate-label">%20 KDV</strong>
+              </div>
+              <div class="rate-pills" role="group" aria-label="KDV oranı">
+                <button type="button" class="rate-pill" data-kdv="1" aria-pressed="false">%1 KDV</button>
+                <button type="button" class="rate-pill" data-kdv="10" aria-pressed="false">%10 KDV</button>
+                <button type="button" class="rate-pill" data-kdv="20" aria-pressed="true">%20 KDV</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="sim-results">
+            <div class="metric-card">
+              <div class="metric-label">
+                <span>KDV Matrahı</span>
+                <small>Tutar ÷ (1 + KDV Oranı)</small>
+              </div>
+              <div class="metric-value mono-num" id="df-matrah">1.000,00 TL</div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-label">
+                <span>Damga Vergisi Kesintisi</span>
+                <small>Matrah × 0,00948</small>
+              </div>
+              <div class="metric-value mono-num" id="df-damga">9,48 TL</div>
+            </div>
+
+            <div class="metric-card is-primary">
+              <div class="metric-label">
+                <span>Ödenecek Net Tutar</span>
+                <small>Ödenecek Tutar − Damga Vergisi</small>
+              </div>
+              <div class="metric-value mono-num" id="df-net">1.190,52 TL</div>
+            </div>
+
+            <div class="sim-status-bar">
+              <span>✓</span>
+              <span>Hesaplama doğrulandı. Ödeme listesi tek fatura türüne kilitlenmeye hazır.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sekme 2: EDHS -->
+        <div class="sim-panel" id="sim-panel-1" role="tabpanel" hidden>
+          <div class="sim-controls">
+            <div>
+              <h3 class="sim-panel-title">Aylık Ders Saati Girişi</h3>
+              <p class="sim-panel-sub">Örnek birim katsayılar üzerinden bilgilendirme amaçlı simülasyondur; güncel dönem sabitleri masaüstü programında tanımlanır.</p>
+            </div>
+
+            <div class="field-group">
+              <div class="field-label-row">
+                <label for="edhs-day">Gündüz Ders Saati</label>
+                <strong class="mono-num" id="edhs-day-val">84 Saat</strong>
+              </div>
+              <input id="edhs-day" class="sim-range" type="range" min="0" max="140" value="84">
+            </div>
+
+            <div class="field-group">
+              <div class="field-label-row">
+                <label for="edhs-dyk">Destekleme ve Yetiştirme Kursu (DYK)</label>
+                <strong class="mono-num" id="edhs-dyk-val">16 Saat</strong>
+              </div>
+              <input id="edhs-dyk" class="sim-range" type="range" min="0" max="60" value="16">
+            </div>
+          </div>
+
+          <div class="sim-results">
+            <div class="metric-card">
+              <div class="metric-label">
+                <span>Brüt Ek Ders Hakedişi</span>
+                <small>Gündüz + Artırımlı DYK Toplamı</small>
+              </div>
+              <div class="metric-value mono-num" id="edhs-brut">16.320,00 TL</div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-label">
+                <span>Gelir &amp; Damga Vergisi Kesintisi</span>
+                <small>Yasal Vergi Dilimi + ‰7,59 Damga</small>
+              </div>
+              <div class="metric-value mono-num" id="edhs-tax">2.571,87 TL</div>
+            </div>
+
+            <div class="metric-card is-primary">
+              <div class="metric-label">
+                <span>Net Ödenecek Hakediş</span>
+                <small>Kişisel Bordroya Yansıyacak Tutar</small>
+              </div>
+              <div class="metric-value mono-num" id="edhs-net">13.748,13 TL</div>
+            </div>
+
+            <div class="sim-status-bar">
+              <span>✓</span>
+              <span>Toplam <strong class="mono-num" id="edhs-total-hours">100</strong> saat üzerinden bordro ve banka listesi hazır.</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sekme 3: DoğruTemin -->
+        <div class="sim-panel" id="sim-panel-2" role="tabpanel" hidden>
+          <div class="sim-controls">
+            <div>
+              <h3 class="sim-panel-title">Firma Teklifleri (KDV Hariç)</h3>
+              <p class="sim-panel-sub">En düşük geçerli teklif otomatik işaretlenir ve yaklaşık maliyet ortalaması hesaplanır.</p>
+            </div>
+
+            <div class="bid-list" id="dt-bid-list">
+              <button type="button" class="bid-item" data-bid-idx="0">
+                <span class="bid-item-info">
+                  <b>Anadolu Kırtasiye ve Büro Malz. Ltd. Şti.</b>
+                  <span class="mono-num">Teklif Tutarı: 48.500,00 TL</span>
+                </span>
+                <span class="bid-badge" hidden>En Uygun Teklif</span>
+              </button>
+
+              <button type="button" class="bid-item is-lowest" data-bid-idx="1">
+                <span class="bid-item-info">
+                  <b>Ege Eğitim Gereçleri Tic. A.Ş.</b>
+                  <span class="mono-num">Teklif Tutarı: 44.200,00 TL</span>
+                </span>
+                <span class="bid-badge">En Uygun Teklif</span>
+              </button>
+
+              <button type="button" class="bid-item" data-bid-idx="2">
+                <span class="bid-item-info">
+                  <b>Uşak Merkez Tedarik Paz.</b>
+                  <span class="mono-num">Teklif Tutarı: 46.800,00 TL</span>
+                </span>
+                <span class="bid-badge" hidden>En Uygun Teklif</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="sim-results">
+            <div class="metric-card">
+              <div class="metric-label">
+                <span>Yaklaşık Maliyet Ortalaması</span>
+                <small>3 Firma Teklif Ortalaması (KDV Hariç)</small>
+              </div>
+              <div class="metric-value mono-num" id="dt-avg">46.500,00 TL</div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-label">
+                <span>Seçili Teklif + %20 KDV</span>
+                <small id="dt-selected-firm">Ege Eğitim Gereçleri Tic. A.Ş.</small>
+              </div>
+              <div class="metric-value mono-num" id="dt-with-kdv">53.040,00 TL</div>
+            </div>
+
+            <div class="metric-card is-primary">
+              <div class="metric-label">
+                <span>Kurum Tasarrufu</span>
+                <small>Yaklaşık Maliyet − Seçili Teklif</small>
+              </div>
+              <div class="metric-value mono-num" id="dt-savings">2.300,00 TL</div>
+            </div>
+
+            <div class="sim-status-bar">
+              <span>✓</span>
+              <span>Hazırlık Durumu: <strong class="mono-num">%100</strong> • Onay Belgesi ve Piyasa Araştırma Tutanağı hazır.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. BÖLÜM: PROGRAMLAR & 3B YELPAZE GALERİSİ -->
+    <div class="catalog-shell">
+      <section id="urunler" class="products-gallery reveal">
+        <div class="gallery-heading">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            OKULLARIN İŞİNİ KOLAYLAŞTIRAN YAZILIMLAR
+          </span>
+          <h2>Her işin arkasında,<br><em>doğru bir program.</em></h2>
+          <p>Gerçek ekranları inceleyin. Kartlara tıklayarak veya aşağıdaki sekmelerden ihtiyacınıza uygun programı yakından tanıyın.</p>
+        </div>
+
+        <!-- 3'lü Yelpaze Ekran Galerisi -->
+        <div class="fan-gallery" aria-label="Gerçek program ekranları">
+          <button type="button" class="fan-card fan-left" data-program="0" aria-pressed="false">
+            <span class="fan-card-bar">
+              <i></i><i></i><i></i>
+              <span>DoğruFatura — Fatura Girişi</span>
+              <span class="fan-zoom-pill" data-open-lightbox="0">Büyüt ⤢</span>
+            </span>
+            <span class="fan-card-screen">
+              <img
+                src="dogrufatura-gercek.png"
+                data-program-key="dogrufatura"
+                data-file="dogrufatura-gercek.png"
+                data-compact="1"
+                width="1906"
+                height="1026"
+                alt="DoğruFatura gerçek fatura girişi ekranı"
+              >
+            </span>
+            <span class="fan-card-caption">
+              <span class="fan-card-meta">
+                <span>01 / FATURA İŞLEMLERİ</span>
+                <b>DoğruFatura</b>
+              </span>
+              <span class="fan-version-tag" data-ver-badge="0">v1.2.1</span>
+            </span>
+          </button>
+
+          <button type="button" class="fan-card fan-center is-selected" data-program="1" aria-pressed="true">
+            <span class="fan-card-bar">
+              <i></i><i></i><i></i>
+              <span>Ek Ders Hakediş Sistemi (EDHS)</span>
+              <span class="fan-zoom-pill" data-open-lightbox="1">Büyüt ⤢</span>
+            </span>
+            <span class="fan-card-screen">
+              <img
+                src="ek-ders-gercek.png"
+                data-program-key="edhs"
+                data-file="ek-ders-gercek.png"
+                data-compact="1"
+                width="1920"
+                height="1080"
+                alt="Ek Ders Hakediş Sistemi gerçek veri girişi ekranı"
+              >
+            </span>
+            <span class="fan-card-caption">
+              <span class="fan-card-meta">
+                <span>02 / EK DERS VE HAKEDİŞ</span>
+                <b>Ek Ders Hakediş Sistemi (EDHS)</b>
+              </span>
+              <span class="fan-version-tag" data-ver-badge="1">v1.0.20</span>
+            </span>
+          </button>
+
+          <button type="button" class="fan-card fan-right" data-program="2" aria-pressed="false">
+            <span class="fan-card-bar">
+              <i></i><i></i><i></i>
+              <span>DoğruTemin — Mal / Hizmet Bilgisi</span>
+              <span class="fan-zoom-pill" data-open-lightbox="2">Büyüt ⤢</span>
+            </span>
+            <span class="fan-card-screen">
+              <img
+                src="dogrutemin-gercek.png"
+                data-program-key="dogrutemin"
+                data-file="dogrutemin-gercek.png"
+                data-compact="1"
+                width="3840"
+                height="2160"
+                alt="DoğruTemin gerçek mal ve hizmet bilgisi ekranı"
+              >
+            </span>
+            <span class="fan-card-caption">
+              <span class="fan-card-meta">
+                <span>03 / DOĞRUDAN TEMİN</span>
+                <b>DoğruTemin</b>
+              </span>
+              <span class="fan-version-tag" data-ver-badge="2">v4.5.0</span>
+            </span>
+          </button>
+        </div>
+
+        <!-- Program Seçimi & Detay Kartı -->
+        <div class="gallery-selection">
+          <span class="selection-label">PROGRAMI YAKINDAN TANIYIN</span>
+          <div class="tabs" aria-label="Program seçimi"></div>
+
+          <div class="selected-summary" id="selected-summary" aria-live="polite">
+            <span class="version-pill" id="product-version">v1.0.20</span>
+            <h3 id="product"></h3>
+            <p id="desc"></p>
+            <div class="feature-pills" id="feature-pills"></div>
+            <div class="blueprint-banner" id="blueprint-banner" hidden>
+              <strong>Görev Yollukları Yol Haritası:</strong> Geçici ve sürekli görev yollukları için gündelik, konaklama ve yol masrafı hesaplama motoru ile resmî PDF cetvel çıktısı geliştirme aşamasındadır.
+            </div>
+            <div class="summary-actions">
+              <a class="cta magnetic" id="download-cta" href="#indir">GitHub sürümünü indir <span aria-hidden="true">↗</span></a>
+              <button type="button" class="cta-secondary" id="inspect-cta">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+                Tam Ekran İncele
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. BÖLÜM: "3 ADIMDA KULLANIMA BAŞLA" ETKİLEŞİMLİ AKIŞ ŞEMASI -->
+      <section id="nasil-calisir" class="workflow-section reveal">
+        <div class="section-head">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            HIZLI BAŞLANGIÇ REHBERİ
+          </span>
+          <h2>3 Adımda Kullanıma Başla</h2>
+          <p>Karmaşık sunucu kurulumları veya üyelik bekleme süreçleri olmadan dakikalar içinde ilk cetvelinizi hazırlayın.</p>
+        </div>
+
+        <div class="workflow-grid">
+          <article class="step-card is-active">
+            <div class="step-top">
+              <span class="step-num">01.</span>
+              <span class="step-tag">Hızlı Kurulum</span>
+            </div>
+            <h3>İndir &amp; Aç</h3>
+            <p>GitHub üzerinden programın güncel Windows sürümünü indirin ve bilgisayarınızda doğrudan çalıştırın; harici veritabanı kurulumu gerektirmez.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-num">02.</span>
+              <span class="step-tag">Akıllı Kayıt</span>
+            </div>
+            <h3>Kurum ve Dönem Bilgisini Gir</h3>
+            <p>Okul/kurum bilgileri, yetkili imzalar, öğretmen kartları veya firma tanımları bir kez kaydedilir ve sonraki aylarda otomatik korunur.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-num">03.</span>
+              <span class="step-tag">Tek Tıkla Çıktı</span>
+            </div>
+            <h3>İmzaya Hazır Cetvel Oluştur</h3>
+            <p>Canlı kontrol panelleriyle tutarları doğrulayın; ödeme listesi, bordro ve piyasa araştırma tutanaklarını resmî düzende dışa aktarın.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. BÖLÜM: MİMARİ BENTO GRID ("NEDEN BU YAZILIMLAR?" / #avantajlar & #hakkinda) -->
+      <section id="avantajlar" class="bento-section reveal">
+        <span id="hakkinda" aria-hidden="true"></span>
+        <div class="section-head">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            NEDEN BU YAZILIMLAR?
+          </span>
+          <h2>Bir cetvelin arkasında pek çok işlem var.</h2>
+          <p>Okul ve ilçe millî eğitim müdürlüğü personelinin gerçek çalışma sırasına göre kurgulanan dört temel mimari ilke.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-span-7">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </svg>
+            </div>
+            <h3>Çevrimdışı Masaüstü Hızı</h3>
+            <p>Tarayıcı gecikmesi veya yoğun dönemlerde yavaşlayan sunucu beklemesi olmadan doğrudan Windows masaüstünde anlık tepki hızıyla çalışır; kurum ve personel kayıtlarınız saniyeler içinde açılır.</p>
+          </article>
+
+          <article class="bento-card bento-span-5">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <rect x="4" y="3" width="16" height="18" rx="2"/>
+                <path d="M8 7h8M8 12h2m4 0h2M8 16h2m4 0h2"/>
+              </svg>
+            </div>
+            <h3>Mevzuata Tam Uyumlu Formüller</h3>
+            <p>KDV matrahı, damga vergisi kesintileri, dönem sabitleri ve SGK meslek kodları ara değerlerde tam hassasiyetle hesaplanarak kuruş farkı hatalarını önler.</p>
+          </article>
+
+          <article class="bento-card bento-span-5">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3>Yerel Veri Güvenliği</h3>
+            <p>Öğretmen TC kimlik, banka IBAN, okul hizmet numaraları ve kurum imza bilgileri harici bulutlara gönderilmeden yalnızca kendi bilgisayarınızda saklanır.</p>
+          </article>
+
+          <article class="bento-card bento-span-7">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <path d="M9 15l2 2 4-4"/>
+              </svg>
+            </div>
+            <h3>Tek Tıkla İmzaya Hazır Çıktılar</h3>
+            <p>Ödeme listeleri, kişisel ek ders bordroları, doğrudan temin onay belgeleri ve görev yolluğu PDF cetvelleri doğrudan resmî denetim düzenine uygun şekilde üretilir.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 6. BÖLÜM: CANLI GITHUB İNDİRME MERKEZİ (#indir) -->
+      <section id="indir" class="downloads-section reveal">
+        <div class="downloads-header">
+          <div>
+            <span class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              DOĞRUDAN GITHUB SÜRÜMLERİ
+            </span>
+            <h2>Programları indirin</h2>
+            <p>Windows için kararlı sürümleri ve canlı sürüm istatistiklerini doğrudan GitHub üzerinden takip edin.</p>
+          </div>
+          <span class="os-badge">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M3 5.5 10.5 4.4v7.1H3V5.5zm0 13 7.5 1.1v-7.1H3v6zm8.4 1.2L21 21v-8.5h-9.6v7.2zm0-15.4v7.2H21V3l-9.6 1.3z"/>
+            </svg>
+            Windows 10 / 11 Uyumlu
+          </span>
+        </div>
+        <div id="rows"></div>
+      </section>
+
+      <!-- 7. BÖLÜM: SIK SORULAN SORULAR (AKORDEON / #sss) -->
+      <section id="sss" class="faq-section reveal">
+        <div class="section-head">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            MERAK EDİLENLER
+          </span>
+          <h2>Sık Sorulan Sorular</h2>
+          <p>Okul yöneticileri, mutemetler ve idari personelin en sık sorduğu soruların yanıtları.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-question">
+              <span>Programlar internet bağlantısı olmadan çalışır mı?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Evet. EDHS, DoğruFatura ve DoğruTemin tamamen yerel Windows masaüstü mimarisiyle geliştirilmiştir. İndirip bilgisayarınıza kurduktan sonra internet bağlantısına ihtiyaç duymadan tüm hesaplama ve çıktı işlemlerini anında gerçekleştirebilirsiniz.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Öğretmen ve kurum verilerimiz harici bir sunucuya gönderiliyor mu?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Hayır. Girdiğiniz öğretmen kimlik/IBAN bilgileri, okul hizmet numaraları, fatura kayıtları ve harcama belgeleri yalnızca kendi bilgisayarınızdaki yerel veri dosyalarında saklanır; üçüncü taraf bulut sunucularına aktarılmaz.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Yeni dönem katsayıları veya mevzuat güncellemeleri nasıl yapılıyor?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Programların içindeki <em>Dönem Sabitleri</em> ve <em>Ayarlar</em> panellerinden yeni katsayıları doğrudan güncelleyebilirsiniz. Ayrıca yeni özellik ve mevzuat iyileştirmeleri yayınlandığında bu sayfadaki İndirmeler bölümünden güncel sürümü tek tıkla edinebilirsiniz.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Kurumumuza özel uyarlama veya teknik destek alabilir miyiz?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">
+              Elbette. Sağ üstteki veya aşağıdaki <strong>WhatsApp İletişim</strong> düğmesi üzerinden doğrudan ulaşarak görüş, öneri ve kurum ihtiyaçlarınızı iletebilirsiniz.
+            </div>
+          </details>
+        </div>
+
+        <!-- Hızlı WhatsApp Destek Şeridi -->
+        <div class="support-banner">
+          <div>
+            <h3>Sorunuz veya öneriniz mi var?</h3>
+            <p>Kurulum, kullanım veya yeni özellik talepleriniz için doğrudan WhatsApp üzerinden iletişime geçebilirsiniz.</p>
+          </div>
+          <a class="cta magnetic" href="https://wa.me/905537843860" target="_blank" rel="noopener noreferrer">
+            WhatsApp ile Yazın <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <span class="footer-crest" data-crest-slot="footer" aria-hidden="true"></span>
+      <span>Created by <strong>Murat ÇALIMLIER</strong> — Masaüstü Yazılım Atölyesi</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://github.com/m-calimlier/kamu-yazilimlari-vitrini" target="_blank" rel="noopener noreferrer">GitHub Deposu ↗</a>
+      <a href="https://wa.me/905537843860" target="_blank" rel="noopener noreferrer">WhatsApp İletişim ↗</a>
+    </div>
+  </footer>
+
+  <!-- Tam Ekran Lightbox İnceleme Penceresi -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <div class="lightbox-title" id="lightbox-title">
+          <span class="mark" aria-hidden="true">▦</span>
+          <span id="lb-program-name">Ek Ders Hakediş Sistemi (EDHS)</span>
+          <span class="version-pill" id="lb-program-version">v1.0.20</span>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" class="lb-btn" id="lb-prev" aria-label="Önceki program ekranı">← Önceki</button>
+          <button type="button" class="lb-btn" id="lb-next" aria-label="Sonraki program ekranı">Sonraki →</button>
+          <button type="button" class="lb-btn" id="lb-close" aria-label="Tam ekran görünümü kapat">Kapat ✕</button>
+        </div>
+      </div>
+      <div class="lightbox-stage" id="lb-stage">
+        <img id="lb-image" src="ek-ders-gercek.png" alt="">
+      </div>
+      <div class="lightbox-footer">
+        <span id="lb-description"></span>
+        <a class="row-download-btn" id="lb-download" href="#" target="_blank" rel="noopener noreferrer">GitHub sürümünü indir ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* ==========================================================================
+       1. ÖZEL ALTIN ARMA MÜHRÜ (SVG + TEK SEFERLİK arma.jpg OTOMATİK DESTEĞİ)
+       ========================================================================== */
+    function buildGoldCrestSvg(uid) {
+      return `
+        <svg viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <radialGradient id="navyBg-${uid}" cx="50%" cy="42%" r="58%">
+              <stop offset="0%" stop-color="#142742"/>
+              <stop offset="100%" stop-color="#060f1c"/>
+            </radialGradient>
+            <linearGradient id="goldBevel-${uid}" x1="15%" y1="10%" x2="85%" y2="90%">
+              <stop offset="0%" stop-color="#fff0c2"/>
+              <stop offset="32%" stop-color="#e8c683"/>
+              <stop offset="68%" stop-color="#b88938"/>
+              <stop offset="100%" stop-color="#f6dc9b"/>
+            </linearGradient>
+            <linearGradient id="goldRich-${uid}" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffe7a6"/>
+              <stop offset="50%" stop-color="#d4a752"/>
+              <stop offset="100%" stop-color="#8c6422"/>
+            </linearGradient>
+            <path id="topArc-${uid}" d="M 38,120 A 82,82 0 1,1 202,120"/>
+            <path id="bottomArc-${uid}" d="M 32,124 A 88,88 0 0,0 208,124"/>
+          </defs>
+
+          <circle cx="120" cy="120" r="115" fill="url(#navyBg-${uid})" stroke="url(#goldBevel-${uid})" stroke-width="4.5"/>
+          <circle cx="120" cy="120" r="108" stroke="url(#goldBevel-${uid})" stroke-width="1.4" stroke-opacity="0.85"/>
+          <circle cx="120" cy="120" r="97" stroke="url(#goldBevel-${uid})" stroke-width="1.2" stroke-opacity="0.65"/>
+          <circle cx="120" cy="120" r="71" stroke="url(#goldBevel-${uid})" stroke-width="2"/>
+          <circle cx="120" cy="120" r="66" stroke="url(#goldBevel-${uid})" stroke-width="0.9" stroke-dasharray="2 3"/>
+
+          <!-- Üst ve Alt Dairesel Tipografi -->
+          <text fill="url(#goldBevel-${uid})" font-family="Cinzel, Georgia, serif" font-size="14.5" font-weight="700" letter-spacing="2.4">
+            <textPath href="#topArc-${uid}" startOffset="50%" text-anchor="middle">MURAT ÇALIMLIER</textPath>
+          </text>
+          <text fill="url(#goldBevel-${uid})" font-family="Cinzel, Georgia, serif" font-size="10.2" font-weight="700" letter-spacing="1.7">
+            <textPath href="#bottomArc-${uid}" startOffset="50%" text-anchor="middle">MASAÜSTÜ YAZILIM ATÖLYESİ</textPath>
+          </text>
+
+          <!-- Üst </> ve Alt <★> Rozetleri -->
+          <text x="120" y="61" text-anchor="middle" fill="url(#goldBevel-${uid})" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">&lt;/&gt;</text>
+          <text x="120" y="186" text-anchor="middle" fill="url(#goldBevel-${uid})" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700">&lt;★&gt;</text>
+
+          <!-- Yan Yıldızlar ve Defne Yaprakları -->
+          <polygon points="24,120 27,117 30,120 27,123" fill="url(#goldBevel-${uid})"/>
+          <polygon points="210,120 213,117 216,120 213,123" fill="url(#goldBevel-${uid})"/>
+          <path d="M42 146 C34 132 34 108 42 94 M198 146 C206 132 206 108 198 94" stroke="url(#goldBevel-${uid})" stroke-width="1.6" stroke-linecap="round"/>
+
+          <!-- İç Mühendislik Devreleri ve Dişliler -->
+          <g stroke="url(#goldRich-${uid})" stroke-width="1.2" opacity="0.85">
+            <path d="M120 69 V84 M110 72 L104 82 M130 72 L136 82"/>
+            <circle cx="120" cy="68" r="2" fill="url(#goldBevel-${uid})"/>
+            <circle cx="103" cy="83" r="1.8" fill="url(#goldBevel-${uid})"/>
+            <circle cx="137" cy="83" r="1.8" fill="url(#goldBevel-${uid})"/>
+            <path d="M68 120 H83 M72 110 L82 114 M72 130 L82 126"/>
+            <path d="M172 120 H157 M168 110 L158 114 M168 130 L158 126"/>
+            <circle cx="114" cy="100" r="11" stroke-dasharray="3.2 2.4" stroke-width="2.4"/>
+            <circle cx="96" cy="128" r="8" stroke-dasharray="2.6 2" stroke-width="2"/>
+          </g>
+
+          <!-- Merkez MÇ Monogramı & Dolma Kalem Ucu -->
+          <path d="M77 148 V93 H89 L115 131 L141 93 H153 V148 H142 V112 L119 144 H111 L88 112 V148 Z" fill="url(#goldBevel-${uid})" stroke="#07101d" stroke-width="1.2" stroke-linejoin="round"/>
+          <path d="M160 107 C152 99 135 99 127 110 C119 121 120 137 130 146 C139 153 153 152 161 143" stroke="url(#goldBevel-${uid})" stroke-width="6.5" stroke-linecap="round"/>
+          <path d="M144 151 C147 155 147 160 141 162" stroke="url(#goldBevel-${uid})" stroke-width="3.6" stroke-linecap="round"/>
+
+          <!-- Alt Merkez Dolma Kalem Ucu -->
+          <g transform="translate(120, 144)">
+            <rect x="-5" y="0" width="10" height="3.5" rx="1" fill="url(#goldBevel-${uid})"/>
+            <path d="M-4.5 4.5 L0 21 L4.5 4.5 Z" fill="url(#goldBevel-${uid})" stroke="#07101d" stroke-width="0.9"/>
+            <circle cx="0" cy="11" r="1.4" fill="#07101d"/>
+            <line x1="0" y1="12.2" x2="0" y2="20" stroke="#07101d" stroke-width="0.9"/>
+          </g>
+        </svg>`;
+    }
+
+    const crestSlots = document.querySelectorAll('[data-crest-slot]');
+    crestSlots.forEach((slot, idx) => {
+      slot.innerHTML = buildGoldCrestSvg(`${slot.dataset.crestSlot}-${idx}`);
+    });
+
+    // Tek bir HTTP kontrolüyle arma.jpg yüklüyse tüm yuvalara aktar; yoksa vektörel mühür korunur
+    (function probeCustomCrestImage() {
+      const probe = new Image();
+      probe.onload = () => {
+        crestSlots.forEach((slot) => {
+          const img = document.createElement('img');
+          img.src = probe.src;
+          img.alt = 'Murat ÇALIMLIER — Masaüstü Yazılım Atölyesi Arması';
+          slot.innerHTML = '';
+          slot.appendChild(img);
+        });
+      };
+      probe.src = 'arma.jpg';
+    })();
+
+    /* ==========================================================================
+       2. PROGRAM VERİLERİ (SABİT SÜRÜMLER + CANLI GITHUB REPO BAĞLANTILARI)
+       ========================================================================== */
+    const programs = [
+      {
+        name: 'DoğruFatura',
+        version: 'v1.2.1',
+        repo: 'DogruFatura',
+        url: 'https://github.com/m-calimlier/DogruFatura/releases/tag/v1.2.1',
+        image: 'dogrufatura-gercek.png',
+        fallbackKey: 'dogrufatura',
+        description: 'Fatura ve kurum bilgilerini kaydedin, KDV matrahı ve damga vergisi hesabını aynı ekranda tek fatura türüne kilitli ödeme listeleriyle takip edin.',
+        features: ['Canlı KDV & Damga Vergisi', 'Tek Fatura Türü Kilidi', 'Kurum Hizmet No Hafızası']
+      },
+      {
+        name: 'Ek Ders Hakediş Sistemi (EDHS)',
+        version: 'v1.0.20',
+        repo: 'Ek-Ders-Hakedis-Sistemi',
+        url: 'https://github.com/m-calimlier/Ek-Ders-Hakedis-Sistemi/releases/tag/v1.0.20',
+        image: 'ek-ders-gercek.png',
+        fallbackKey: 'edhs',
+        description: 'Ücretli öğretmen ve usta öğreticilerin bilgilerini, dönem sabitlerini ve aylık ders girişlerini tek ekrandan yönetin; kişisel bordro ve çıktıları hazırlayın.',
+        features: ['Temel Eğitim & DYK Modülleri', 'SGK Meslek Kodu & IBAN Kaydı', 'Anlık Önizleme & Kişisel Bordro']
+      },
+      {
+        name: 'DoğruTemin',
+        version: 'v4.5.0',
+        repo: 'DogruTemin',
+        url: 'https://github.com/m-calimlier/DogruTemin/releases/tag/v4.5.0',
+        image: 'dogrutemin-gercek.png',
+        fallbackKey: 'dogrutemin',
+        description: 'Mal ve hizmet kalemlerini, firma tekliflerini, onay belgelerini ve harcama tutanaklarını doğrudan temin sürecine uygun olarak bir arada yönetin.',
+        features: ['Yaklaşık Maliyet & Teklif Kıyaslama', 'Onay & Harcama Belgesi Takibi', 'Resmî Piyasa Araştırma Çıktıları']
+      },
+      {
+        name: 'Görev Yollukları',
+        version: 'Geliştiriliyor',
+        repo: null,
+        url: null,
+        image: null,
+        fallbackKey: null,
+        description: 'Geçici ve sürekli görev yolluğunu mevzuat katsayılarıyla hesaplayın, yolculuk ve konaklama kalemlerini düzenli PDF cetveli olarak alın.',
+        features: ['Geçici & Sürekli Görev Yolluğu', 'Otomatik Gündelik & Yol Hesabı', 'İmzaya Hazır PDF Cetveli']
+      }
+    ];
+
+    /* ==========================================================================
+       3. 3 KADEMELİ DAYANIKLI GÖRSEL YÜKLEYİCİ & BİREBİR MASAÜSTÜ ARAYÜZ REPLİKASI
+       ========================================================================== */
+    function buildDesktopReplicaHtml(key, compact) {
+      const cls = compact ? 'mock-desktop-shell is-compact' : 'mock-desktop-shell';
+      if (key === 'dogrufatura') {
+        return `
+          <div class="${cls}" aria-label="DoğruFatura arayüz görünümü">
+            <aside class="mock-sidebar">
+              <div class="mock-app-brand"><span class="mock-app-badge">DF</span><strong>DoğruFatura</strong></div>
+              <div class="mock-nav-item">ANA EKRAN</div>
+              <div class="mock-nav-item is-active">FATURA GİRİŞİ</div>
+              <div class="mock-nav-item">YETKİLİ / İMZA</div>
+              <div class="mock-nav-item">FATURA LİSTESİ</div>
+              <div class="mock-nav-item">OKUL / KURUM</div>
+              <div class="mock-nav-item">İŞLEM ARŞİVİ</div>
+              <div class="mock-nav-item">İSTATİSTİK</div>
+              <div class="mock-sidebar-foot">Created By<b>Murat ÇALIMLIER</b></div>
+            </aside>
+            <div class="mock-main">
+              <div class="mock-topbar">
+                <div class="mock-pill-box">Aktif Kurum: <strong>Cumhuriyet İlkokulu</strong></div>
+                <div class="mock-pill-gold">SÜRÜM v1.2.1</div>
+              </div>
+              <div class="mock-heading">
+                <h4>Fatura Girişi</h4>
+                <p>Aktif liste tek fatura türüne kilitlenir; farklı fatura türleri aynı ödeme listesinde birleştirilemez.</p>
+              </div>
+              <div class="mock-cols">
+                <div class="mock-card">
+                  <div class="mock-card-title">Fatura ve Kurum Bilgileri</div>
+                  <div class="mock-field-grid">
+                    <div class="mock-field"><label>Kurum Türü *</label><div class="mock-input-box">İlkokul</div></div>
+                    <div class="mock-field"><label>Okul / Kurum *</label><div class="mock-input-box">Cumhuriyet İlkokulu</div></div>
+                    <div class="mock-field"><label>Fatura Türü *</label><div class="mock-input-box">Su</div></div>
+                    <div class="mock-field"><label>Fatura No</label><div class="mock-input-box">SU-SIRKET</div></div>
+                    <div class="mock-field"><label>Vergi Kimlik No</label><div class="mock-input-box">2160367474</div></div>
+                    <div class="mock-field"><label>Hizmet / Tüketici No</label><div class="mock-input-box">000000180</div></div>
+                    <div class="mock-field"><label>Ödenecek Tutar *</label><div class="mock-input-box">1.200,00</div></div>
+                    <div class="mock-field"><label>KDV Tutarı *</label><div class="mock-input-box">200,00</div></div>
+                  </div>
+                </div>
+                <div class="mock-card">
+                  <div class="mock-card-title">Canlı Vergi Hesabı</div>
+                  <div class="mock-stat-box"><span>KDV Matrahı (Tutar − KDV)</span><strong>1.000,00 TL</strong></div>
+                  <div class="mock-stat-box"><span>Damga Vergisi (Matrah × 0,00948)</span><strong>9,48 TL</strong></div>
+                  <div class="mock-stat-box"><span>Ödeme Tutarı</span><strong>1.190,52 TL</strong></div>
+                  <div class="mock-ok-bar">✓ Hesaplama doğru. Ara değerler tam hassasiyetle korunur.</div>
+                  <div class="mock-gold-btn">Kaydet ve yeni fatura</div>
+                </div>
+              </div>
+            </div>
+          </div>`;
+      }
+
+      if (key === 'dogrutemin') {
+        return `
+          <div class="${cls}" aria-label="DoğruTemin arayüz görünümü">
+            <aside class="mock-sidebar">
+              <div class="mock-app-brand"><span class="mock-app-badge">DT</span><strong>DoğruTemin</strong></div>
+              <div class="mock-menu-group">İŞLEM MENÜSÜ</div>
+              <div class="mock-nav-item">ANA EKRAN</div>
+              <div class="mock-nav-item">KURUM BİLGİSİ</div>
+              <div class="mock-nav-item is-active">MAL / HİZMET BİLGİSİ</div>
+              <div class="mock-nav-item">FİRMALAR / TEKLİFLER</div>
+              <div class="mock-nav-item">ONAY BELGESİ</div>
+              <div class="mock-nav-item">ÇIKTILAR</div>
+              <div class="mock-sidebar-foot">DoğruTemin<b>Created by Murat ÇALIMLIER</b></div>
+            </aside>
+            <div class="mock-main">
+              <div class="mock-topbar">
+                <div class="mock-pill-box">AKTİF İŞLEM: <strong>ÖRNEK — Kırtasiye ve Temizlik Malzemesi Alımı</strong></div>
+                <div class="mock-pill-gold">HAZIRLIK %100</div>
+              </div>
+              <div class="mock-heading">
+                <h4>MAL / HİZMET BİLGİSİ</h4>
+                <p>İş başlığı, mal/hizmet kalemleri ve görevlendirme / harcama belgesi bilgilerini yönetin.</p>
+              </div>
+              <div class="mock-cols">
+                <div class="mock-card">
+                  <div class="mock-card-title">MAL / HİZMET GİRİŞİ</div>
+                  <div class="mock-field-grid">
+                    <div class="mock-field is-full"><label>Mal / Hizmet Adı</label><div class="mock-input-box">A4 fotokopi kâğıdı</div></div>
+                    <div class="mock-field is-full"><label>Özelliği</label><div class="mock-input-box">80 g/m², 500 yaprak</div></div>
+                    <div class="mock-field"><label>Miktarı</label><div class="mock-input-box">60</div></div>
+                    <div class="mock-field"><label>Birimi</label><div class="mock-input-box">Paket</div></div>
+                  </div>
+                  <div class="mock-gold-btn" style="margin-top:auto">EKLE</div>
+                </div>
+                <div class="mock-card">
+                  <div class="mock-card-title">MAL / HİZMET KALEMLERİ (5 / 10 ürün)</div>
+                  <table class="mock-table">
+                    <thead><tr><th>#</th><th>Mal / Hizmet Adı</th><th>Birim</th><th>Miktar</th></tr></thead>
+                    <tbody>
+                      <tr><td>1</td><td>A4 fotokopi kâğıdı</td><td>Paket</td><td>60</td></tr>
+                      <tr><td>2</td><td>Yüzey temizleyici</td><td>Bidon</td><td>24</td></tr>
+                      <tr><td>3</td><td>Arşiv klasörü</td><td>Adet</td><td>80</td></tr>
+                      <tr><td>4</td><td>Çöp poşeti</td><td>Koli</td><td>10</td></tr>
+                      <tr><td>5</td><td>Temizlik eldiveni</td><td>Çift</td><td>30</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>`;
+      }
+
+      return `
+        <div class="${cls}" aria-label="Ek Ders Hakediş Sistemi (EDHS) arayüz görünümü">
+          <aside class="mock-sidebar">
+            <div class="mock-app-brand"><span class="mock-app-badge">ED</span><strong>Ek Ders Hakediş Sistemi</strong></div>
+            <div class="mock-menu-group">İŞLEM MENÜSÜ</div>
+            <div class="mock-nav-item is-active">VERİ GİRİŞİ</div>
+            <div class="mock-nav-item">KURUM VE İMZA BİLGİLERİ</div>
+            <div class="mock-nav-item">HAKEDİŞ HESAPLA</div>
+            <div class="mock-nav-item">ÖĞRETMEN LİSTESİ</div>
+            <div class="mock-nav-item">ÇIKTI</div>
+            <div class="mock-menu-group">DİĞER İŞLEMLER</div>
+            <div class="mock-nav-item">KİŞİSEL BORDRO</div>
+            <div class="mock-nav-item">DÖNEM SABİTLERİ</div>
+            <div class="mock-sidebar-foot">Sivaslı İlçe Milli Eğitim Müdürlüğü<b>Created by Murat ÇALIMLIER</b></div>
+          </aside>
+          <div class="mock-main">
+            <div class="mock-topbar">
+              <div class="mock-pill-box">HAKEDİŞ MODÜLÜ: <strong>Temel Eğitim Ücretli Öğretmen</strong></div>
+              <div class="mock-pill-gold">1 öğretmen · 1 aylık giriş</div>
+            </div>
+            <div class="mock-heading">
+              <h4>Veri Girişi</h4>
+              <p>Öğretmen kaydını oluşturun, ödeme dönemini ve aylık ders bilgilerini hazırlayın.</p>
+            </div>
+            <div class="mock-cols">
+              <div class="mock-card">
+                <div class="mock-card-title">Öğretmen Bilgileri</div>
+                <div class="mock-field-grid">
+                  <div class="mock-field is-full"><label>Modül Seçimi</label><div class="mock-input-box">Temel Eğitim Ücretli Öğretmen</div></div>
+                  <div class="mock-field"><label>Ad</label><div class="mock-input-box">Görünüm</div></div>
+                  <div class="mock-field"><label>Soyad</label><div class="mock-input-box">Deneme Öğretmeni</div></div>
+                  <div class="mock-field is-full"><label>TC KİMLİK / BANKA IBAN</label><div class="mock-input-box">Kurum Kaydında Korunuyor</div></div>
+                  <div class="mock-field is-full"><label>SGK MESLEK KODU (1. DÖNEM)</label><div class="mock-input-box">2341.01 — Sınıf Öğretmeni</div></div>
+                </div>
+                <div class="mock-gold-btn" style="margin-top:auto">Öğretmeni Kaydet</div>
+              </div>
+              <div class="mock-card">
+                <div class="mock-card-title">Aylık Ders Bilgileri</div>
+                <div class="mock-field-grid">
+                  <div class="mock-field"><label>DÖNEM</label><div class="mock-input-box">Eylül</div></div>
+                  <div class="mock-field"><label>YIL</label><div class="mock-input-box">2026</div></div>
+                  <div class="mock-field is-full"><label>GÜNDÜZ DERS SAATİ</label><div class="mock-input-box">84 Saat</div></div>
+                  <div class="mock-field is-full"><label>DESTEKLEME VE YETİŞTİRME KURSU</label><div class="mock-input-box">16 Saat</div></div>
+                </div>
+                <div class="mock-ok-bar">✓ Değişiklikler canlı önizlemeye yansıdı; bordro hazır.</div>
+              </div>
+            </div>
+          </div>
+        </div>`;
+    }
+
+    function bindResilientScreenshot(img) {
+      if (!img) return;
+      const fileName = img.dataset.file;
+      const programKey = img.dataset.programKey || 'edhs';
+      const isCompact = img.dataset.compact === '1';
+
+      const candidates = [
+        fileName,
+        `https://raw.githubusercontent.com/m-calimlier/kamu-yazilimlari-vitrini/main/${fileName}`,
+        `https://kamu-yazilimlari-vitrini.vercel.app/${fileName}`
+      ];
+      let attempt = 0;
+
+      img.onerror = function handleScreenError() {
+        attempt += 1;
+        if (attempt < candidates.length) {
+          img.src = candidates[attempt];
+          return;
+        }
+        img.onerror = null;
+        const container = img.parentElement;
+        if (container) {
+          container.innerHTML = buildDesktopReplicaHtml(programKey, isCompact);
+        }
+      };
+
+      if (img.complete && img.naturalWidth === 0) {
+        img.onerror();
+      }
+    }
+
+    document.querySelectorAll('img[data-file]').forEach(bindResilientScreenshot);
+
+    /* ==========================================================================
+       4. CANLI HESAPLAMA MOTORU (ROLLING NUMBER ANIMATION + GERÇEK FORMÜLLER)
+       ========================================================================== */
+    const trCurrency = new Intl.NumberFormat('tr-TR', {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2
+    });
+
+    const activeAnimations = new WeakMap();
+
+    function animateCurrency(el, targetValue) {
+      if (!el) return;
+      const startValue = Number(el.dataset.val || 0);
+      if (activeAnimations.has(el)) {
+        cancelAnimationFrame(activeAnimations.get(el));
+      }
+
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        el.dataset.val = String(targetValue);
+        el.textContent = `${trCurrency.format(targetValue)} TL`;
+        return;
+      }
+
+      const duration = 360;
+      const startTime = performance.now();
+
+      function step(now) {
+        const progress = Math.min((now - startTime) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = startValue + (targetValue - startValue) * eased;
+        el.textContent = `${trCurrency.format(current)} TL`;
+        if (progress < 1) {
+          activeAnimations.set(el, requestAnimationFrame(step));
+        } else {
+          el.dataset.val = String(targetValue);
+          el.textContent = `${trCurrency.format(targetValue)} TL`;
+        }
+      }
+
+      activeAnimations.set(el, requestAnimationFrame(step));
+    }
+
+    const simTabs = Array.from(document.querySelectorAll('.sim-tab'));
+    const simPanels = [
+      document.getElementById('sim-panel-0'),
+      document.getElementById('sim-panel-1'),
+      document.getElementById('sim-panel-2')
+    ];
+
+    function activateSimTab(idx) {
+      simTabs.forEach((t, i) => t.setAttribute('aria-selected', String(i === idx)));
+      simPanels.forEach((panel, i) => {
+        panel.hidden = i !== idx;
+      });
+    }
+
+    simTabs.forEach((tab, idx) => {
+      tab.addEventListener('click', () => activateSimTab(idx));
+      tab.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') {
+          const next = (idx + 1) % simTabs.length;
+          activateSimTab(next);
+          simTabs[next].focus();
+        } else if (e.key === 'ArrowLeft') {
+          const prev = (idx - 1 + simTabs.length) % simTabs.length;
+          activateSimTab(prev);
+          simTabs[prev].focus();
+        }
+      });
+    });
+
+    // Modül 1: DoğruFatura
+    let currentKdvRate = 20;
+    const dfAmountInput = document.getElementById('df-amount');
+    const dfAmountLabel = document.getElementById('df-amount-label');
+    const dfRateLabel = document.getElementById('df-rate-label');
+    const dfMatrahEl = document.getElementById('df-matrah');
+    const dfDamgaEl = document.getElementById('df-damga');
+    const dfNetEl = document.getElementById('df-net');
+
+    function updateDogruFaturaSim() {
+      const amount = Math.min(1e11, Math.max(0, Number(dfAmountInput.value) || 0));
+      dfAmountLabel.textContent = `${trCurrency.format(amount)} TL`;
+      const matrah = amount / (1 + currentKdvRate / 100);
+      const damga = matrah * 0.00948;
+      const net = Math.max(0, amount - damga);
+
+      animateCurrency(dfMatrahEl, matrah);
+      animateCurrency(dfDamgaEl, damga);
+      animateCurrency(dfNetEl, net);
+    }
+
+    dfAmountInput.addEventListener('input', updateDogruFaturaSim);
+
+    document.querySelectorAll('.rate-pill').forEach((pill) => {
+      pill.addEventListener('click', () => {
+        currentKdvRate = Number(pill.dataset.kdv);
+        dfRateLabel.textContent = `%${currentKdvRate} KDV`;
+        document.querySelectorAll('.rate-pill').forEach((p) => {
+          p.setAttribute('aria-pressed', String(p === pill));
+        });
+        updateDogruFaturaSim();
+      });
+    });
+
+    // Modül 2: EDHS
+    const edhsDayInput = document.getElementById('edhs-day');
+    const edhsDykInput = document.getElementById('edhs-dyk');
+    const edhsDayVal = document.getElementById('edhs-day-val');
+    const edhsDykVal = document.getElementById('edhs-dyk-val');
+    const edhsBrutEl = document.getElementById('edhs-brut');
+    const edhsTaxEl = document.getElementById('edhs-tax');
+    const edhsNetEl = document.getElementById('edhs-net');
+    const edhsTotalHours = document.getElementById('edhs-total-hours');
+
+    function updateEdhsSim() {
+      const dayHours = Number(edhsDayInput.value) || 0;
+      const dykHours = Number(edhsDykInput.value) || 0;
+      edhsDayVal.textContent = `${dayHours} Saat`;
+      edhsDykVal.textContent = `${dykHours} Saat`;
+      edhsTotalHours.textContent = String(dayHours + dykHours);
+
+      const brut = dayHours * 148.0 + dykHours * 243.0;
+      const totalTax = brut * 0.15 + brut * 0.00759;
+      const net = brut - totalTax;
+
+      animateCurrency(edhsBrutEl, brut);
+      animateCurrency(edhsTaxEl, totalTax);
+      animateCurrency(edhsNetEl, net);
+    }
+
+    edhsDayInput.addEventListener('input', updateEdhsSim);
+    edhsDykInput.addEventListener('input', updateEdhsSim);
+
+    // Modül 3: DoğruTemin
+    const bids = [
+      { firm: 'Anadolu Kırtasiye ve Büro Malz. Ltd. Şti.', amount: 48500 },
+      { firm: 'Ege Eğitim Gereçleri Tic. A.Ş.', amount: 44200 },
+      { firm: 'Uşak Merkez Tedarik Paz.', amount: 46800 }
+    ];
+    const dtAvgEl = document.getElementById('dt-avg');
+    const dtWithKdvEl = document.getElementById('dt-with-kdv');
+    const dtSavingsEl = document.getElementById('dt-savings');
+    const dtSelectedFirmEl = document.getElementById('dt-selected-firm');
+
+    function selectBid(idx) {
+      const avg = bids.reduce((acc, b) => acc + b.amount, 0) / bids.length;
+      const chosen = bids[idx];
+      const withKdv = chosen.amount * 1.2;
+      const savings = Math.max(0, avg - chosen.amount);
+
+      document.querySelectorAll('.bid-item').forEach((btn, i) => {
+        const active = i === idx;
+        btn.classList.toggle('is-lowest', active);
+        const badge = btn.querySelector('.bid-badge');
+        if (badge) badge.hidden = !active;
+      });
+
+      dtSelectedFirmEl.textContent = chosen.firm;
+      animateCurrency(dtAvgEl, avg);
+      animateCurrency(dtWithKdvEl, withKdv);
+      animateCurrency(dtSavingsEl, savings);
+    }
+
+    document.querySelectorAll('.bid-item').forEach((btn) => {
+      btn.addEventListener('click', () => selectBid(Number(btn.dataset.bidIdx)));
+    });
+
+    updateDogruFaturaSim();
+    updateEdhsSim();
+    selectBid(1);
+
+    /* ==========================================================================
+       5. PROGRAM SEÇİMİ, İNDİRME SATIRLARI & CANLI GITHUB API SÜRÜM SENKRONİZASYONU
+       ========================================================================== */
+    const tabsContainer = document.querySelector('.tabs');
+    const rowsContainer = document.querySelector('#rows');
+    const productTitleEl = document.querySelector('#product');
+    const productDescEl = document.querySelector('#desc');
+    const productVersionEl = document.querySelector('#product-version');
+    const featurePillsEl = document.querySelector('#feature-pills');
+    const blueprintBannerEl = document.querySelector('#blueprint-banner');
+    const downloadCtaEl = document.querySelector('#download-cta');
+    const inspectCtaEl = document.querySelector('#inspect-cta');
+
+    let selectedProgramIndex = 1;
+    const downloadRowRefs = [];
+
+    function selectProgram(index) {
+      selectedProgramIndex = index;
+      const item = programs[index];
+
+      productTitleEl.textContent = item.name;
+      productDescEl.textContent = item.description;
+      productVersionEl.textContent = item.version;
+
+      featurePillsEl.innerHTML = '';
+      item.features.forEach((feat) => {
+        const pill = document.createElement('span');
+        pill.className = 'feature-pill';
+        pill.textContent = feat;
+        featurePillsEl.appendChild(pill);
+      });
+
+      blueprintBannerEl.hidden = Boolean(item.url);
+
+      if (item.url) {
+        downloadCtaEl.href = item.url;
+        downloadCtaEl.target = '_blank';
+        downloadCtaEl.rel = 'noopener noreferrer';
+        downloadCtaEl.innerHTML = 'GitHub sürümünü indir <span aria-hidden="true">↗</span>';
+      } else {
+        downloadCtaEl.href = '#indir';
+        downloadCtaEl.removeAttribute('target');
+        downloadCtaEl.removeAttribute('rel');
+        downloadCtaEl.innerHTML = 'İndirme bilgileri <span aria-hidden="true">↓</span>';
+      }
+
+      inspectCtaEl.hidden = !item.image;
+
+      Array.from(tabsContainer.children).forEach((btn, idx) => {
+        btn.setAttribute('aria-pressed', String(idx === index));
+      });
+
+      document.querySelectorAll('.fan-card').forEach((card) => {
+        const isSelected = Number(card.dataset.program) === index;
+        card.classList.toggle('is-selected', isSelected);
+        card.setAttribute('aria-pressed', String(isSelected));
+      });
+    }
+
+    programs.forEach((item, index) => {
+      const tabBtn = document.createElement('button');
+      tabBtn.type = 'button';
+      tabBtn.textContent = item.name;
+      tabBtn.addEventListener('click', () => selectProgram(index));
+      tabsContainer.appendChild(tabBtn);
+
+      const row = document.createElement('div');
+      row.className = 'row';
+
+      const info = document.createElement('div');
+      info.className = 'row-info';
+
+      const titleLine = document.createElement('div');
+      titleLine.className = 'row-title-line';
+
+      const titleBold = document.createElement('b');
+      titleBold.textContent = item.name;
+      titleLine.appendChild(titleBold);
+
+      const verTag = document.createElement('span');
+      verTag.className = 'row-version';
+      verTag.textContent = item.version;
+      titleLine.appendChild(verTag);
+
+      const liveStat = document.createElement('span');
+      liveStat.className = 'row-live-stat';
+      liveStat.hidden = true;
+      titleLine.appendChild(liveStat);
+
+      const descSpan = document.createElement('span');
+      descSpan.className = 'row-desc';
+      descSpan.textContent = item.description;
+
+      info.appendChild(titleLine);
+      info.appendChild(descSpan);
+      row.appendChild(info);
+
+      let linkEl = null;
+      if (item.url) {
+        linkEl = document.createElement('a');
+        linkEl.className = 'row-download-btn';
+        linkEl.href = item.url;
+        linkEl.target = '_blank';
+        linkEl.rel = 'noopener noreferrer';
+        linkEl.textContent = 'GitHub’da indir ↗';
+        row.appendChild(linkEl);
+      } else {
+        const soon = document.createElement('span');
+        soon.className = 'row-soon-pill';
+        soon.textContent = 'Sürüm yakında';
+        row.appendChild(soon);
+      }
+
+      rowsContainer.appendChild(row);
+      downloadRowRefs.push({ verTag, liveStat, linkEl });
+    });
+
+    async function syncLiveGitHubReleases() {
+      await Promise.all(
+        programs.map(async (item, index) => {
+          if (!item.repo) return;
+          try {
+            const res = await fetch(`https://api.github.com/repos/m-calimlier/${item.repo}/releases/latest`, {
+              headers: { Accept: 'application/vnd.github+json' }
+            });
+            if (!res.ok) return;
+            const data = await res.json();
+            if (!data || !data.tag_name) return;
+
+            item.version = data.tag_name;
+            if (data.html_url) {
+              item.url = data.html_url;
+            }
+
+            const refs = downloadRowRefs[index];
+            if (refs) {
+              refs.verTag.textContent = data.tag_name;
+              if (refs.linkEl && data.html_url) {
+                refs.linkEl.href = data.html_url;
+              }
+              const totalDownloads = Array.isArray(data.assets)
+                ? data.assets.reduce((sum, a) => sum + (Number(a.download_count) || 0), 0)
+                : 0;
+              const dateStr = data.published_at
+                ? new Date(data.published_at).toLocaleDateString('tr-TR', { year: 'numeric', month: 'short' })
+                : '';
+              const statParts = [];
+              if (dateStr) statParts.push(dateStr);
+              if (totalDownloads > 0) statParts.push(`${totalDownloads.toLocaleString('tr-TR')} indirme`);
+              if (statParts.length > 0) {
+                refs.liveStat.textContent = `● ${statParts.join(' • ')}`;
+                refs.liveStat.hidden = false;
+              }
+            }
+
+            const fanBadge = document.querySelector(`[data-ver-badge="${index}"]`);
+            if (fanBadge) {
+              fanBadge.textContent = data.tag_name;
+            }
+
+            if (selectedProgramIndex === index) {
+              selectProgram(index);
+            }
+          } catch (err) {
+            // Ağ erişimi kısıtlıysa sabit sürümler korunur
+          }
+        })
+      );
+    }
+
+    syncLiveGitHubReleases();
+
+    document.querySelectorAll('.fan-card').forEach((card) => {
+      card.addEventListener('click', (event) => {
+        const zoomTarget = event.target.closest('[data-open-lightbox]');
+        const idx = Number(card.dataset.program);
+        const wasAlreadySelected = selectedProgramIndex === idx;
+        selectProgram(idx);
+        if (zoomTarget || wasAlreadySelected) {
+          event.stopPropagation();
+          openLightbox(idx);
+        }
+      });
+    });
+
+    inspectCtaEl.addEventListener('click', () => {
+      if (programs[selectedProgramIndex]?.image) {
+        openLightbox(selectedProgramIndex);
+      }
+    });
+
+    selectProgram(1);
+
+    document.querySelectorAll('.step-card').forEach((card) => {
+      card.addEventListener('mouseenter', () => {
+        document.querySelectorAll('.step-card').forEach((c) => c.classList.remove('is-active'));
+        card.classList.add('is-active');
+      });
+    });
+
+    /* ==========================================================================
+       6. TAM EKRAN LIGHTBOX İNCELEME MODALI
+       ========================================================================== */
+    const lightboxEl = document.querySelector('#lightbox');
+    const lbStageEl = document.querySelector('#lb-stage');
+    const lbNameEl = document.querySelector('#lb-program-name');
+    const lbVersionEl = document.querySelector('#lb-program-version');
+    const lbDescEl = document.querySelector('#lb-description');
+    const lbDownloadEl = document.querySelector('#lb-download');
+    const lbPrevBtn = document.querySelector('#lb-prev');
+    const lbNextBtn = document.querySelector('#lb-next');
+    const lbCloseBtn = document.querySelector('#lb-close');
+
+    const visualPrograms = [0, 1, 2];
+    let currentLightboxIndex = 1;
+    let lastFocusedElement = null;
+
+    function renderLightbox(programIndex) {
+      currentLightboxIndex = programIndex;
+      const item = programs[programIndex];
+      if (!item || !item.image) return;
+
+      lbNameEl.textContent = item.name;
+      lbVersionEl.textContent = item.version;
+      lbDescEl.textContent = item.description;
+      lbDownloadEl.href = item.url;
+
+      lbStageEl.innerHTML = '';
+      const img = document.createElement('img');
+      img.dataset.file = item.image;
+      img.dataset.programKey = item.fallbackKey;
+      img.alt = `${item.name} gerçek ekran görüntüsü`;
+      lbStageEl.appendChild(img);
+      bindResilientScreenshot(img);
+      img.src = item.image;
+    }
+
+    function openLightbox(programIndex) {
+      lastFocusedElement = document.activeElement;
+      renderLightbox(programIndex);
+      lightboxEl.hidden = false;
+      document.body.style.overflow = 'hidden';
+      lbCloseBtn.focus();
+    }
+
+    function closeLightbox() {
+      lightboxEl.hidden = true;
+      document.body.style.overflow = '';
+      if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+        lastFocusedElement.focus();
+      }
+    }
+
+    document.querySelectorAll('[data-open-lightbox]').forEach((trigger) => {
+      if (trigger.classList.contains('fan-zoom-pill')) return;
+      const openHandler = () => openLightbox(Number(trigger.dataset.openLightbox));
+      trigger.addEventListener('click', openHandler);
+      trigger.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openHandler();
+        }
+      });
+    });
+
+    lbPrevBtn.addEventListener('click', () => {
+      const pos = visualPrograms.indexOf(currentLightboxIndex);
+      const prevIdx = visualPrograms[(pos - 1 + visualPrograms.length) % visualPrograms.length];
+      renderLightbox(prevIdx);
+      selectProgram(prevIdx);
+    });
+
+    lbNextBtn.addEventListener('click', () => {
+      const pos = visualPrograms.indexOf(currentLightboxIndex);
+      const nextIdx = visualPrograms[(pos + 1) % visualPrograms.length];
+      renderLightbox(nextIdx);
+      selectProgram(nextIdx);
+    });
+
+    lbCloseBtn.addEventListener('click', closeLightbox);
+
+    lightboxEl.addEventListener('click', (event) => {
+      if (event.target === lightboxEl) {
+        closeLightbox();
+      }
+    });
+
+    /* ==========================================================================
+       7. 3B MADALYON EĞİMİ, HERO 3B TILT, YÜZEN PUSULA & CANVAS
+       ========================================================================== */
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const heroMedallion = document.getElementById('hero-medallion');
+    if (heroMedallion && !prefersReducedMotion) {
+      heroMedallion.addEventListener('mousemove', (e) => {
+        const rect = heroMedallion.getBoundingClientRect();
+        const nx = (e.clientX - rect.left) / rect.width - 0.5;
+        const ny = (e.clientY - rect.top) / rect.height - 0.5;
+        heroMedallion.style.transform = `rotateX(${(-ny * 22).toFixed(1)}deg) rotateY(${(nx * 24).toFixed(1)}deg) scale(1.06)`;
+      });
+      heroMedallion.addEventListener('mouseleave', () => {
+        heroMedallion.style.transform = '';
+      });
+    }
+
+    const compassLinks = Array.from(document.querySelectorAll('.compass-link'));
+    const compassGlider = document.getElementById('compass-glider');
+
+    function moveCompassGlider(targetLink) {
+      if (!targetLink || !compassGlider) return;
+      compassLinks.forEach((l) => l.classList.toggle('is-active', l === targetLink));
+      compassGlider.style.width = `${targetLink.offsetWidth}px`;
+      compassGlider.style.transform = `translateX(${targetLink.offsetLeft - 5}px)`;
+    }
+
+    if (compassLinks.length > 0) {
+      requestAnimationFrame(() => moveCompassGlider(compassLinks[0]));
+      window.addEventListener('resize', () => {
+        const current = compassLinks.find((l) => l.classList.contains('is-active')) || compassLinks[0];
+        moveCompassGlider(current);
+      });
+    }
+
+    const heroShowcase = document.getElementById('hero-showcase');
+    if (heroShowcase && !prefersReducedMotion) {
+      heroShowcase.addEventListener('mousemove', (e) => {
+        const rect = heroShowcase.getBoundingClientRect();
+        const px = e.clientX - rect.left;
+        const py = e.clientY - rect.top;
+        heroShowcase.style.setProperty('--mx', `${px}px`);
+        heroShowcase.style.setProperty('--my', `${py}px`);
+
+        if (window.innerWidth < 900) return;
+        const nx = px / rect.width - 0.5;
+        const ny = py / rect.height - 0.5;
+        heroShowcase.style.transform = `rotateX(${(-ny * 3.4).toFixed(2)}deg) rotateY(${(nx * 4.0).toFixed(2)}deg)`;
+      });
+
+      heroShowcase.addEventListener('mouseleave', () => {
+        heroShowcase.style.transform = '';
+      });
+    }
+
+    document.querySelectorAll('.bento-card').forEach((card) => {
+      card.addEventListener('mousemove', (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--bx', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--by', `${e.clientY - rect.top}px`);
+      });
+    });
+
+    if (!prefersReducedMotion) {
+      document.querySelectorAll('.magnetic').forEach((btn) => {
+        btn.addEventListener('mousemove', (e) => {
+          const rect = btn.getBoundingClientRect();
+          const dx = (e.clientX - (rect.left + rect.width / 2)) * 0.16;
+          const dy = (e.clientY - (rect.top + rect.height / 2)) * 0.22;
+          btn.style.transform = `translate(${dx.toFixed(1)}px, ${dy.toFixed(1)}px)`;
+        });
+        btn.addEventListener('mouseleave', () => {
+          btn.style.transform = '';
+        });
+      });
+    }
+
+    const canvas = document.getElementById('ambient-canvas');
+    if (canvas && !prefersReducedMotion) {
+      const ctx = canvas.getContext('2d');
+      let width = 0;
+      let height = 0;
+      let dpr = 1;
+      const pointer = { x: -9999, y: -9999 };
+      let particles = [];
+
+      function resizeCanvas() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const count = Math.min(48, Math.max(20, Math.floor((width * height) / 36000)));
+        particles = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (Math.random() - 0.5) * 0.24,
+          vy: (Math.random() - 0.5) * 0.24,
+          r: Math.random() * 1.5 + 0.7
+        }));
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+      window.addEventListener('mousemove', (e) => {
+        pointer.x = e.clientX;
+        pointer.y = e.clientY;
+      });
+      window.addEventListener('mouseleave', () => {
+        pointer.x = -9999;
+        pointer.y = -9999;
+      });
+
+      resizeCanvas();
+
+      function drawAmbient() {
+        ctx.clearRect(0, 0, width, height);
+
+        const gridSize = 96;
+        ctx.strokeStyle = 'rgba(232, 198, 131, 0.026)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        for (let x = 0; x < width; x += gridSize) {
+          ctx.moveTo(x, 0);
+          ctx.lineTo(x, height);
+        }
+        for (let y = 0; y < height; y += gridSize) {
+          ctx.moveTo(0, y);
+          ctx.lineTo(width, y);
+        }
+        ctx.stroke();
+
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.x < 0) p.x = width;
+          if (p.x > width) p.x = 0;
+          if (p.y < 0) p.y = height;
+          if (p.y > height) p.y = 0;
+
+          const dxMouse = pointer.x - p.x;
+          const dyMouse = pointer.y - p.y;
+          const distMouse = Math.hypot(dxMouse, dyMouse);
+
+          if (distMouse < 180) {
+            const alpha = (1 - distMouse / 180) * 0.24;
+            ctx.strokeStyle = `rgba(255, 210, 122, ${alpha.toFixed(3)})`;
+            ctx.beginPath();
+            ctx.moveTo(p.x, p.y);
+            ctx.lineTo(pointer.x, pointer.y);
+            ctx.stroke();
+          }
+
+          for (let j = i + 1; j < particles.length; j++) {
+            const p2 = particles[j];
+            const d = Math.hypot(p.x - p2.x, p.y - p2.y);
+            if (d < 130) {
+              const alpha = (1 - d / 130) * 0.08;
+              ctx.strokeStyle = `rgba(232, 198, 131, ${alpha.toFixed(3)})`;
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(p2.x, p2.y);
+              ctx.stroke();
+            }
+          }
+
+          ctx.fillStyle = distMouse < 180 ? 'rgba(255, 210, 122, 0.72)' : 'rgba(232, 198, 131, 0.34)';
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        requestAnimationFrame(drawAmbient);
+      }
+
+      requestAnimationFrame(drawAmbient);
+    }
+
+    /* ==========================================================================
+       8. MOBİL MENÜ, SCROLL PROGRESS, AKTİF NAVİGASYON & LOCALHOST YENİLEME
+       ========================================================================== */
+    const menuToggle = document.querySelector('.menu-toggle');
+    const siteHeader = document.querySelector('.site-header');
+    const progressBar = document.getElementById('scroll-progress');
+
+    function closeMenu() {
+      siteHeader.classList.remove('menu-open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    }
+
+    menuToggle.addEventListener('click', () => {
+      const open = siteHeader.classList.toggle('menu-open');
+      menuToggle.setAttribute('aria-expanded', String(open));
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') {
+        if (!lightboxEl.hidden) {
+          closeLightbox();
+          return;
+        }
+        if (siteHeader.classList.contains('menu-open')) {
+          closeMenu();
+          menuToggle.focus();
+        }
+      } else if (!lightboxEl.hidden && event.key === 'ArrowLeft') {
+        lbPrevBtn.click();
+      } else if (!lightboxEl.hidden && event.key === 'ArrowRight') {
+        lbNextBtn.click();
+      }
+    });
+
+    document.addEventListener('click', (event) => {
+      if (!siteHeader.contains(event.target)) {
+        closeMenu();
+      }
+    });
+
+    document.querySelectorAll('#primary-navigation a').forEach((link) => {
+      link.addEventListener('click', closeMenu);
+    });
+
+    function handleScroll() {
+      const doc = document.documentElement;
+      const maxScroll = doc.scrollHeight - doc.clientHeight;
+      const ratio = maxScroll > 0 ? Math.min(1, Math.max(0, window.scrollY / maxScroll)) : 0;
+      if (progressBar) {
+        progressBar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+      }
+    }
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
+
+    const navLinks = Array.from(document.querySelectorAll('#primary-navigation a[href^="#"]'));
+    const observedSections = ['anasayfa', 'simulator', 'urunler', 'nasil-calisir', 'indir', 'sss']
+      .map((id) => document.getElementById(id))
+      .filter(Boolean);
+
+    function setActiveNav(id) {
+      navLinks.forEach((link) => {
+        if (link.getAttribute('href') === `#${id}`) {
+          link.setAttribute('aria-current', 'page');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+
+      const compassTarget =
+        compassLinks.find((c) => c.dataset.compass === id) ||
+        (id === 'nasil-calisir' ? compassLinks.find((c) => c.dataset.compass === 'urunler') : null) ||
+        (id === 'sss' ? compassLinks.find((c) => c.dataset.compass === 'indir') : null);
+      if (compassTarget) {
+        moveCompassGlider(compassTarget);
+      }
+    }
+
+    setActiveNav('anasayfa');
+
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.1 }
+      );
+
+      document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+      const sectionObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              setActiveNav(entry.target.id);
+            }
+          });
+        },
+        { rootMargin: '-32% 0px -52% 0px' }
+      );
+
+      observedSections.forEach((sec) => sectionObserver.observe(sec));
+    } else {
+      document.querySelectorAll('.reveal').forEach((el) => el.classList.add('is-visible'));
+    }
+
+    if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+      let initialSource;
+      async function checkLocalUpdate() {
+        try {
+          const r = await fetch(location.pathname, { cache: 'no-store' });
+          if (!r.ok) return;
+          const html = await r.text();
+          if (initialSource && html !== initialSource) {
+            location.reload();
+            return;
+          }
+          initialSource = html;
+        } catch (err) {
+          // Yerel sunucu kapalıysa sessizce yoksay
+        }
+      }
+      checkLocalUpdate();
+      setInterval(checkLocalUpdate, 1500);
+    }
+  </script>
+</body>
+</html>
