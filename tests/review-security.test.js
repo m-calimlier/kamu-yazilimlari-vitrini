@@ -15,6 +15,11 @@ test('forged administrator session cannot approve reviews', async () => {
   const res=response(); await admin({method:'POST',query:{action:'moderate'},headers:{cookie:'review_admin=forged.forged',origin:'https://example.test'},body:{id:1,decision:'approve'}},res);
   assert.equal(res.statusCode,401);
 });
+test('OAuth login refuses an untrusted host', async () => {
+  Object.assign(process.env,{GITHUB_OAUTH_CLIENT_ID:'test',GITHUB_OAUTH_CLIENT_SECRET:'a'.repeat(40),ADMIN_GITHUB_LOGIN:'owner',SITE_ORIGIN:'https://example.test',VERCEL_URL:'staged.vercel.app'});
+  const res=response();await admin({method:'GET',query:{action:'login'},headers:{host:'attacker.test'}},res);
+  assert.equal(res.statusCode,503);
+});
 test('a public repository cannot be used to store reviews', async () => {
   Object.assign(process.env,{REVIEW_GITHUB_TOKEN:'test',REVIEW_GITHUB_OWNER:'owner',REVIEW_GITHUB_REPO:'reviews'});
   let calls=0; global.fetch=async()=>{calls++;return {ok:true,status:200,json:async()=>({private:false})}};
