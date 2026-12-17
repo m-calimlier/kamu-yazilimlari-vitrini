@@ -6,7 +6,7 @@
 
 - [Ek Ders Hakediş Sistemi (EDHS)](https://github.com/m-calimlier/Ek-Ders-Hakedis-Sistemi/releases/tag/v1.0.20)
 - [DoğruFatura](https://github.com/m-calimlier/DogruFatura/releases/tag/v1.2.1)
-- [DoğruTemin](https://github.com/m-calimlier/DogruTemin/releases/tag/v4.5.0)
+- [DoğruTemin](https://github.com/m-calimlier/DogruTemin/releases/tag/v4.6.0)
 
 ## Yayınlama
 

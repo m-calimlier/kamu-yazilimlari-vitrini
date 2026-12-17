@@ -2671,7 +2671,7 @@
                 <span>03 / DOĞRUDAN TEMİN</span>
                 <b>DoğruTemin</b>
               </span>
-              <span class="fan-version-tag" data-ver-badge="2">v4.5.0</span>
+              <span class="fan-version-tag" data-ver-badge="2">v4.6.0</span>
             </span>
           </button>
           <button type="button" class="fan-card fan-far-right" data-program="3" aria-pressed="false">
@@ -3125,7 +3125,8 @@
       },
       {
         name: 'DoğruTemin',
-        version: 'v4.5.0',
+        version: 'v4.6.0',
+        releaseDate: '17/12/2026',
         repo: 'DogruTemin',
         url: 'https://github.com/m-calimlier/DogruTemin/releases/latest',
         image: 'dogrutemin-gercek.png',
@@ -3438,7 +3439,8 @@
 
       const liveStat = document.createElement('span');
       liveStat.className = 'row-live-stat';
-      liveStat.hidden = true;
+      liveStat.hidden = !item.releaseDate;
+      if (item.releaseDate) liveStat.textContent = `● ${item.releaseDate}`;
       titleLine.appendChild(liveStat);
 
       const descSpan = document.createElement('span');
@@ -3496,7 +3498,7 @@
                 ? data.assets.reduce((sum, a) => sum + (Number(a.download_count) || 0), 0)
                 : 0;
               const dateStr = data.published_at
-                ? new Date(data.published_at).toLocaleDateString('tr-TR', { year: 'numeric', month: 'short' })
+                ? new Date(data.published_at).toLocaleDateString('en-GB', { day: '2-digit', month: '2-digit', year: 'numeric', timeZone: 'Europe/Istanbul' })
                 : '';
               const statParts = [];
               if (dateStr) statParts.push(dateStr);
