@@ -2476,6 +2476,24 @@
     .download-group .row-desc { line-height:1.5; }
     @media(max-width:780px) { .download-groups { grid-template-columns:1fr; } .download-group { padding:18px; } }
 
+
+    .download-heading { display:flex; align-items:center; gap:14px; min-height:75px; padding:0 0 20px; border-bottom:1px solid rgba(186,203,224,.18); }
+    .download-heading-icon { flex:0 0 49px; width:49px; height:49px; display:grid; place-items:center; color:#e9c47b; border:1px solid rgba(220,183,107,.4); border-radius:13px; }
+    .download-heading-icon svg { width:23px; height:23px; }
+    .download-heading-kicker { display:block; color:#9baec5; letter-spacing:.13em; font-size:10px; margin-bottom:5px; }
+    .download-group .row { display:grid; grid-template-columns:minmax(0,1fr) minmax(95px, 38%); align-items:center; gap:8px 14px; padding:15px; margin-top:10px; background:#132842; border:1px solid #36516f; border-radius:12px; }
+    .download-group .row-info { grid-column:1; min-width:0; }
+    .download-group .download-preview { grid-column:2; grid-row:1 / span 2; width:100%; aspect-ratio:16/9; object-fit:cover; object-position:top; border:1px solid #526c87; border-radius:7px; background:#071525; }
+    .download-group .row-download-btn, .download-group .row-soon-pill { grid-column:1; justify-self:start; }
+    @media(max-width:480px) { .download-group .row { grid-template-columns:minmax(0,1fr) minmax(85px,38%); padding:12px; gap:8px; } .download-group .row-desc { font-size:12px; } .download-heading h3 { font-size:16px; } }
+
+
+    .ideas-callout { display:flex; gap:14px; margin-top:22px; padding:20px; border:1px solid rgba(233,196,123,.35); border-radius:14px; background:linear-gradient(120deg,rgba(219,179,97,.17),rgba(25,47,74,.85)); box-shadow:0 14px 34px rgba(0,0,0,.14); }
+    .ideas-icon { flex:0 0 39px; width:39px; height:39px; display:grid; place-items:center; color:#f1cd85; background:rgba(230,190,113,.12); border:1px solid rgba(230,190,113,.3); border-radius:11px; font-size:22px; }
+    .ideas-callout strong { display:block; color:#f1d497; font-size:16px; line-height:1.4; }
+    .ideas-callout p { margin:5px 0 10px; color:#c9d4e1; font-size:13px; line-height:1.5; }
+    .ideas-callout a { color:#f1cd85; font-size:13px; font-weight:700; text-decoration:underline; text-underline-offset:4px; }
+
   </style>
 </head>
 <body>
@@ -2868,17 +2886,15 @@
         </div>
         <div id="rows" class="download-groups">
           <section class="download-group" aria-labelledby="downloads-mem-title">
-            <h3 id="downloads-mem-title">İl / İlçe Millî Eğitim Müdürlükleri</h3>
-            <p class="download-group-intro">Millî eğitim müdürlüklerine yönelik programlar</p>
+            <div class="download-heading"><span class="download-heading-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 3.5h16v17H4zM6 7h12M6 11h12M6 15h12M6 18h12"/></svg></span><div><span class="download-heading-kicker">KAMU YAZILIMLARI</span><h3 id="downloads-mem-title">İl / İlçe Millî Eğitim Müdürlükleri</h3></div></div>
             <div id="download-mem"></div>
           </section>
           <section class="download-group" aria-labelledby="downloads-school-title">
-            <h3 id="downloads-school-title">Okul / Kurum Müdürlükleri</h3>
-            <p class="download-group-intro">Okul ve kurum müdürlüklerine yönelik programlar</p>
+            <div class="download-heading"><span class="download-heading-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5M6.5 9.5v10h11v-10"/></svg></span><div><span class="download-heading-kicker">KAMU YAZILIMLARI</span><h3 id="downloads-school-title">Okul / Kurum Müdürlükleri</h3></div></div>
             <div id="download-school"></div>
+            <div class="ideas-callout"><span class="ideas-icon" aria-hidden="true">✦</span><div><strong>Yeni program fikirleriniz mi var?</strong><p>Kurumunuzun ihtiyaç duyduğu programı birlikte düşünelim.</p><a href="#gorus-oneri" class="feedback-trigger">Görüş ve önerilerinizi iletin <span aria-hidden="true">↗</span></a></div></div>
           </section>
         </div>
-        <p class="institution-request">Yeni bir program fikriniz mi var? <a href="#gorus-oneri" class="feedback-trigger">Program isteklerinizi görüş / öneri bölümünden bize iletebilirsiniz. <span aria-hidden="true">↗</span></a></p>
       </section>
 
       <!-- Yerel onay akışı önizlemesi -->
@@ -3502,11 +3518,20 @@
 
       const descSpan = document.createElement('span');
       descSpan.className = 'row-desc';
-      descSpan.textContent = item.description;
+      const compactDescriptions = { DogruFatura: 'Fatura ve ödeme listeleri', 'Ek-Ders-Hakedis-Sistemi': 'Ücretli öğretmen hakedişleri', DogruTemin: 'Doğrudan temin işlemleri', TEHYS: 'Taşımalı eğitim hakedişleri', 'Gorev-Yolluklari-Hesaplama-Sistemi': 'Geçici ve sürekli görev yollukları' };
+      descSpan.textContent = compactDescriptions[item.repo] || item.description;
 
       info.appendChild(titleLine);
       info.appendChild(descSpan);
       row.appendChild(info);
+      if (item.image) {
+        const preview = document.createElement('img');
+        preview.className = 'download-preview';
+        preview.src = item.image;
+        preview.alt = item.name + ' gerçek program ekranı';
+        preview.loading = 'lazy';
+        row.appendChild(preview);
+      }
 
       let linkEl = null;
       if (item.url) {
