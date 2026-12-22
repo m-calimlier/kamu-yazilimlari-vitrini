@@ -13,7 +13,7 @@ module.exports = async function handler(req, res) {
   if (!user || !pass || !to) return res.status(503).json({ error: 'unavailable' });
   try {
     const transport = nodemailer.createTransport({ host: 'smtp.gmail.com', port: 465, secure: true, auth: { user, pass }, connectionTimeout: 7000, socketTimeout: 7000 });
-    await transport.sendMail({ from: user, to, subject: 'Web sitesi: Görüş ve öneri', text: `Mesaj:\n${message.trim()}\n\nİletişim adresi: ${email || 'Belirtilmedi'}${email ? '\n\nE-posta iletişim rızası: işaretlendi (metin sürümü: 2)' : ''}` });
+    await transport.sendMail({ from: user, to, subject: 'Web sitesi: Görüş ve öneri', text: `Mesaj:\n${message.trim()}\n\nİletişim adresi: ${email || 'Belirtilmedi'}${email ? '\n\nE-posta iletişim rızası: işaretlendi (metin sürümü: 3)' : ''}` });
     return res.status(200).json({ ok: true });
   } catch {
     console.error('Feedback delivery failed');
