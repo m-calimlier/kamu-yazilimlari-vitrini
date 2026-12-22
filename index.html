@@ -2466,6 +2466,16 @@
     .feedback-consent { display:flex !important; flex-direction:row !important; align-items:flex-start; gap:10px; line-height:1.5; font-size:13px; }.feedback-consent input { width:auto !important; margin-top:4px; accent-color:#d5ac61; }.privacy-link { border:0; padding:0; background:none; color:#edc77b; text-decoration:underline; cursor:pointer; font:inherit; }.privacy-dialog { max-width:600px; max-height:80vh; overflow:auto; }.privacy-dialog p { line-height:1.7; }
     @media(max-width:780px) { .institution-grid { grid-template-columns:1fr; }.institution-panel { padding:16px; }.institution-card { grid-template-columns:minmax(0,1fr) 36%; } }
 
+
+    .download-groups { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:18px; margin-top:22px; align-items:stretch; }
+    .download-group { min-width:0; padding:22px; border:1px solid rgba(214,177,102,.35); border-radius:16px; background:linear-gradient(155deg,#10213a,#0b1729); }
+    .download-group h3 { color:#efd397; font-size:clamp(16px,1.4vw,20px); line-height:1.3; margin:0; }
+    .download-group-intro { color:var(--text-secondary); font-size:13px; margin:7px 0 4px; }
+    .download-group .row { align-items:flex-start; flex-direction:column; gap:11px; padding:17px 0; }
+    .download-group .row-download-btn { font-size:13px; padding:8px 13px; }
+    .download-group .row-desc { line-height:1.5; }
+    @media(max-width:780px) { .download-groups { grid-template-columns:1fr; } .download-group { padding:18px; } }
+
   </style>
 </head>
 <body>
@@ -2608,14 +2618,109 @@
             KURUMLARIN İŞİNİ KOLAYLAŞTIRAN YAZILIMLAR
           </span>
           <h2>Her işin arkasında,<br><em>doğru bir program.</em></h2>
-          <p>Kurumunuza uygun yazılımı keşfedin. Bir program seçerek ayrıntılarını ve indirme bağlantısını inceleyin.</p>
+          <p>Gerçek ekranları inceleyin. Kartlara tıklayarak veya aşağıdaki sekmelerden ihtiyacınıza uygun programı yakından tanıyın.</p>
         </div>
 
-        <div class="institution-grid" aria-label="Kurumlara göre programlar">
-          <section class="institution-panel"><div class="institution-heading"><span class="institution-icon" aria-hidden="true">▤</span><div><small>KAMU YAZILIMLARI</small><h3>İl / İlçe Millî Eğitim Müdürlükleri</h3></div></div><div class="institution-list"><button class="institution-card " type="button" data-institution-program="0"><span class="institution-copy"><small>PROGRAMI İNCELE <span aria-hidden="true">↗</span></small><strong>DoğruFatura</strong><span>Fatura ve ödeme listeleri</span></span><span class="institution-image"><img src="dogrufatura-gercek.png" alt="DoğruFatura gerçek program ekranı" loading="lazy"></span></button><button class="institution-card " type="button" data-institution-program="1"><span class="institution-copy"><small>PROGRAMI İNCELE <span aria-hidden="true">↗</span></small><strong>Ek Ders Hakediş Sistemi (EDHS)</strong><span>Ücretli öğretmen hakedişleri</span></span><span class="institution-image"><img src="ek-ders-gercek.png" alt="Ek Ders Hakediş Sistemi (EDHS) gerçek program ekranı" loading="lazy"></span></button><button class="institution-card " type="button" data-institution-program="3"><span class="institution-copy"><small>PROGRAMI İNCELE <span aria-hidden="true">↗</span></small><strong>Taşımalı Eğitim Hakediş (TEHYS)</strong><span>Taşımalı eğitim hakedişleri</span></span><span class="institution-image"><img src="tehys-gercek.png" alt="Taşımalı Eğitim Hakediş (TEHYS) gerçek program ekranı" loading="lazy"></span></button><button class="institution-card " type="button" data-institution-program="4"><span class="institution-copy"><small>PROGRAMI İNCELE <span aria-hidden="true">↗</span></small><strong>Görev Yolluğu Hesaplayıcısı (GYH)</strong><span>Geçici ve sürekli görev yollukları</span></span><span class="institution-image"><img src="gyh-gercek.png" alt="Görev Yolluğu Hesaplayıcısı gerçek Geçici Görev ekranı" loading="lazy"></span></button></div></section>
-          <section class="institution-panel"><div class="institution-heading"><span class="institution-icon" aria-hidden="true">⌂</span><div><small>KAMU YAZILIMLARI</small><h3>Okul / Kurum Müdürlükleri</h3></div></div><div class="institution-list"><button class="institution-card featured" type="button" data-institution-program="2"><span class="institution-copy"><small>PROGRAMI İNCELE <span aria-hidden="true">↗</span></small><strong>DoğruTemin</strong><span>Doğrudan temin işlemlerini kolaylaştırın</span></span><span class="institution-image"><img src="dogrutemin-gercek.png" alt="DoğruTemin gerçek program ekranı" loading="lazy"></span></button></div><p class="institution-request">Yeni bir program fikriniz mi var? <a href="#gorus-oneri" class="feedback-trigger">Program isteklerinizi görüş / öneri bölümünden bize iletebilirsiniz. <span aria-hidden="true">↗</span></a></p></section>
+        <!-- Program ekranları yelpazesi -->
+        <div class="fan-gallery" aria-label="Gerçek program ekranları">
+          <button type="button" class="fan-card fan-left" data-program="0" aria-pressed="false">
+            <span class="fan-card-bar">
+              <i></i><i></i><i></i>
+              <span>DoğruFatura — Fatura Girişi</span>
+              <span class="fan-zoom-pill" data-open-lightbox="0">Büyüt ⤢</span>
+            </span>
+            <span class="fan-card-screen">
+              <img
+                src="dogrufatura-gercek.png"
+                data-program-key="dogrufatura"
+                data-file="dogrufatura-gercek.png"
+                data-compact="1"
+                width="1906"
+                height="1026"
+                alt="DoğruFatura gerçek fatura girişi ekranı"
+              >
+            </span>
+            <span class="fan-card-caption">
+              <span class="fan-card-meta">
+                <span>01 / FATURA İŞLEMLERİ</span>
+                <b>DoğruFatura</b>
+              </span>
+              <span class="fan-version-tag" data-ver-badge="0">v1.2.1</span>
+            </span>
+          </button>
+
+          <button type="button" class="fan-card fan-center is-selected" data-program="1" aria-pressed="true">
+            <span class="fan-card-bar">
+              <i></i><i></i><i></i>
+              <span>Ek Ders Hakediş Sistemi (EDHS)</span>
+              <span class="fan-zoom-pill" data-open-lightbox="1">Büyüt ⤢</span>
+            </span>
+            <span class="fan-card-screen">
+              <img
+                src="ek-ders-gercek.png"
+                data-program-key="edhs"
+                data-file="ek-ders-gercek.png"
+                data-compact="1"
+                width="1920"
+                height="1080"
+                alt="Ek Ders Hakediş Sistemi gerçek veri girişi ekranı"
+              >
+            </span>
+            <span class="fan-card-caption">
+              <span class="fan-card-meta">
+                <span>02 / EK DERS VE HAKEDİŞ</span>
+                <b>Ek Ders Hakediş Sistemi (EDHS)</b>
+              </span>
+              <span class="fan-version-tag" data-ver-badge="1">v1.0.20</span>
+            </span>
+          </button>
+
+          <button type="button" class="fan-card fan-right" data-program="2" aria-pressed="false">
+            <span class="fan-card-bar">
+              <i></i><i></i><i></i>
+              <span>DoğruTemin — Mal / Hizmet Bilgisi</span>
+              <span class="fan-zoom-pill" data-open-lightbox="2">Büyüt ⤢</span>
+            </span>
+            <span class="fan-card-screen">
+              <img
+                src="dogrutemin-gercek.png"
+                data-program-key="dogrutemin"
+                data-file="dogrutemin-gercek.png"
+                data-compact="1"
+                width="3840"
+                height="2160"
+                alt="DoğruTemin gerçek mal ve hizmet bilgisi ekranı"
+              >
+            </span>
+            <span class="fan-card-caption">
+              <span class="fan-card-meta">
+                <span>03 / DOĞRUDAN TEMİN</span>
+                <b>DoğruTemin</b>
+              </span>
+              <span class="fan-version-tag" data-ver-badge="2">v4.6.0</span>
+            </span>
+          </button>
+          <button type="button" class="fan-card fan-far-right" data-program="3" aria-pressed="false">
+            <span class="fan-card-bar">
+              <i></i><i></i><i></i>
+              <span>TEHYS — Hakediş Oluştur</span>
+              <span class="fan-zoom-pill" data-open-lightbox="3">Büyüt ⤢</span>
+            </span>
+            <span class="fan-card-screen">
+              <img src="tehys-gercek.png" data-program-key="tehys" data-file="tehys-gercek.png" data-compact="1" width="1907" height="1023" alt="TEHYS Hakediş Oluştur ekranı">
+            </span>
+            <span class="fan-card-caption">
+              <span class="fan-card-meta"><span>04 / TAŞIMALI EĞİTİM HAKEDİŞ</span><b>TEHYS</b></span>
+              <span class="fan-version-tag" data-ver-badge="3">v0.1.6+setup.1</span>
+            </span>
+          </button>
         </div>
-        <div class="stage-controls" hidden><button type="button" id="stage-prev">Önceki</button><button type="button" id="stage-next">Sonraki</button></div>
+
+        <div class="stage-controls" aria-label="Program ekranları arasında gezinme">
+          <button type="button" id="stage-prev" aria-label="Önceki program">‹</button>
+          <span>Program ekranları arasında gezinin</span>
+          <button type="button" id="stage-next" aria-label="Sonraki program">›</button>
+        </div>
 
         <!-- Program Seçimi & Detay Kartı -->
         <div class="gallery-selection">
@@ -2761,7 +2866,19 @@
             Windows 10 / 11 Uyumlu
           </span>
         </div>
-        <div id="rows"></div>
+        <div id="rows" class="download-groups">
+          <section class="download-group" aria-labelledby="downloads-mem-title">
+            <h3 id="downloads-mem-title">İl / İlçe Millî Eğitim Müdürlükleri</h3>
+            <p class="download-group-intro">Millî eğitim müdürlüklerine yönelik programlar</p>
+            <div id="download-mem"></div>
+          </section>
+          <section class="download-group" aria-labelledby="downloads-school-title">
+            <h3 id="downloads-school-title">Okul / Kurum Müdürlükleri</h3>
+            <p class="download-group-intro">Okul ve kurum müdürlüklerine yönelik programlar</p>
+            <div id="download-school"></div>
+          </section>
+        </div>
+        <p class="institution-request">Yeni bir program fikriniz mi var? <a href="#gorus-oneri" class="feedback-trigger">Program isteklerinizi görüş / öneri bölümünden bize iletebilirsiniz. <span aria-hidden="true">↗</span></a></p>
       </section>
 
       <!-- Yerel onay akışı önizlemesi -->
@@ -3063,6 +3180,7 @@
       },
       {
         name: 'DoğruTemin',
+        audience: 'school',
         version: 'v4.6.0',
         releaseDate: '17/12/2026',
         repo: 'DogruTemin',
@@ -3289,7 +3407,8 @@
        5. PROGRAM SEÇİMİ, İNDİRME SATIRLARI & CANLI GITHUB API SÜRÜM SENKRONİZASYONU
        ========================================================================== */
     const tabsContainer = document.querySelector('.tabs');
-    const rowsContainer = document.querySelector('#rows');
+    const downloadMem = document.querySelector('#download-mem');
+    const downloadSchool = document.querySelector('#download-school');
     const productTitleEl = document.querySelector('#product');
     const productDescEl = document.querySelector('#desc');
     const productVersionEl = document.querySelector('#product-version');
@@ -3405,7 +3524,7 @@
         row.appendChild(soon);
       }
 
-      rowsContainer.appendChild(row);
+      (item.audience === 'school' ? downloadSchool : downloadMem).appendChild(row);
       downloadRowRefs.push({ verTag, liveStat, linkEl });
     });
 
@@ -3482,8 +3601,6 @@
         openLightbox(selectedProgramIndex);
       }
     });
-
-    document.querySelectorAll('[data-institution-program]').forEach(card => card.addEventListener('click', () => { selectProgram(Number(card.dataset.institutionProgram)); document.querySelector('#selected-summary').scrollIntoView({behavior:'smooth',block:'center'}); }));
 
     document.querySelector('#stage-prev').addEventListener('click', () => selectProgram((Math.min(selectedProgramIndex, 3) + 3) % 4));
     document.querySelector('#stage-next').addEventListener('click', () => selectProgram((Math.min(selectedProgramIndex, 3) + 1) % 4));
