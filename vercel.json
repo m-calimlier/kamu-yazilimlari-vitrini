@@ -7,8 +7,35 @@
     },
     {
       "source": "/yonetim.html",
-      "has": [{ "type": "host", "value": "kamuyazilim.vercel.app" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "kamuyazilim\\.vercel\\.app"
+        }
+      ],
       "destination": "https://kamu-yazilimlari-vitrini.vercel.app/yonetim.html",
+      "permanent": false
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "kamu-yazilimlari-vitrini\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://kamuyazilim.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "kamu-yazilimlari-vitrini\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://kamuyazilim.vercel.app/",
       "permanent": false
     }
   ]
