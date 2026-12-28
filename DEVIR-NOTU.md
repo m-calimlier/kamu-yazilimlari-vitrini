@@ -8,7 +8,7 @@ Bu proje, Murat ÇALIMLIER tarafından geliştirilen, il/ilçe millî eğitim m�
 - Ana dal: `main`. Statik HTML/CSS/JS; derleme veya bağımlılık gerekmez.
 - Yerel önizleme için klasörde `python -m http.server 8765` çalıştırıp `http://localhost:8765/` açılabilir.
 - Eski ChatGPT Sites yayını: https://murat-calimlier-program-vitrini.ripecloud16.chatgpt.site/ (GitHub'daki son indirme değişiklikleri bu eski yayında doğrulanmadı).
-- Vercel üretim adresi: https://kamu-yazilimlari-vitrini.vercel.app/ . 13 Aralık 2026'da Vercel üretim yayınının başarılı olduğu panelde görüldü. Proje `mcalimlier-4436` Hobby hesabında, GitHub deposunun `main` dalına bağlıdır. Framework: Other; kök dizin: `/`; derleme komutu yok. Main güncellemeleri otomatik yayınlanır.
+- Vercel üretim adresi: https://kamuyazilim.vercel.app/ . Eski ana sayfa ve /index.html adresi yeni adrese yönlenir. Yönetici kısa bağlantısı https://kamuyazilim.vercel.app/yonetim olup GitHub OAuth uyumluluğu için eski alan adındaki /yonetim.html sayfasına yönlenir. SITE_ORIGIN ve GitHub OAuth geri dönüş adresi eski alan adına bağlıdır; bu alan adını ve API/yönetici yollarını değiştirmeden önce giriş ve oturum kontrollerini doğrula. Proje `mcalimlier-4436` Hobby hesabında, GitHub deposunun `main` dalına bağlıdır. Framework: Other; kök dizin: `/`; Main güncellemeleri otomatik yayınlanır.
 
 ## Tasarım ve tercihler
 
