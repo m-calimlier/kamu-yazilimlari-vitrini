@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yeni adresimize yönlendiriliyorsunuz</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://kamuyazilim.vercel.app/">
+  <meta name="theme-color" content="#081424">
+  <style>
+    *{box-sizing:border-box} body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 50% 5%,#182e49,#081424 60%);color:#f5f7fb;font:16px/1.6 'Segoe UI',sans-serif}
+    main{text-align:center;width:min(100%,510px);padding:42px 28px;background:#101f34;border:1px solid #665940;border-radius:22px;box-shadow:0 24px 70px #0005}
+    .mark{width:72px;height:72px;object-fit:cover;border-radius:50%;border:1px solid #b2965e;margin-bottom:12px}.eyebrow{color:#d8b56d;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+    h1{font-size:clamp(24px,5vw,32px);line-height:1.25;margin:13px 0;color:#f2d28a}p{color:#becbda;margin:0 0 20px}.address{display:block;color:#fff;font-weight:650;margin:3px 0 22px;overflow-wrap:anywhere}
+    .spinner{width:24px;height:24px;border:2px solid #526479;border-top-color:#eac77f;border-radius:50%;margin:0 auto 20px;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+    a{display:inline-block;background:#e5bd72;color:#0b1829;padding:10px 18px;border-radius:9px;text-decoration:none;font-weight:700}a:focus-visible{outline:3px solid white;outline-offset:4px}
+    @media(prefers-reduced-motion:reduce){.spinner{animation:none}}
+  </style>
+</head>
+<body>
+  <main aria-labelledby="title">
+    <img class="mark" src="/arma.jpg" alt="" width="72" height="72">
+    <div class="eyebrow">Murat ÇALIMLIER · Masaüstü Yazılım Atölyesi</div>
+    <h1 id="title">Yeni adresimize yönlendiriliyorsunuz</h1>
+    <p>Site adresimiz daha kısa ve kolay hatırlanır hâle geldi.</p>
+    <span class="address">kamuyazilim.vercel.app</span>
+    <div class="spinner" aria-hidden="true"></div>
+    <p>Yeni sitemiz birazdan açılacak.</p>
+    <a id="continue" href="https://kamuyazilim.vercel.app/">Yeni siteye şimdi git →</a>
+    <noscript><p>Otomatik yönlendirme için JavaScript gerekir; yukarıdaki bağlantıyı kullanabilirsiniz.</p></noscript>
+  </main>
+  <script>
+    (() => {
+      const destination = 'https://kamuyazilim.vercel.app/' + location.search + location.hash;
+      document.getElementById('continue').href = destination;
+      window.setTimeout(() => location.replace(destination), 1400);
+    })();
+  </script>
+</body>
+</html>

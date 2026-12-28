@@ -24,7 +24,7 @@
           "value": "kamu-yazilimlari-vitrini\\.vercel\\.app"
         }
       ],
-      "destination": "https://kamuyazilim.vercel.app/",
+      "destination": "https://kamu-yazilimlari-vitrini.vercel.app/yonlendiriliyor.html",
       "permanent": false
     },
     {
@@ -35,7 +35,7 @@
           "value": "kamu-yazilimlari-vitrini\\.vercel\\.app"
         }
       ],
-      "destination": "https://kamuyazilim.vercel.app/",
+      "destination": "https://kamu-yazilimlari-vitrini.vercel.app/yonlendiriliyor.html",
       "permanent": false
     }
   ]
