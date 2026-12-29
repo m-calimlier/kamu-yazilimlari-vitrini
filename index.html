@@ -3102,28 +3102,29 @@
 
   <script>
     (async function displayVisitCount() {
-      if (location.hostname !== 'www.mebyazilim.com.tr' || typeof crypto.randomUUID !== 'function') return;
+      if (location.hostname !== 'www.mebyazilim.com.tr') return;
       const storageKey = 'mebyazilim-visit-id';
-      let visitId = crypto.randomUUID();
+      let visitId = globalThis.crypto?.randomUUID?.();
       let counted = false;
       try {
         visitId = sessionStorage.getItem(storageKey) || visitId;
-        sessionStorage.setItem(storageKey, visitId);
+        if (visitId) sessionStorage.setItem(storageKey, visitId);
         counted = sessionStorage.getItem(`${storageKey}-counted`) === '1';
       } catch {
         // The counter still works when browser storage is unavailable.
       }
 
       try {
-        const request = counted ? undefined : {
+        const recorded = !counted && visitId ? await fetch('/api/visits', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ visitId })
-        };
-        const response = await fetch('/api/visits', request);
+          body: JSON.stringify({ visitId }),
+          signal: AbortSignal.timeout?.(3500)
+        }).catch(() => null) : null;
+        const response = recorded?.ok ? recorded : await fetch('/api/visits');
         if (!response.ok) return;
         const { count } = await response.json();
-        if (!Number.isSafeInteger(count) || count < 1) return;
+        if (!Number.isSafeInteger(count) || count < 0) return;
         const formattedCount = count.toLocaleString('tr-TR');
         document.getElementById('site-visit-count').textContent = formattedCount;
         const digits = document.getElementById('site-visit-digits');
@@ -3147,7 +3148,14 @@
           }, { threshold: 0.5 });
           observer.observe(counter);
         }
-        if (!counted) sessionStorage.setItem(`${storageKey}-counted`, '1');
+        if (location.hash === '#ziyaret-sayaci') {
+          const alignFooter = () => {
+            if (location.hash === '#ziyaret-sayaci') counter.scrollIntoView({ block: 'start', behavior: 'instant' });
+          };
+          alignFooter();
+          if (document.readyState !== 'complete') window.addEventListener('load', alignFooter, { once: true });
+        }
+        if (recorded?.ok) sessionStorage.setItem(`${storageKey}-counted`, '1');
       } catch {
         // Leave the counter hidden when the service is unavailable.
       }
