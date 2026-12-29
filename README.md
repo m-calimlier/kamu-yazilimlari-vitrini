@@ -2,6 +2,8 @@
 
 İl ve ilçe millî eğitim müdürlükleri ile okullarda görev yapan personelin iş yükünü hafifletmek için geliştirilen masaüstü programlarının tanıtım sitesi.
 
+[Web sitesi](https://www.mebyazilim.com.tr/)
+
 ## Programlar
 
 - [Ek Ders Hakediş Sistemi (EDHS)](https://github.com/m-calimlier/Ek-Ders-Hakedis-Sistemi/releases/tag/v1.0.20)
