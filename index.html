@@ -134,7 +134,7 @@
     /* Alt Orta Yüzen Cam Bölüm Pusulası */
     .section-compass {
       position: fixed;
-      bottom: 20px;
+      bottom: calc(20px + env(safe-area-inset-bottom, 0px));
       left: 50%;
       transform: translateX(-50%);
       z-index: 55;
@@ -2118,8 +2118,9 @@
     footer {
       max-width: 1340px;
       margin: 0 auto;
-      padding: 28px max(4%, 24px) 44px;
+      padding: 28px max(4%, 24px) calc(96px + env(safe-area-inset-bottom, 0px));
       border-top: 1px solid rgba(232, 198, 131, 0.24);
+      scroll-margin-top: 84px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -2166,10 +2167,87 @@
 
     .footer-visits {
       flex-basis: 100%;
-      margin: 0;
+      padding-top: 8px;
       text-align: center;
-      font-size: 13.5px;
-      color: var(--text-secondary);
+    }
+
+    .visit-counter-card {
+      display: inline-grid;
+      justify-items: center;
+      gap: 12px;
+      max-width: 100%;
+      padding: 17px clamp(14px, 4vw, 30px) 19px;
+      border: 1px solid rgba(232, 198, 131, 0.36);
+      border-radius: 16px;
+      background: linear-gradient(155deg, #17293e, #0b1728 70%);
+      box-shadow: 0 14px 32px rgba(2, 6, 14, 0.42), inset 0 1px rgba(255, 232, 179, 0.13);
+    }
+
+    .visit-counter-label {
+      color: var(--gold-champagne);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+    }
+
+    .visit-counter-number {
+      position: relative;
+      font-family: var(--font-mono);
+      font-size: clamp(1.45rem, 4vw, 2.45rem);
+      line-height: 1;
+      color: #ffe7ad;
+    }
+
+    .visit-counter-digits {
+      display: flex;
+      align-items: end;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.12em;
+    }
+
+    .visit-counter-digit {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: 0.95em;
+      height: 1.35em;
+      border: 1px solid rgba(255, 223, 156, 0.35);
+      border-radius: 0.16em;
+      background: linear-gradient(#3e392e 0 50%, #29251f 50%);
+      box-shadow: 0 3px 0 #0b1018, inset 0 1px rgba(255, 229, 172, 0.18);
+      transform-origin: center top;
+    }
+
+    .visit-counter-digit::after {
+      position: absolute;
+      top: 50%;
+      right: 0;
+      left: 0;
+      border-top: 1px solid rgba(12, 10, 8, 0.62);
+      content: '';
+    }
+
+    .visit-counter-value {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .footer-visits.is-in-view .visit-counter-digit {
+        animation: visit-leaf-flip 600ms cubic-bezier(0.24, 0.7, 0.25, 1) both;
+        animation-delay: var(--flip-delay, 0ms);
+      }
+    }
+
+    @keyframes visit-leaf-flip {
+      from { transform: perspective(260px) rotateX(82deg); filter: brightness(0.63); }
+      72% { transform: perspective(260px) rotateX(-7deg); }
+      to { transform: perspective(260px) rotateX(0); filter: brightness(1); }
     }
 
     /* ==========================================================================
@@ -2385,6 +2463,10 @@
       .nav-divider,
       .section-compass {
         display: none;
+      }
+
+      footer {
+        padding-bottom: calc(44px + env(safe-area-inset-bottom, 0px));
       }
 
       .intro {
@@ -2998,7 +3080,7 @@
     </div>
   </main>
 
-  <footer>
+  <footer id="ziyaret-sayaci">
     <div class="footer-brand">
       <span class="footer-crest" data-crest-slot="footer" aria-hidden="true"></span>
       <span>Created by <strong>Murat ÇALIMLIER</strong> — Masaüstü Yazılım Atölyesi</span>
@@ -3007,7 +3089,15 @@
       <a href="https://github.com/m-calimlier/kamu-yazilimlari-vitrini" target="_blank" rel="noopener noreferrer">GitHub Deposu ↗</a>
       <a href="https://wa.me/905537843860" target="_blank" rel="noopener noreferrer">WhatsApp İletişim ↗</a>
     </div>
-    <p class="footer-visits" id="site-visits" hidden>Toplam ziyaret <strong id="site-visit-count"></strong></p>
+    <div class="footer-visits" id="site-visits" hidden>
+      <div class="visit-counter-card">
+        <span class="visit-counter-label">Toplam ziyaret</span>
+        <strong class="visit-counter-number">
+          <span class="visit-counter-value" id="site-visit-count"></span>
+          <span class="visit-counter-digits" id="site-visit-digits" aria-hidden="true"></span>
+        </strong>
+      </div>
+    </div>
   </footer>
 
   <script>
@@ -3034,8 +3124,29 @@
         if (!response.ok) return;
         const { count } = await response.json();
         if (!Number.isSafeInteger(count) || count < 1) return;
-        document.getElementById('site-visit-count').textContent = count.toLocaleString('tr-TR');
-        document.getElementById('site-visits').hidden = false;
+        const formattedCount = count.toLocaleString('tr-TR');
+        document.getElementById('site-visit-count').textContent = formattedCount;
+        const digits = document.getElementById('site-visit-digits');
+        for (const [index, character] of [...formattedCount].entries()) {
+          const tile = document.createElement('span');
+          tile.textContent = character;
+          if (/\d/.test(character)) {
+            tile.className = 'visit-counter-digit';
+            tile.style.setProperty('--flip-delay', `${Math.min(index, 8) * 48}ms`);
+          }
+          digits.append(tile);
+        }
+
+        const counter = document.getElementById('site-visits');
+        counter.hidden = false;
+        if ('IntersectionObserver' in window) {
+          const observer = new IntersectionObserver(([entry]) => {
+            if (!entry.isIntersecting) return;
+            counter.classList.add('is-in-view');
+            observer.disconnect();
+          }, { threshold: 0.5 });
+          observer.observe(counter);
+        }
         if (!counted) sessionStorage.setItem(`${storageKey}-counted`, '1');
       } catch {
         // Leave the counter hidden when the service is unavailable.
