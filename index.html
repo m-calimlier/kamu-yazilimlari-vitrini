@@ -2164,6 +2164,14 @@
       color: var(--gold-bright);
     }
 
+    .footer-visits {
+      flex-basis: 100%;
+      margin: 0;
+      text-align: center;
+      font-size: 13.5px;
+      color: var(--text-secondary);
+    }
+
     /* ==========================================================================
        10. TAM EKRAN LIGHTBOX İNCELEME MODALI
        ========================================================================== */
@@ -2999,7 +3007,41 @@
       <a href="https://github.com/m-calimlier/kamu-yazilimlari-vitrini" target="_blank" rel="noopener noreferrer">GitHub Deposu ↗</a>
       <a href="https://wa.me/905537843860" target="_blank" rel="noopener noreferrer">WhatsApp İletişim ↗</a>
     </div>
+    <p class="footer-visits" id="site-visits" hidden>Toplam ziyaret <strong id="site-visit-count"></strong></p>
   </footer>
+
+  <script>
+    (async function displayVisitCount() {
+      if (location.hostname !== 'www.mebyazilim.com.tr' || typeof crypto.randomUUID !== 'function') return;
+      const storageKey = 'mebyazilim-visit-id';
+      let visitId = crypto.randomUUID();
+      let counted = false;
+      try {
+        visitId = sessionStorage.getItem(storageKey) || visitId;
+        sessionStorage.setItem(storageKey, visitId);
+        counted = sessionStorage.getItem(`${storageKey}-counted`) === '1';
+      } catch {
+        // The counter still works when browser storage is unavailable.
+      }
+
+      try {
+        const request = counted ? undefined : {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ visitId })
+        };
+        const response = await fetch('/api/visits', request);
+        if (!response.ok) return;
+        const { count } = await response.json();
+        if (!Number.isSafeInteger(count) || count < 1) return;
+        document.getElementById('site-visit-count').textContent = count.toLocaleString('tr-TR');
+        document.getElementById('site-visits').hidden = false;
+        if (!counted) sessionStorage.setItem(`${storageKey}-counted`, '1');
+      } catch {
+        // Leave the counter hidden when the service is unavailable.
+      }
+    })();
+  </script>
 
   <!-- Tam Ekran Lightbox İnceleme Penceresi -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>

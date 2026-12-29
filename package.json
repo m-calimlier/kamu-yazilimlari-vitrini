@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "dependencies": {
+    "@vercel/blob": "^3.0.1",
     "nodemailer": "^10.6.7"
   }
 }
