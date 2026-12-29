@@ -2558,6 +2558,15 @@
     @media(max-width:780px) { .institution-grid { grid-template-columns:1fr; }.institution-panel { padding:16px; }.institution-card { grid-template-columns:minmax(0,1fr) 36%; } }
 
 
+    .upcoming-programs { margin-top:32px; }
+    .upcoming-programs h3 { color:#efd397; font-size:20px; margin:0 0 14px; }
+    .upcoming-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .upcoming-card { padding:22px; border:1px solid #36516f; border-radius:14px; background:linear-gradient(145deg,#152c47,#0d1d31); }
+    .upcoming-card h4 { color:#f4f7fb; font-size:18px; margin:12px 0 8px; }
+    .upcoming-card p { color:#b9c9d9; font-size:14px; line-height:1.6; margin:0; }
+    .upcoming-status { display:inline-flex; align-items:center; gap:7px; padding:5px 10px; border:1px solid rgba(231,195,123,.38); border-radius:999px; color:#efd397; background:rgba(231,195,123,.08); font-size:11px; font-weight:700; }
+    .upcoming-status::before { content:'✦'; }
+    @media(max-width:780px) { .upcoming-grid { grid-template-columns:1fr; } }
     .download-groups { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:18px; margin-top:22px; align-items:stretch; }
     .download-group { min-width:0; padding:22px; border:1px solid rgba(214,177,102,.35); border-radius:16px; background:linear-gradient(155deg,#10213a,#0b1729); }
     .download-group h3 { color:#efd397; font-size:clamp(16px,1.4vw,20px); line-height:1.3; margin:0; }
@@ -2663,7 +2672,6 @@
         </a>
       </div>
 
-      <p class="coming-soon-notice">Yeni programlar yakında burada yayınlanacak.</p>
 
       <div class="hero-badges" aria-label="Öne çıkan özellikler">
         <span class="hero-badge">
@@ -2985,6 +2993,13 @@
             <div id="download-school"></div>
             <div class="ideas-callout"><span class="ideas-icon" aria-hidden="true">✦</span><div><strong>Yeni program fikirleriniz mi var?</strong><p>Kurumunuzun ihtiyaç duyduğu programı birlikte düşünelim.</p><a href="#gorus-oneri" class="feedback-trigger">Görüş ve önerilerinizi iletin <span aria-hidden="true">↗</span></a></div></div>
           </section>
+        </div>
+        <div class="upcoming-programs" aria-labelledby="upcoming-title">
+          <h3 id="upcoming-title">Geliştirilmekte olan programlar</h3>
+          <div class="upcoming-grid">
+            <article class="upcoming-card"><span class="upcoming-status">Yapım aşamasında · Yakında</span><h4>MTSK Hakediş</h4><p>Motorlu taşıt sürücüleri kurslarına ilişkin hakediş süreçlerine yönelik geliştiriliyor.</p></article>
+            <article class="upcoming-card"><span class="upcoming-status">Yapım aşamasında · Yakında</span><h4>Görevlendirme Takip Sistemi</h4><p>Görevlendirme işlemlerinin düzenli takibine yönelik geliştiriliyor.</p></article>
+          </div>
         </div>
       </section>
 
