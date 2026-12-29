@@ -3089,18 +3089,49 @@
       <a href="https://github.com/m-calimlier/kamu-yazilimlari-vitrini" target="_blank" rel="noopener noreferrer">GitHub Deposu ↗</a>
       <a href="https://wa.me/905537843860" target="_blank" rel="noopener noreferrer">WhatsApp İletişim ↗</a>
     </div>
-    <div class="footer-visits" id="site-visits" hidden>
+    <div class="footer-visits" id="site-visits">
       <div class="visit-counter-card">
         <span class="visit-counter-label">Toplam ziyaret</span>
         <strong class="visit-counter-number">
-          <span class="visit-counter-value" id="site-visit-count"></span>
-          <span class="visit-counter-digits" id="site-visit-digits" aria-hidden="true"></span>
+          <span class="visit-counter-value" id="site-visit-count">Ziyaret sayısı yükleniyor</span>
+          <span class="visit-counter-digits" id="site-visit-digits" aria-hidden="true">—</span>
         </strong>
       </div>
     </div>
   </footer>
 
   <script>
+    (() => {
+      const footer = document.getElementById('ziyaret-sayaci');
+
+      function followCounterLink() {
+        if (location.hash !== '#ziyaret-sayaci') return;
+
+        const controller = new AbortController();
+        const options = { passive: true, signal: controller.signal };
+        const align = () => window.scrollTo({ top: document.scrollingElement.scrollHeight, behavior: 'instant' });
+        const observer = 'ResizeObserver' in window ? new ResizeObserver(align) : null;
+        const stop = () => {
+          observer?.disconnect();
+          controller.abort();
+        };
+
+        observer?.observe(document.querySelector('main'));
+        observer?.observe(footer);
+        window.addEventListener('pageshow', align, options);
+        for (const event of ['wheel', 'touchstart', 'pointerdown', 'hashchange']) {
+          window.addEventListener(event, stop, options);
+        }
+        window.addEventListener('keydown', event => {
+          if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key)) stop();
+        }, options);
+        align();
+      }
+
+      window.addEventListener('hashchange', followCounterLink);
+      followCounterLink();
+    })();
+
     (async function displayVisitCount() {
       if (location.hostname !== 'www.mebyazilim.com.tr') return;
       const storageKey = 'mebyazilim-visit-id';
@@ -3128,6 +3159,7 @@
         const formattedCount = count.toLocaleString('tr-TR');
         document.getElementById('site-visit-count').textContent = formattedCount;
         const digits = document.getElementById('site-visit-digits');
+        digits.replaceChildren();
         for (const [index, character] of [...formattedCount].entries()) {
           const tile = document.createElement('span');
           tile.textContent = character;
@@ -3139,7 +3171,6 @@
         }
 
         const counter = document.getElementById('site-visits');
-        counter.hidden = false;
         if ('IntersectionObserver' in window) {
           const observer = new IntersectionObserver(([entry]) => {
             if (!entry.isIntersecting) return;
@@ -3148,16 +3179,9 @@
           }, { threshold: 0.5 });
           observer.observe(counter);
         }
-        if (location.hash === '#ziyaret-sayaci') {
-          const alignFooter = () => {
-            if (location.hash === '#ziyaret-sayaci') counter.scrollIntoView({ block: 'start', behavior: 'instant' });
-          };
-          alignFooter();
-          if (document.readyState !== 'complete') window.addEventListener('load', alignFooter, { once: true });
-        }
         if (recorded?.ok) sessionStorage.setItem(`${storageKey}-counted`, '1');
       } catch {
-        // Leave the counter hidden when the service is unavailable.
+        // Keep the footer card visible when the total cannot be loaded.
       }
     })();
   </script>
