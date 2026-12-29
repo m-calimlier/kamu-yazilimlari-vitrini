@@ -33,11 +33,13 @@ test('public review endpoint never returns pending comments', async () => {
   const res=response(); await reviews({method:'GET'},res);
   assert.equal(res.statusCode,200); assert.equal(res.body.reviews.length,1); assert.equal(res.body.reviews[0].message,'published review');
 });
-test('new review stores only masked names and remains unapproved', async () => {
+test('a Görev Yolluğu review stores only masked names and remains unapproved', async () => {
   Object.assign(process.env,{REVIEW_GITHUB_TOKEN:'test',REVIEW_GITHUB_OWNER:'owner',REVIEW_GITHUB_REPO:'reviews'});
   delete process.env.FEEDBACK_MAIL_PASSWORD;
   let created;
   global.fetch=async (url,options={}) => ({ok:true,status:200,json:async()=>{if(options.method==='POST'){created=JSON.parse(options.body);return {number:1}}return {private:true}}});
-  const res=response(); await reviews({method:'POST',body:{first:'Deneme',last:'Kullanıcı',program:'TEHYS',message:'Örnek görüş metni',rating:5}},res);
+  const program = 'Görev Yolluğu Hesaplayıcısı';
+  const res=response(); await reviews({method:'POST',body:{first:'Deneme',last:'Kullanıcı',program,message:'Örnek görüş metni',rating:5}},res);
   assert.equal(res.statusCode,201);assert.ok(created.body.includes('D**** K****'));assert.ok(!created.body.includes('Deneme'));assert.ok(!created.body.includes('Kullanıcı'));assert.deepEqual(created.labels,['website-review']);
+  assert.equal(JSON.parse(created.body.split('\n')[1]).program, program);
 });

@@ -1,5 +1,5 @@
 const store = require('../lib/review-store');
-const programs = ['Ek Ders Hakediş Sistemi','DoğruFatura','DoğruTemin','TEHYS'];
+const programs = ['Ek Ders Hakediş Sistemi','DoğruFatura','DoğruTemin','TEHYS','Görev Yolluğu Hesaplayıcısı'];
 module.exports = async (req,res) => {
   res.setHeader('Cache-Control','no-store');
   try {
