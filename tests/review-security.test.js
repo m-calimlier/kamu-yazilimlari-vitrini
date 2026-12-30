@@ -23,7 +23,7 @@ test('OAuth login refuses an untrusted host', async () => {
 test('a public repository cannot be used to store reviews', async () => {
   Object.assign(process.env,{REVIEW_GITHUB_TOKEN:'test',REVIEW_GITHUB_OWNER:'owner',REVIEW_GITHUB_REPO:'reviews'});
   let calls=0; global.fetch=async()=>{calls++;return {ok:true,status:200,json:async()=>({private:false})}};
-  const res=response(); await reviews({method:'POST',body:{first:'Test',last:'Person',program:'TEHYS',message:'Test review',rating:5}},res);
+  const res=response(); await reviews({method:'POST',body:{first:'Test',last:'Person',program:'TEHYS',message:'Test review',rating:5,privacyAcknowledged:true}},res);
   assert.equal(res.statusCode,503); assert.equal(calls,1);
 });
 test('public review endpoint never returns pending comments', async () => {
@@ -39,7 +39,19 @@ test('a Görev Yolluğu review stores only masked names and remains unapproved',
   let created;
   global.fetch=async (url,options={}) => ({ok:true,status:200,json:async()=>{if(options.method==='POST'){created=JSON.parse(options.body);return {number:1}}return {private:true}}});
   const program = 'Görev Yolluğu Hesaplayıcısı';
-  const res=response(); await reviews({method:'POST',body:{first:'Deneme',last:'Kullanıcı',program,message:'Örnek görüş metni',rating:5}},res);
+  const res=response(); await reviews({method:'POST',body:{first:'Deneme',last:'Kullanıcı',program,message:'Örnek görüş metni',rating:5,privacyAcknowledged:true}},res);
   assert.equal(res.statusCode,201);assert.ok(created.body.includes('D**** K****'));assert.ok(!created.body.includes('Deneme'));assert.ok(!created.body.includes('Kullanıcı'));assert.deepEqual(created.labels,['website-review']);
   assert.equal(JSON.parse(created.body.split('\n')[1]).program, program);
+});
+test('review submission without affirmative consent does not reach storage', async () => {
+  let calls = 0;
+  global.fetch = async () => { calls++; throw new Error('Unexpected storage request'); };
+  const review = { first: 'Test', last: 'Person', program: 'TEHYS', message: 'Test review', rating: 5 };
+  for (const privacyAcknowledged of [undefined, false, 'true']) {
+    const res = response();
+    await reviews({ method: 'POST', body: { ...review, privacyAcknowledged } }, res);
+    assert.equal(res.statusCode, 400);
+    assert.deepEqual(res.body, { error: 'privacy' });
+  }
+  assert.equal(calls, 0);
 });

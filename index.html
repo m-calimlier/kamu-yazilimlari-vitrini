@@ -2114,6 +2114,19 @@
       max-width: 60ch;
     }
 
+    .support-whatsapp {
+      display: grid;
+      justify-items: start;
+      gap: 10px;
+      width: min(100%, 420px);
+    }
+
+    .support-banner .whatsapp-privacy-note {
+      color: #a9b4c2;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
     /* Kurumsal Alt Bilgi (Footer) */
     footer {
       max-width: 1340px;
@@ -2557,6 +2570,8 @@
     .institution-image { display:block; aspect-ratio:16/9; overflow:hidden; border-radius:7px; border:1px solid #526c87; background:#071525; }.institution-image img { width:100%; height:100%; object-fit:cover; object-position:top; }.institution-placeholder { height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center; color:#e5c37d; font-weight:700; font-size:20px; }.institution-placeholder small { color:#adbed1; font-size:10px; margin-top:4px; font-weight:400; }
     .institution-card.featured { display:flex; flex-direction:column; align-items:stretch; gap:22px; padding:25px; min-height:0; }.featured .institution-copy strong { font-size:26px; }.featured .institution-image { width:100%; aspect-ratio:16/9; }.institution-request { margin:22px 2px 0; padding:17px; border-radius:12px; background:rgba(214,177,102,.08); color:#e5d4b1; line-height:1.65; font-size:13px; }.institution-request a { color:#f2cd7e; text-decoration:underline; text-underline-offset:3px; }
     .feedback-consent { display:flex !important; flex-direction:row !important; align-items:flex-start; gap:10px; line-height:1.5; font-size:13px; }.feedback-consent input { width:auto !important; margin-top:4px; accent-color:#d5ac61; }.privacy-link { border:0; padding:0; background:none; color:#edc77b; text-decoration:underline; cursor:pointer; font:inherit; }.privacy-dialog { max-width:600px; max-height:80vh; overflow:auto; }.privacy-dialog p { line-height:1.7; }
+    .feedback-consent label { display:inline; cursor:pointer; }
+    #review-form button[type="submit"]:disabled { opacity:0.55; cursor:not-allowed; }
     @media(max-width:780px) { .institution-grid { grid-template-columns:1fr; }.institution-panel { padding:16px; }.institution-card { grid-template-columns:minmax(0,1fr) 36%; } }
 
 
@@ -3017,20 +3032,84 @@
         </div>
       </section>
       <dialog class="reviews-dialog privacy-dialog" id="privacy-dialog" aria-labelledby="privacy-title">
-<h3 id="privacy-title"><strong>Görüş ve Öneri Formu · 6698 Sayılı Kanun Kapsamında Aydınlatma Metni ve Sorumluluk Beyanı</strong></h3>
-<p><strong>Veri Sorumlusu:</strong> Murat ÇALIMLIER.</p>
-<p><strong>Toplanan Veriler ve Toplama Yöntemi:</strong> İşbu form aracılığıyla yalnızca görüş, öneri ve taleplerinizi iletmeniz gerekmektedir. Tarafınıza veya üçüncü kişilere ait ad, soyad, e-posta adresi, telefon numarası, T.C. kimlik numarası dâhil ancak bunlarla sınırlı olmamak üzere hiçbir kişisel veri veya özel nitelikli kişisel veri paylaşılmamalıdır. İletileriniz, elektronik form altyapısı üzerinden otomatik yollarla veri sorumlusuna aktarılmaktadır.</p>
-<p><strong>İçerik ve Sorumluluk Reddi:</strong> Form vasıtasıyla tarafımıza iletilen her türlü görüş, öneri, beyan ve sair içeriğin doğruluğundan, yürürlükteki mevzuata ve genel ahlaka uygunluğundan, üçüncü kişilerin fikri mülkiyet veya kişilik haklarını ihlal etmemesinden ve söz konusu içeriği paylaşma yetkisini haiz olmaktan <strong>tamamen ve münhasıran gönderici (kullanıcı) sorumludur.</strong> Kullanıcı tarafından paylaşılan içerikler sebebiyle doğabilecek doğrudan veya dolaylı hiçbir maddi, manevi, hukuki, idari veya cezai talepten ve zarardan site sahibinin ve veri sorumlusunun <strong>hiçbir hukuki veya cezai sorumluluğu bulunmamaktadır.</strong></p>
-<p><strong>Kişisel Verilerin İşlenme Amacı:</strong> İletilen görüş, öneri ve program taleplerinin incelenmesi, değerlendirilmesi ve gerekli aksiyonların alınması.</p>
-<p><strong>Üçüncü Taraf Hizmet Sağlayıcıları ve Yurt Dışı Aktarım:</strong> Formun barındırılması ve güvenliğinin sağlanması süreçlerinde Vercel; iletilerin e-posta yoluyla aktarılması ve muhafaza edilmesi süreçlerinde ise Google (Gmail) altyapı hizmetlerinden faydalanılmaktadır. Gönderilen iletiler bu hizmet sağlayıcıların sunucuları üzerinden aktarılmakta olup ilgili firmalar kendi gizlilik politikaları ve yasal yükümlülükleri çerçevesinde faaliyet göstermektedir. Söz konusu hizmet sağlayıcıların yurt dışı menşeli sunucu ve altyapı kullanmaları sebebiyle, iletilen veriler 6698 sayılı Kanun'un 9. maddesi hükümleri çerçevesinde yurt dışındaki sistemlerde işlenebilmekte ve muhafaza edilebilmektedir.</p>
-<p><strong>Saklama Süresi ve İmha:</strong> İletilen mesajlar okunup değerlendirme süreci tamamlandıktan sonra, en geç 6 (altı) ay içerisinde veri sorumlusu tarafından manuel olarak Gmail çöp kutusuna taşınmaktadır; ihtiyaç hâlinde bu işlem daha erken sürede de gerçekleştirilebilir. Sistemde otomatik silme kuralı tanımlanmamıştır. Gmail çöp kutusuna taşınan iletiler, veri sorumlusu tarafından daha önce kalıcı olarak silinmediği takdirde, ilgili hizmet sağlayıcının standart işleyişi gereği yaklaşık 30 (otuz) gün içerisinde sistemden kalıcı olarak imha edilmektedir.</p>
-<p><strong>İlgili Kişinin Hakları ve Başvuru Usulü:</strong> 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesi uyarınca sahip olduğunuz bilgi talep etme, düzeltme, silme, yok etme ve kanunda sayılan diğer haklarınıza ilişkin başvurularınızı; işbu internet sitesinde yer alan Görüş / Öneri formunu veya WhatsApp iletişim hattını kullanarak veri sorumlusuna iletebilirsiniz.</p>
-<p><strong>Hukuki Sebep:</strong> İletinizin değerlendirilmesi ve sonuçlandırılması amacıyla, 6698 sayılı Kanun'un 5. maddesinin 2. fıkrasının (f) bendi uyarınca; <em>"ilgili kişinin temel hak ve özgürlüklerine zarar vermemek kaydıyla, veri sorumlusunun meşru menfaatleri için veri işlenmesinin zorunlu olması"</em> hukuki sebebine dayanılmaktadır.</p>
-<div class="reviews-dialog-actions"><button class="reviews-button secondary" type="button" id="privacy-close">Kapat</button></div></dialog>
+        <h3 id="privacy-title" tabindex="-1" autofocus>Görüş ve Öneri Formu · KVKK Aydınlatma ve Açık Rıza Metni</h3>
+        <p><strong>Veri Sorumlusu:</strong> Murat ÇALIMLIER (mebyazilim.com.tr).</p>
+        <p><strong>Toplanan Veriler:</strong> Bu formdan yalnızca görüş ve taleplerinizi yazınız. Ad, soyad, telefon, e-posta veya T.C. kimlik numarası gibi kişisel verileri paylaşmayınız. İletileriniz form altyapısı üzerinden otomatik yollarla tarafımıza ulaşır.</p>
+        <p><strong>İçerik Sorumluluğu:</strong> İletilen mesajların doğruluğundan, yasalara uygunluğundan ve üçüncü kişi haklarını ihlal etmemesinden tamamen gönderici sorumludur. Paylaşılan içeriklerden doğabilecek taleplerden veri sorumlusunun hukuki veya cezai sorumluluğu bulunmamaktadır.</p>
+        <p><strong>İşleme Amacı ve Hukuki Sebep:</strong> Mesajlarınız, taleplerin değerlendirilmesi ve yazılımların geliştirilmesi amacıyla, 6698 sayılı Kanun Madde 5/2-f uyarınca veri sorumlusunun meşru menfaati kapsamında işlenmektedir.</p>
+        <p><strong>Yurt Dışı Aktarım:</strong> Formun barındırılması için <strong>Vercel</strong>, iletilerin e-posta olarak aktarılması ve saklanması için <strong>Google (Gmail)</strong> altyapısı kullanılmaktadır. Bu servislerin sunucuları yurt dışında yer aldığından, gönderdiğiniz iletiler Kanun'un 9. maddesi gereği açık rızanıza dayanılarak yurt dışındaki sistemlerde işlenebilmektedir.</p>
+        <p><strong>Saklama ve İmha:</strong> Okunan mesajlar değerlendirme bittikten sonra en geç 6 ay içinde Gmail çöp kutusuna taşınır ve sistem kuralları gereği yaklaşık 30 gün içinde kalıcı olarak silinir.</p>
+        <p><strong>Haklarınız:</strong> Kanun'un 11. maddesindeki bilgi edinme, silme ve rıza geri çekme haklarınız için bu formu veya WhatsApp hattını kullanabilirsiniz.</p>
+        <div class="reviews-dialog-actions"><button class="reviews-button secondary" type="button" id="privacy-close">Kapat</button></div>
+      </dialog>
 
-
-      <dialog class="reviews-dialog" id="feedback-dialog" aria-labelledby="feedback-title"><form id="feedback-form"><h3 id="feedback-title">Görüş ve önerilerinizi paylaşın</h3><p class="reviews-muted">Lütfen kişisel bilgi vermeden yalnızca görüş ve önerilerinizi paylaşın.</p><label>Mesajınız<textarea name="message" required minlength="5" maxlength="3000" placeholder="Görüş veya önerinizi yazın..."></textarea></label><label class="feedback-consent"><input type="checkbox" name="privacyAcknowledged" required><span><button type="button" class="privacy-link" id="privacy-open">KVKK aydınlatma metnini</button> okuduğumu anladım.</span></label><div style="position:absolute;left:-10000px" aria-hidden="true"><label>Bu alanı boş bırakın<input name="website" tabindex="-1" autocomplete="off"></label></div><div class="review-alert" id="feedback-status" role="status" aria-live="polite"></div><div class="reviews-dialog-actions"><button class="reviews-button" type="submit" disabled>Gönder</button><button class="reviews-button secondary" id="feedback-cancel" type="button">Kapat</button></div></form></dialog>
-      <dialog class="reviews-dialog" id="review-dialog"><form id="review-form"><h3>Değerlendirme yap</h3><p class="reviews-muted">Görüşünüzü paylaşın. Adınızın ve soyadınızın yalnızca baş harfi gösterilir.</p><label>Puanınız <span class="rating-input" id="rating-input" aria-label="Puan seçimi"><button type="button" data-rating="1" aria-label="1 yıldız">★</button><button type="button" data-rating="2" aria-label="2 yıldız">★</button><button type="button" data-rating="3" aria-label="3 yıldız">★</button><button type="button" data-rating="4" aria-label="4 yıldız">★</button><button type="button" data-rating="5" aria-label="5 yıldız">★</button></span></label><div class="reviews-form-row"><label>Adınız<input name="first" required maxlength="60" autocomplete="given-name"></label><label>Soyadınız<input name="last" required maxlength="60" autocomplete="family-name"></label></div><label>Program<select name="program" required><option value="">Program seçin</option><option>Ek Ders Hakediş Sistemi</option><option>DoğruFatura</option><option>DoğruTemin</option><option>TEHYS</option><option>Görev Yolluğu Hesaplayıcısı</option></select></label><label>Yorumunuz<textarea name="message" required maxlength="600" placeholder="Deneyiminizi paylaşın..."></textarea></label><p class="reviews-muted">Yorumunuz onaylandıktan sonra yayımlanır. Kişisel veya kurumsal bilgilerinizi yorumunuza eklemeyin.</p><div class="review-alert" id="review-form-message" role="status"></div><div class="reviews-dialog-actions"><button class="reviews-button" type="submit">Yorumu gönder</button><button class="reviews-button secondary" id="review-cancel" type="button">Vazgeç</button></div></form></dialog>
+      <dialog class="reviews-dialog" id="feedback-dialog" aria-labelledby="feedback-title">
+        <form id="feedback-form">
+          <h3 id="feedback-title">Görüş ve önerilerinizi paylaşın</h3>
+          <p class="reviews-muted">Lütfen kişisel bilgi vermeden yalnızca görüş ve önerilerinizi paylaşın.</p>
+          <label>Mesajınız<textarea name="message" required minlength="5" maxlength="3000" placeholder="Görüş veya önerinizi yazın..."></textarea></label>
+          <div class="feedback-consent">
+            <input type="checkbox" id="feedback-consent" name="privacyAcknowledged" required aria-labelledby="privacy-open feedback-consent-text">
+            <span><button type="button" class="privacy-link" id="privacy-open" aria-haspopup="dialog" aria-controls="privacy-dialog">KVKK Aydınlatma Metnini</button> <label for="feedback-consent" id="feedback-consent-text">okudum, anladım ve iletimin yurt dışı sunuculu e-posta/barındırma altyapılarına aktarılmasına açık rıza veriyorum.</label></span>
+          </div>
+          <div style="position:absolute;left:-10000px" aria-hidden="true"><label>Bu alanı boş bırakın<input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <div class="review-alert" id="feedback-status" role="status" aria-live="polite"></div>
+          <div class="reviews-dialog-actions">
+            <button class="reviews-button" type="submit" disabled>Gönder</button>
+            <button class="reviews-button secondary" id="feedback-cancel" type="button">Kapat</button>
+          </div>
+        </form>
+      </dialog>
+      <dialog class="reviews-dialog" id="review-dialog" aria-labelledby="review-title">
+        <form id="review-form">
+          <h3 id="review-title">Değerlendirme yap</h3>
+          <p class="reviews-muted">Görüşünüzü paylaşın. Adınızın ve soyadınızın yalnızca baş harfi gösterilir.</p>
+          <label>Puanınız
+            <span class="rating-input" id="rating-input" aria-label="Puan seçimi">
+              <button type="button" data-rating="1" aria-label="1 yıldız">★</button>
+              <button type="button" data-rating="2" aria-label="2 yıldız">★</button>
+              <button type="button" data-rating="3" aria-label="3 yıldız">★</button>
+              <button type="button" data-rating="4" aria-label="4 yıldız">★</button>
+              <button type="button" data-rating="5" aria-label="5 yıldız">★</button>
+            </span>
+          </label>
+          <div class="reviews-form-row">
+            <label>Adınız<input name="first" required maxlength="60" autocomplete="given-name"></label>
+            <label>Soyadınız<input name="last" required maxlength="60" autocomplete="family-name"></label>
+          </div>
+          <label>Program
+            <select name="program" required>
+              <option value="">Program seçin</option>
+              <option>Ek Ders Hakediş Sistemi</option>
+              <option>DoğruFatura</option>
+              <option>DoğruTemin</option>
+              <option>TEHYS</option>
+              <option>Görev Yolluğu Hesaplayıcısı</option>
+            </select>
+          </label>
+          <label>Yorumunuz<textarea name="message" required maxlength="600" placeholder="Deneyiminizi paylaşın..."></textarea></label>
+          <p class="reviews-muted">Yorumunuz onaylandıktan sonra yayımlanır. Kişisel veya kurumsal bilgilerinizi yorumunuza eklemeyin.</p>
+          <div class="review-alert" id="review-form-message" role="status"></div>
+          <div class="feedback-consent review-consent">
+            <input type="checkbox" id="review-consent" name="privacyAcknowledged" required aria-labelledby="review-privacy-open review-consent-text">
+            <span><button type="button" class="privacy-link" id="review-privacy-open" aria-haspopup="dialog" aria-controls="review-privacy-dialog">Aydınlatma ve Açık Rıza Metnini</button> <label for="review-consent" id="review-consent-text">okudum, kabul ediyorum</label></span>
+          </div>
+          <div class="reviews-dialog-actions">
+            <button class="reviews-button" type="submit" disabled>Yorumu gönder</button>
+            <button class="reviews-button secondary" id="review-cancel" type="button">Vazgeç</button>
+          </div>
+        </form>
+      </dialog>
+      <dialog class="reviews-dialog privacy-dialog" id="review-privacy-dialog" aria-labelledby="review-privacy-title">
+        <h3 id="review-privacy-title" tabindex="-1" autofocus>Değerlendirme Formu · 6698 Sayılı Kanun Kapsamında Aydınlatma ve Açık Rıza Metni</h3>
+        <p><strong>Veri Sorumlusu:</strong> Murat ÇALIMLIER.</p>
+        <p><strong>İşlenen Kişisel Veriler ve İşleme Amacı:</strong> Bu form aracılığıyla paylaştığınız <strong>Ad, Soyad</strong> bilginiz ile yazılım deneyiminize ilişkin <strong>yorum ve puanlama içerikleriniz</strong>; kullanıcı geri bildirimlerinin moderasyonu, onaylanması ve internet sitesinde yalnızca ad ve soyadınızın baş harfleri görünür olacak şekilde yayımlanması amacıyla işlenmektedir. Yorum metni içerisinde kendinize veya üçüncü kişilere ait iletişim bilgileri, T.C. kimlik numarası ya da kurumsal veriler paylaşılmamalıdır.</p>
+        <p><strong>İçerik Sorumluluğu:</strong> Yorum alanında paylaşılan beyanların doğruluğundan, yürürlükteki mevzuata ve genel ahlaka uygunluğundan, üçüncü kişilerin kişilik veya fikri mülkiyet haklarını ihlal etmemesinden tamamen gönderici sorumludur. Veri sorumlusu, uygun görmediği yorumları yayımlamama veya yayından kaldırma hakkını saklı tutar.</p>
+        <p><strong>Hukuki Sebep ve Yurt Dışı Aktarım:</strong> Kişisel verileriniz, 6698 sayılı Kanun'un 5. maddesinin 1. fıkrası uyarınca <strong>açık rızanıza</strong> dayanılarak işlenmektedir. Sitenin barındırılması ve veri altyapısı süreçlerinde yurt dışı menşeli bulut hizmet sağlayıcılarının (Vercel vb.) kullanılması sebebiyle, paylaştığınız bilgiler Kanun'un 9. maddesi kapsamında yurt dışındaki sunucularda işlenebilmekte ve muhafaza edilebilmektedir.</p>
+        <p><strong>Saklama Süresi ve İmha:</strong> Onaylanan değerlendirmeler ilgili yazılım yayında kaldığı sürece sitede barındırılır; onaylanmayan veya silinmesi talep edilen kayıtlar veri sorumlusu tarafından en geç 30 (otuz) gün içerisinde sistemden kalıcı olarak silinir.</p>
+        <p><strong>İlgili Kişinin Hakları:</strong> 6698 sayılı Kanun'un 11. maddesi kapsamındaki bilgi talep etme, düzeltme, silme ve rızanızı geri çekme taleplerinizi, sitedeki Görüş / Öneri formunu veya WhatsApp iletişim hattını kullanarak veri sorumlusuna iletebilirsiniz.</p>
+        <div class="reviews-dialog-actions"><button class="reviews-button secondary" type="button" id="review-privacy-close">Kapat</button></div>
+      </dialog>
       <dialog class="reviews-dialog" id="review-admin-dialog"><h3>Yorum onayı · önizleme</h3><p class="reviews-muted">Bu yalnızca cihazınızdaki deneme ekranıdır. Gerçek yayın için şifreli bir yönetim alanı ve veri hizmeti kurulması gerekir.</p><div id="review-admin-list"></div><button class="reviews-button secondary" id="review-admin-close" type="button">Kapat</button></dialog>
 
       <!-- 7. BÖLÜM: SIK SORULAN SORULAR (AKORDEON / #sss) -->
@@ -3092,9 +3171,12 @@
             <h3>Sorunuz veya öneriniz mi var?</h3>
             <p>Kurulum, kullanım veya yeni özellik talepleriniz için doğrudan WhatsApp üzerinden iletişime geçebilirsiniz.</p>
           </div>
-          <a class="cta magnetic" href="https://wa.me/905537843860" target="_blank" rel="noopener noreferrer">
-            WhatsApp ile Yazın <span aria-hidden="true">↗</span>
-          </a>
+          <div class="support-whatsapp">
+            <a class="cta magnetic" href="https://wa.me/905537843860" target="_blank" rel="noopener noreferrer" aria-describedby="whatsapp-privacy-note">
+              WhatsApp ile Yazın <span aria-hidden="true">↗</span>
+            </a>
+            <p class="whatsapp-privacy-note" id="whatsapp-privacy-note"><strong>WhatsApp İletişim Bilgilendirmesi:</strong> Bu bağlantı üzerinden mesaj gönderdiğinizde telefon numaranız, profil adınız ve yazışma içerikleriniz teknik destek ve iletişim amacıyla işlenir. İletişim süreci Meta (WhatsApp) altyapısı ve yurt dışı sunucuları üzerinden yürütülmekte olup kişisel veri haklarınıza dair detaylara sayfa altındaki Gizlilik Politikasından ulaşabilirsiniz.</p>
+          </div>
         </div>
       </section>
     </div>
@@ -3108,6 +3190,7 @@
     <div class="footer-links">
       <a href="https://github.com/m-calimlier/kamu-yazilimlari-vitrini" target="_blank" rel="noopener noreferrer">GitHub Deposu ↗</a>
       <a href="https://wa.me/905537843860" target="_blank" rel="noopener noreferrer">WhatsApp İletişim ↗</a>
+      <a href="#site-privacy-dialog" id="site-privacy-open" aria-haspopup="dialog" aria-controls="site-privacy-dialog">Gizlilik ve Çerez Politikası</a>
     </div>
     <div class="footer-visits" id="site-visits">
       <div class="visit-counter-card">
@@ -3120,7 +3203,25 @@
     </div>
   </footer>
 
+  <dialog class="reviews-dialog privacy-dialog" id="site-privacy-dialog" aria-labelledby="site-privacy-title">
+    <h3 id="site-privacy-title" tabindex="-1" autofocus>Genel Gizlilik ve Çerez Politikası · 6698 Sayılı Kanun Kapsamında Bilgilendirme</h3>
+    <p><strong>Veri Sorumlusu:</strong> Murat ÇALIMLIER (mebyazilim.com.tr).</p>
+    <p><strong>1. Masaüstü Yazılımların Veri Güvenliği:</strong> Bu internet sitesi üzerinden indirilen Windows masaüstü programları (EDHS, DoğruFatura, DoğruTemin, TEHYS ve diğer yazılımlar) tamamen çevrimdışı ve yerel mimariyle çalışır. Programlara girilen personel kimlik bilgileri, IBAN numaraları, kurum evrakları ve hesaplama kayıtları <strong>yalnızca kullanıcının kendi bilgisayarında saklanır</strong>; veri sorumlusuna veya harici bulut sunucularına kesinlikle aktarılmaz.</p>
+    <p><strong>2. Web Sitesi Ziyaret Verileri ve Günlük (Log) Kayıtları:</strong> Sitemizi ziyaret ettiğinizde, teknik altyapı ve barındırma (hosting) hizmeti sunan <strong>Vercel</strong> sunucuları tarafından; site güvenliğinin sağlanması, siber saldırıların önlenmesi, trafik yoğunluğunun ölçülmesi ve yasal yükümlülüklerin yerine getirilmesi amacıyla <strong>IP adresiniz, tarayıcı türünüz, işletim sistemi bilginiz ve erişim zamanınız</strong> otomatik olarak işlenmektedir.</p>
+    <p><strong>3. Çerezler (Cookies) ve Yerel Depolama (Local Storage):</strong> Sitemizde reklam, pazarlama veya kullanıcı profilleme amaçlı üçüncü taraf takip çerezleri kullanılmamaktadır. Yalnızca sitenin temel fonksiyonlarının çalışması, ziyaretçi sayacının işletilmesi ve kullanıcı tercihlerinin hatırlanması amacıyla zorunlu teknik çerezler ile tarayıcı yerel depolama (Local Storage) alanından faydalanılmaktadır. Tarayıcı ayarlarınız üzerinden çerezleri dilediğiniz zaman silebilir veya engelleyebilirsiniz.</p>
+    <p><strong>4. Yurt Dışı Aktarım ve Hukuki Sebep:</strong> Teknik erişim kayıtları, 6698 sayılı Kanun'un 5. maddesinin 2. fıkrasının (f) bendi uyarınca <em>"veri sorumlusunun meşru menfaatleri için veri işlenmesinin zorunlu olması"</em> hukuki sebebine dayanılarak işlenmekte olup, altyapı sağlayıcının (Vercel) yurt dışı sunucuları üzerinden barındırılmaktadır.</p>
+    <p><strong>5. Başvuru Haklarınız:</strong> Kişisel verilerinize ilişkin 6698 sayılı Kanun'un 11. maddesinde yer alan tüm haklarınızı kullanmak için sitemizde yer alan Görüş / Öneri formunu veya WhatsApp iletişim kanalını kullanarak veri sorumlusuna başvurabilirsiniz.</p>
+    <form class="reviews-dialog-actions" method="dialog">
+      <button class="reviews-button secondary" type="submit">Kapat</button>
+    </form>
+  </dialog>
+
   <script>
+    document.getElementById('site-privacy-open').addEventListener('click', event => {
+      event.preventDefault();
+      document.getElementById('site-privacy-dialog').showModal();
+    });
+
     (() => {
       const footer = document.getElementById('ziyaret-sayaci');
 
@@ -3283,7 +3384,65 @@
       $('#review-program-filter').addEventListener('change',()=>{showAllReviews=false;render()}); $('#review-toggle').addEventListener('click',()=>{showAllReviews=!showAllReviews;render()});
       $('#review-open').addEventListener('click',()=>$('#review-dialog').showModal()); $('#review-cancel').addEventListener('click',()=>$('#review-dialog').close()); $('#review-admin-open').addEventListener('click',()=>{$('#review-admin-dialog').showModal();render()}); $('#review-admin-close').addEventListener('click',()=>$('#review-admin-dialog').close());
       document.querySelectorAll('#rating-input button').forEach(btn=>btn.addEventListener('click',()=>{rating=Number(btn.dataset.rating);document.querySelectorAll('#rating-input button').forEach(b=>{const on=Number(b.dataset.rating)<=rating;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(Number(b.dataset.rating)===rating));});}));
-      $('#review-form').addEventListener('submit',async e=>{e.preventDefault();const form=e.currentTarget;const data=new FormData(form);const first=String(data.get('first')).trim(),last=String(data.get('last')).trim(),message=String(data.get('message')).trim();if(!rating||!first||!last||message.length<5){$('#review-form-message').textContent='Lütfen tüm alanları doldurun ve yıldız seçin.';return}const button=form.querySelector('[type="submit"]');button.disabled=true;try{if(localPreview){const mask=s=>Array.from(s)[0].toLocaleUpperCase('tr-TR')+'****';reviews.push({name:mask(first)+' '+mask(last),program:String(data.get('program')),message,rating,status:'pending'});if(!save()){reviews.pop();throw Error()}}else{const response=await fetch('/api/reviews',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({first,last,program:data.get('program'),message,rating})});if(!response.ok)throw Error()}form.reset();rating=0;document.querySelectorAll('#rating-input button').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-pressed','false')});$('#review-dialog').close();render();alert(localPreview?'Deneme yorumunuz onay bekliyor. Önizlemede onay ekranından inceleyebilirsiniz.':'Değerlendirmeniz alındı. Onaylandıktan sonra yayımlanacaktır.')}catch{$('#review-form-message').textContent='Yorum gönderilemedi. Lütfen daha sonra tekrar deneyin.'}finally{button.disabled=false}});
+      const reviewForm = $('#review-form');
+      const reviewConsent = $('#review-consent');
+      const reviewSend = reviewForm.querySelector('[type="submit"]');
+      const reviewPrivacyDialog = $('#review-privacy-dialog');
+      let submittingReview = false;
+      const updateReviewSend = () => { reviewSend.disabled = submittingReview || !reviewConsent.checked; };
+      $('#review-privacy-open').addEventListener('click', () => reviewPrivacyDialog.showModal());
+      $('#review-privacy-close').addEventListener('click', () => reviewPrivacyDialog.close());
+      reviewConsent.addEventListener('change', updateReviewSend);
+      updateReviewSend();
+
+      reviewForm.addEventListener('submit', async event => {
+        event.preventDefault();
+        if (submittingReview || !reviewConsent.checked) return;
+
+        const data = new FormData(reviewForm);
+        const first = String(data.get('first')).trim();
+        const last = String(data.get('last')).trim();
+        const message = String(data.get('message')).trim();
+        if (!rating || !first || !last || message.length < 5) {
+          $('#review-form-message').textContent = 'Lütfen tüm alanları doldurun ve yıldız seçin.';
+          return;
+        }
+
+        const program = String(data.get('program'));
+        submittingReview = true;
+        updateReviewSend();
+        try {
+          if (localPreview) {
+            const mask = name => Array.from(name)[0].toLocaleUpperCase('tr-TR') + '****';
+            reviews.push({ name: mask(first) + ' ' + mask(last), program, message, rating, status: 'pending' });
+            if (!save()) {
+              reviews.pop();
+              throw new Error('Review was not saved');
+            }
+          } else {
+            const response = await fetch('/api/reviews', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ first, last, program, message, rating, privacyAcknowledged: reviewConsent.checked })
+            });
+            if (!response.ok) throw new Error('Review was not saved');
+          }
+          reviewForm.reset();
+          rating = 0;
+          document.querySelectorAll('#rating-input button').forEach(button => {
+            button.classList.remove('active');
+            button.setAttribute('aria-pressed', 'false');
+          });
+          $('#review-dialog').close();
+          render();
+          alert(localPreview ? 'Deneme yorumunuz onay bekliyor. Önizlemede onay ekranından inceleyebilirsiniz.' : 'Değerlendirmeniz alındı. Onaylandıktan sonra yayımlanacaktır.');
+        } catch {
+          $('#review-form-message').textContent = 'Yorum gönderilemedi. Lütfen daha sonra tekrar deneyin.';
+        } finally {
+          submittingReview = false;
+          updateReviewSend();
+        }
+      });
       if(!localPreview){document.querySelector('.reviews-demo-actions').hidden=true;fetch('/api/reviews',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{reviews=data.reviews;render()}).catch(()=>{$('#review-count').textContent='Değerlendirmeler şu anda yüklenemiyor.';$('#review-list').textContent='Lütfen daha sonra tekrar deneyin.'});}
       render();
     })();
