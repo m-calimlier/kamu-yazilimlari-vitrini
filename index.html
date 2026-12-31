@@ -32,7 +32,7 @@
   <!-- Kurumsal & Mimari Tipografi (Google Fonts + Yerel Sistem Yedekleri) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <style>
     /* ==========================================================================
@@ -266,11 +266,24 @@
     }
 
     .brand-sub {
-      font-size: 9.5px;
-      letter-spacing: 0.22em;
-      color: #bda371;
-      font-weight: 600;
-      text-transform: uppercase;
+      display: block;
+      width: fit-content;
+      min-width: 82px;
+      padding-top: 4px;
+      border-top: 1px solid #d7b571;
+      font-family: 'Caveat', cursive;
+      font-size: 17px;
+      line-height: 1;
+      color: #eed49d;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .brand-copy strong, .brand-copy strong > span {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 18px;
+      letter-spacing: .095em;
+      line-height: 1.05;
     }
 
     .site-header nav {
@@ -2630,11 +2643,11 @@
 
   <!-- Üst Sabit Cam Efektli Gezinme Çubuğu -->
   <header class="site-header">
-    <a class="brand" href="#anasayfa" aria-label="Murat ÇALIMLIER — Masaüstü Yazılım Atölyesi Ana sayfa">
+    <a class="brand" href="#anasayfa" aria-label="MEB Yazılım — Murat ÇALIMLIER Ana sayfa">
       <span class="header-crest-wrap" data-crest-slot="header"></span>
       <span class="brand-copy">
-        <strong>Murat <span>ÇALIMLIER</span></strong>
-        <span class="brand-sub">Masaüstü Yazılım Atölyesi</span>
+        <strong>MEB <span>YAZILIM</span></strong>
+        <span class="brand-sub">Murat ÇALIMLIER</span>
       </span>
     </a>
 
