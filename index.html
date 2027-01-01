@@ -2592,33 +2592,85 @@
     .upcoming-programs { margin-top:32px; }
     .upcoming-programs h3 { color:#efd397; font-size:20px; margin:0 0 14px; }
     .upcoming-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+    .upcoming-card:only-child { grid-column:1/-1; }
     .upcoming-card { padding:22px; border:1px solid #36516f; border-radius:14px; background:linear-gradient(145deg,#152c47,#0d1d31); }
     .upcoming-card h4 { color:#f4f7fb; font-size:18px; margin:12px 0 8px; }
     .upcoming-card p { color:#b9c9d9; font-size:14px; line-height:1.6; margin:0; }
     .upcoming-status { display:inline-flex; align-items:center; gap:7px; padding:5px 10px; border:1px solid rgba(231,195,123,.38); border-radius:999px; color:#efd397; background:rgba(231,195,123,.08); font-size:11px; font-weight:700; }
     .upcoming-status::before { content:'✦'; }
     @media(max-width:780px) { .upcoming-grid { grid-template-columns:1fr; } }
-    .download-groups { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:18px; margin-top:22px; align-items:stretch; }
-    .download-group { min-width:0; padding:22px; border:1px solid rgba(214,177,102,.35); border-radius:16px; background:linear-gradient(155deg,#10213a,#0b1729); }
-    .download-group h3 { color:#efd397; font-size:clamp(16px,1.4vw,20px); line-height:1.3; margin:0; }
-    .download-group-intro { color:var(--text-secondary); font-size:13px; margin:7px 0 4px; }
-    .download-group .row { align-items:flex-start; flex-direction:column; gap:11px; padding:17px 0; }
-    .download-group .row-download-btn { font-size:13px; padding:8px 13px; }
-    .download-group .row-desc { line-height:1.5; }
-    @media(max-width:780px) { .download-groups { grid-template-columns:1fr; } .download-group { padding:18px; } }
-
-
-    .download-heading { display:flex; align-items:center; gap:14px; min-height:75px; padding:0 0 20px; border-bottom:1px solid rgba(186,203,224,.18); }
-    .download-heading-icon { flex:0 0 49px; width:49px; height:49px; display:grid; place-items:center; color:#e9c47b; border:1px solid rgba(220,183,107,.4); border-radius:13px; }
-    .download-heading-icon svg { width:23px; height:23px; }
-    .download-heading-kicker { display:block; color:#9baec5; letter-spacing:.13em; font-size:10px; margin-bottom:5px; }
-    .download-group .row { display:grid; grid-template-columns:minmax(0,1fr) minmax(95px, 38%); align-items:center; gap:8px 14px; padding:15px; margin-top:10px; background:#132842; border:1px solid #36516f; border-radius:12px; }
-    .download-group .row-info { grid-column:1; min-width:0; }
-    .download-group .download-preview { grid-column:2; grid-row:1 / span 2; width:100%; aspect-ratio:16/9; object-fit:cover; object-position:top; border:1px solid #526c87; border-radius:7px; background:#071525; }
-    .download-group .row-download-btn, .download-group .row-soon-pill { grid-column:1; justify-self:start; }
-    @media(max-width:480px) { .download-group .row { grid-template-columns:minmax(0,1fr) minmax(85px,38%); padding:12px; gap:8px; } .download-group .row-desc { font-size:12px; } .download-heading h3 { font-size:16px; } }
-
-
+    #nasil-calisir a { color:#f3ce85; text-decoration:underline; text-underline-offset:3px; }
+    .install-warning { display:flex; align-items:flex-start; gap:16px; margin-top:18px; padding:22px; border:1px solid #736042; border-radius:16px; background:linear-gradient(125deg,#2c2a28,#112238 85%); color:#d9e3ef; }
+    .install-warning svg { flex:none; color:#f0c577; }
+    .install-warning div { min-width:0; }
+    .install-warning h3 { font-size:18px; color:#ffe0a4; line-height:1.35; }
+    .install-warning p,.install-warning details { margin:8px 0 0; font-size:14px; line-height:1.65; }
+    .install-warning summary { color:#f0c577; font-weight:650; cursor:pointer; padding:6px 0; }
+    .install-warning code { display:block; background:#081628; padding:12px; border-radius:8px; margin:12px 0; overflow-wrap:anywhere; white-space:pre-wrap; }
+    .install-warning details a { display:inline-block; margin-top:10px; }
+    #avantajlar .bento-card { background:linear-gradient(125deg,#142a44,#0c1b30); }
+    #avantajlar .bento-card:nth-child(2), #avantajlar .bento-card:nth-child(3) { background:linear-gradient(120deg,#12343d,#0d2031); }
+    #avantajlar .bento-card:nth-child(2) .bento-icon, #avantajlar .bento-card:nth-child(3) .bento-icon { color:#99e8d1; border-color:#397168; background:#1c4148; }
+    @media(max-width:520px) { .install-warning { display:block; padding:17px; } .install-warning svg { margin-bottom:8px; } }
+    .program-filters { display:flex; flex-wrap:wrap; gap:9px; margin:24px 0 20px; }
+    .program-filters button {
+      min-height:44px; padding:9px 17px; border-radius:25px; border:1px solid #425c79;
+      background:#11253c; color:#e6eff9; font:inherit; font-size:14px; font-weight:600; cursor:pointer;
+    }
+    .program-filters button:hover { border-color:#efc776; }
+    .program-filters button[aria-pressed="true"] { color:#0b192c; background:#edc176; border-color:#edc176; }
+    #indir :is(button,a):focus-visible { outline:3px solid #ffdc96; outline-offset:3px; }
+    .program-results { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+    .program-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+    .program-card {
+      display:flex; flex-direction:column; align-items:flex-start; padding:16px; min-width:0;
+      background:linear-gradient(150deg,#142d49,#10223b); border:1px solid #355270; border-radius:16px;
+    }
+    .program-card[hidden] { display:none; }
+    .program-card:hover { border-color:#7695b8; }
+    .preview-button { width:100%; padding:0; background:#0b192c; cursor:zoom-in; border:1px solid #365677; border-radius:9px; overflow:hidden; }
+    .download-preview { display:block; width:100%; aspect-ratio:16/9; object-fit:contain; }
+    .program-meta { display:flex; align-items:center; flex-wrap:wrap; gap:8px; margin:15px 0 10px; }
+    .audience-label { border-radius:5px; padding:5px 9px; font-weight:700; font-size:11px; letter-spacing:.07em; color:#acddff; background:#1b405e; }
+    [data-audience="school"] .audience-label { background:#114942; color:#a1f4d9; }
+    .program-card h3 { font-size:19px; line-height:1.35; margin:0 0 6px; color:#f5f8ff; }
+    .program-card .row-desc { line-height:1.5; color:#c4d4e6; margin-bottom:16px; }
+    .program-card .row-live-stat { margin:auto 0 12px; background:none; color:#b1c7dc; border:0; padding:0; line-height:1.5; font-size:12px; }
+    .program-card .row-download-btn { min-height:44px; background:#edc176; color:#101d2c; border:none; font-weight:700; }
+    .program-card .row-download-btn:hover { background:#ffda94; }
+    @media(max-width:1020px) { .program-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media(max-width:680px) {
+      .program-grid { grid-template-columns:1fr; gap:14px; }
+      .program-card { padding:14px; }
+      .program-card .row-download-btn { width:100%; justify-content:center; }
+      .program-filters { gap:6px; margin:18px 0 14px; }
+      .program-filters button { flex:1 1 auto; padding:8px 10px; font-size:13px; }
+    }
+    .program-card .row-live-stat[hidden] + .card-actions { margin-top:auto; }
+    .card-actions { display:flex; align-items:center; flex-wrap:wrap; gap:6px 14px; width:100%; }
+    .changes-link { background:none; border:0; color:#f2cf89; text-decoration:underline; text-underline-offset:4px; font:inherit; font-size:13px; font-weight:600; padding:0; min-height:44px; cursor:pointer; }
+    .changes-link:hover { color:#fff1cc; }
+    #release-notes { margin:auto; width:min(620px,calc(100% - 28px)); max-height:85vh; max-height:85dvh; padding:0; border:1px solid #476280; border-radius:18px; color:#f6f9ff; background:#10223b; box-shadow:0 24px 90px #020914aa; }
+    #release-notes[open] { display:flex; flex-direction:column; }
+    #release-notes::backdrop { background:#020912cb; backdrop-filter:blur(5px); }
+    body:has(#release-notes[open]) { overflow:hidden; }
+    .release-top,.release-footer { flex:none; display:flex; align-items:center; justify-content:space-between; padding:14px 22px; gap:12px; }
+    .release-top { border-bottom:1px solid #314862; font-weight:700; color:#efc980; }
+    .release-top button { width:44px; height:44px; background:#19334f; border:1px solid #476280; border-radius:12px; color:#fff; font-size:24px; cursor:pointer; }
+    .release-content { padding:22px; overflow:auto; overscroll-behavior:contain; line-height:1.6; overflow-wrap:anywhere; }
+    .release-content h3 { font-size:21px; line-height:1.3; }
+    .release-content .release-meta { margin:6px 0 18px; color:#a9d6ff; font-size:14px; }
+    .release-text { font-size:15px; color:#dbe6f4; }
+    .release-text ul { padding-left:21px; list-style:disc; }
+    .release-text li::marker { color:#edc176; }
+    .release-text p,.release-text li,.release-text ul { margin:0 0 10px; }
+    .release-footer { border-top:1px solid #314862; }
+    .release-footer a { color:#f2cf89; font-weight:600; font-size:14px; text-decoration:underline; text-underline-offset:4px; }
+    @media(max-width:680px) {
+      .card-actions { justify-content:center; gap:4px; }
+      .program-card .row-download-btn { flex:1 1 145px; }
+      .card-actions .changes-link { flex:1 1 120px; }
+    }
     .ideas-callout { display:flex; gap:14px; margin-top:22px; padding:20px; border:1px solid rgba(233,196,123,.35); border-radius:14px; background:linear-gradient(120deg,rgba(219,179,97,.17),rgba(25,47,74,.85)); box-shadow:0 14px 34px rgba(0,0,0,.14); }
     .ideas-icon { flex:0 0 39px; width:39px; height:39px; display:grid; place-items:center; color:#f1cd85; background:rgba(230,190,113,.12); border:1px solid rgba(230,190,113,.3); border-radius:11px; font-size:22px; }
     .ideas-callout strong { display:block; color:#f1d497; font-size:16px; line-height:1.4; }
@@ -2793,7 +2845,7 @@
                 <span>01 / FATURA İŞLEMLERİ</span>
                 <b>DoğruFatura</b>
               </span>
-              <span class="fan-version-tag" data-ver-badge="0">v1.2.1</span>
+              <span class="fan-version-tag" data-ver-badge="0">v1.2.2</span>
             </span>
           </button>
 
@@ -2819,7 +2871,7 @@
                 <span>02 / EK DERS VE HAKEDİŞ</span>
                 <b>Ek Ders Hakediş Sistemi (EDHS)</b>
               </span>
-              <span class="fan-version-tag" data-ver-badge="1">v1.0.20</span>
+              <span class="fan-version-tag" data-ver-badge="1">v1.0.21</span>
             </span>
           </button>
 
@@ -2904,7 +2956,7 @@
           <div class="tabs" aria-label="Program seçimi"></div>
 
           <div class="selected-summary" id="selected-summary" aria-live="polite">
-            <span class="version-pill" id="product-version">v1.0.20</span>
+            <span class="version-pill" id="product-version">v1.0.21</span>
             <h3 id="product"></h3>
             <p id="desc"></p>
             <div class="feature-pills" id="feature-pills"></div>
@@ -2934,38 +2986,52 @@
             <span class="eyebrow-dot" aria-hidden="true"></span>
             HIZLI BAŞLANGIÇ REHBERİ
           </span>
-          <h2>3 Adımda Kullanıma Başla</h2>
-          <p>Karmaşık sunucu kurulumları veya üyelik bekleme süreçleri olmadan dakikalar içinde ilk cetvelinizi hazırlayın.</p>
+          <h2>Windows’ta ilk kurulum</h2>
+          <p>İlk kurulumda bu üç adımı izleyin. Güncelleme yapıyorsanız önce mevcut kayıtlarınızı yedekleyin.</p>
         </div>
 
         <div class="workflow-grid">
           <article class="step-card is-active">
             <div class="step-top">
               <span class="step-num">01.</span>
-              <span class="step-tag">Hızlı Kurulum</span>
+              <span class="step-tag">İndirme</span>
             </div>
-            <h3>İndir &amp; Aç</h3>
-            <p>GitHub üzerinden programın güncel Windows sürümünü indirin ve bilgisayarınızda doğrudan çalıştırın; harici veritabanı kurulumu gerektirmez.</p>
+            <h3>Doğru paketi indirin</h3>
+            <p><a href="#indir">İndirmelerden</a> programınızı seçin. GitHub’da sürümün <strong>Assets</strong> bölümünü açın. Windows için yayımlanan <strong>.exe</strong> veya taşınabilir <strong>.zip</strong> dosyasını indirin. “Source code” bağlantıları kaynak kod içindir.</p>
           </article>
 
           <article class="step-card">
             <div class="step-top">
               <span class="step-num">02.</span>
-              <span class="step-tag">Akıllı Kayıt</span>
+              <span class="step-tag">Kurulum</span>
             </div>
-            <h3>Kurum ve Dönem Bilgisini Gir</h3>
-            <p>Okul/kurum bilgileri, yetkili imzalar, öğretmen kartları veya firma tanımları bir kez kaydedilir ve sonraki aylarda otomatik korunur.</p>
+            <h3>Programı hazırlayın</h3>
+            <p>Kurulum dosyasını açıp sihirbazdaki adımları izleyin. Taşınabilir ZIP indirdiyseniz sağ tıklayıp <strong>Tümünü ayıkla</strong> seçeneğini kullanın. Programı çıkardığınız klasörden açın.</p>
           </article>
 
           <article class="step-card">
             <div class="step-top">
               <span class="step-num">03.</span>
-              <span class="step-tag">Tek Tıkla Çıktı</span>
+              <span class="step-tag">İlk açılış</span>
             </div>
-            <h3>İmzaya Hazır Cetvel Oluştur</h3>
-            <p>Canlı kontrol panelleriyle tutarları doğrulayın; ödeme listesi, bordro ve piyasa araştırma tutanaklarını resmî düzende dışa aktarın.</p>
+            <h3>İlk kaydı kontrol edin</h3>
+            <p>Önce kurum adını ve varsa yetkili bilgilerini girin. İşlem dönemini ve hesaplamada kullanılan oranları kontrol edin. İlk belgenizi kaynak evrakla karşılaştırın ve kayıt klasörünü doğrulayın.</p>
           </article>
         </div>
+        <aside class="install-warning" aria-labelledby="smart-heading">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 22S4 18 4 11V5l8-3 8 3v6c0 7-8 11-8 11Z"/><path d="M12 7v6m0 2v2"/></svg>
+          <div>
+            <h3 id="smart-heading">Windows “Bilgisayarınızı korudu” uyarısı gösterirse</h3>
+            <p>Dijital imzası olmayan veya henüz yeterince tanınmayan dosyalar için Microsoft Defender SmartScreen uyarı verebilir. <strong>Ek bilgi</strong> bölümünden dosya adını ve yayımcıyı inceleyin. İndirdiğiniz dosyanın bu siteden ulaştığınız GitHub sürümüne ait olduğunu doğrulayın.</p>
+            <details>
+              <summary>Dosyayı nasıl doğrularım?</summary>
+              <p>GitHub sürümünde SHA-256 değeri veya SHA256SUMS.txt dosyası varsa PowerShell’de aşağıdaki komutu çalıştırın. Tırnak içindeki yolu indirdiğiniz dosyanın tam yoluyla değiştirin.</p>
+              <code>Get-FileHash -Algorithm SHA256 -LiteralPath "C:&#92;Dosyalar&#92;Kurulum.exe"</code>
+              <p>Hash sütunundaki değer, aynı dosya adı için yayımlanan değerle eşleşmelidir. Kaynağı doğrulayamıyorsanız, değerler farklıysa veya Windows tehdit bildiriyorsa dosyayı çalıştırmayın. Kurum kısıtlamalarında bilgi işlem biriminize başvurun. SmartScreen’i kapatmayın.</p>
+              <a href="https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation" target="_blank" rel="noopener noreferrer">Microsoft SmartScreen açıklaması ↗</a>
+            </details>
+          </div>
+        </aside>
       </section>
 
       <!-- 5. BÖLÜM: MİMARİ BENTO GRID ("NEDEN BU YAZILIMLAR?" / #avantajlar & #hakkinda) -->
@@ -2976,8 +3042,8 @@
             <span class="eyebrow-dot" aria-hidden="true"></span>
             NEDEN BU YAZILIMLAR?
           </span>
-          <h2>Bir cetvelin arkasında pek çok işlem var.</h2>
-          <p>Okul ve ilçe millî eğitim müdürlüğü personelinin gerçek çalışma sırasına göre kurgulanan dört temel mimari ilke.</p>
+          <h2>Günlük işlerde ne kazandırır?</h2>
+          <p>Bir sınav bordrosu, fatura veya yolluk cetveli hazırlarken bilgiyi kaynaktan çıktıya kadar takip edin.</p>
         </div>
 
         <div class="bento-grid">
@@ -2987,8 +3053,8 @@
                 <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
               </svg>
             </div>
-            <h3>Çevrimdışı Masaüstü Hızı</h3>
-            <p>Tarayıcı gecikmesi veya yoğun dönemlerde yavaşlayan sunucu beklemesi olmadan doğrudan Windows masaüstünde anlık tepki hızıyla çalışır; kurum ve personel kayıtlarınız saniyeler içinde açılır.</p>
+            <h3>İnternetsiz çalışın</h3>
+            <p>Programı indirdikten sonra günlük işlemlerinizi bilgisayarınızda sürdürebilirsiniz. İnternet bağlantısı kesildiğinde hazırladığınız belge üzerinde çalışmaya devam edin.</p>
           </article>
 
           <article class="bento-card bento-span-5">
@@ -2998,8 +3064,8 @@
                 <path d="M8 7h8M8 12h2m4 0h2M8 16h2m4 0h2"/>
               </svg>
             </div>
-            <h3>Mevzuata Tam Uyumlu Formüller</h3>
-            <p>KDV matrahı, damga vergisi kesintileri, dönem sabitleri ve SGK meslek kodları ara değerlerde tam hassasiyetle hesaplanarak kuruş farkı hatalarını önler.</p>
+            <h3>Hesabın dayanağını görün</h3>
+            <p>İşleme göre vergi dilimini, kesinti tutarını veya gündelik hesabını inceleyin. Örneğin sınav bordrosunda net ödemeyi brüt ücret ve kesintilerle karşılaştırın.</p>
           </article>
 
           <article class="bento-card bento-span-5">
@@ -3009,8 +3075,8 @@
                 <path d="m9 12 2 2 4-4"/>
               </svg>
             </div>
-            <h3>Yerel Veri Güvenliği</h3>
-            <p>Öğretmen TC kimlik, banka IBAN, okul hizmet numaraları ve kurum imza bilgileri harici bulutlara gönderilmeden yalnızca kendi bilgisayarınızda saklanır.</p>
+            <h3>Kayıtlarınızı siz yönetin</h3>
+            <p>Personel ve kurum kayıtlarını kendi bilgisayarınızda saklayın. Yedeklerinizi kurumunuzun erişim kurallarına uygun bir konumda tutun.</p>
           </article>
 
           <article class="bento-card bento-span-7">
@@ -3021,8 +3087,8 @@
                 <path d="M9 15l2 2 4-4"/>
               </svg>
             </div>
-            <h3>Tek Tıkla İmzaya Hazır Çıktılar</h3>
-            <p>Ödeme listeleri, kişisel ek ders bordroları, doğrudan temin onay belgeleri ve görev yolluğu PDF cetvelleri doğrudan resmî denetim düzenine uygun şekilde üretilir.</p>
+            <h3>Aynı bilgiyi tekrar yazmayın</h3>
+            <p>Kaydettiğiniz kurum ve işlem bilgilerini ilgili belgelerde kullanın. Örneğin aynı sınav kayıtlarından memur ve işçi bordrolarını ayrı, banka listesini ortak hazırlayın.</p>
           </article>
         </div>
       </section>
@@ -3045,21 +3111,65 @@
             Windows 10 / 11 Uyumlu
           </span>
         </div>
-        <div id="rows" class="download-groups">
-          <section class="download-group" aria-labelledby="downloads-mem-title">
-            <div class="download-heading"><span class="download-heading-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 3.5h16v17H4zM6 7h12M6 11h12M6 15h12M6 18h12"/></svg></span><div><span class="download-heading-kicker">KAMU YAZILIMLARI</span><h3 id="downloads-mem-title">İl / İlçe Millî Eğitim Müdürlükleri</h3></div></div>
-            <div id="download-mem"></div>
-          </section>
-          <section class="download-group" aria-labelledby="downloads-school-title">
-            <div class="download-heading"><span class="download-heading-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5M6.5 9.5v10h11v-10"/></svg></span><div><span class="download-heading-kicker">KAMU YAZILIMLARI</span><h3 id="downloads-school-title">Okul / Kurum Müdürlükleri</h3></div></div>
-            <div id="download-school"></div>
-            <div class="ideas-callout"><span class="ideas-icon" aria-hidden="true">✦</span><div><strong>Yeni program fikirleriniz mi var?</strong><p>Kurumunuzun ihtiyaç duyduğu programı birlikte düşünelim.</p><a href="#gorus-oneri" class="feedback-trigger">Görüş ve önerilerinizi iletin <span aria-hidden="true">↗</span></a></div></div>
-          </section>
-        </div>
+        <div class="program-filters" role="group" aria-label="Kurum türüne göre filtrele"></div>
+        <span class="program-results" id="program-results" role="status"></span>
+        <div id="rows" class="program-grid"></div>
+        <dialog id="release-notes" aria-labelledby="release-label release-title">
+          <div class="release-top">
+            <span id="release-label">Son değişiklikler</span>
+            <button type="button" aria-label="Kapat" autofocus>×</button>
+          </div>
+          <div class="release-content" tabindex="0">
+            <h3 id="release-title"></h3>
+            <p class="release-meta"></p>
+            <div class="release-text"></div>
+          </div>
+          <div class="release-footer">
+            <a target="_blank" rel="noopener noreferrer">GitHub’da sürümü incele ↗</a>
+          </div>
+        </dialog>
+        <script id="release-snapshot" type="application/json">{
+  "DogruFatura": {
+    "version": "v1.2.2",
+    "date": "2026-12-22T16:43:08Z",
+    "body": "DoğruFatura 1.2.2 kararlı Windows x64 sürümü.\n\n- Kurum kartına isteğe bağlı ikinci telefon hattı eklendi. Tek hat otomatik doldurulur. İki hat varsa fatura kaydedilmeden önce hat seçilir.\n- Ek Ders Hakediş düzenine uyarlanan üst bar, sol menü, bilgi kartları ve Sivaslı İlçe Milli Eğitim Müdürlüğü kurum kartı.\n- Canlı Vergi Hesabı kartında yan yana ve eşit boyutlu **Kaydet/Yeni Fatura** ile **Kaydet/Listeye Git** düğmeleri.\n- Varsayılan ekran profili 1920 × 1080. Kurulum tamamlandığında uygulama doğrudan ana arayüze açılır.\n\nKurulum paketi örnek veri, kurum, imzacı, fatura veya arşiv kaydı içermez. Normal kurulum mevcut verileri korur. Mevcut kayıtları silip boş başlamak için kurulumda **Temiz kurulum** seçeneğini seçin.\n\nKurulum EXE'si dijital imzalı değildir. Dosyayı ekli SHA-256 dosyasıyla doğrulayabilirsiniz.",
+    "url": "https://github.com/m-calimlier/DogruFatura/releases/tag/v1.2.2"
+  },
+  "Ek-Ders-Hakedis-Sistemi": {
+    "version": "v1.0.21",
+    "date": "2026-12-16T19:53:01Z",
+    "body": "- Program tam ekran açılır; üst çubukta güncel sürüm kartı gösterilir.\n- Öğretmen Listesi filtreleri hizalandı; Çıktı panelinde modül, ay ve yıl tek satırda gösterilir.\n- Hakediş Detayı kartları 3×2 düzenine alındı ve yüzde 10 yükseltildi; hesaplama kuralı alt açıklaması kaldırıldı.\n- Öğretmen Listesi > Detay panelinde filtrelenen öğretmenlerin adı, soyadı, TC, okulu ve işe giriş/çıkış tarihleri ortalanmış hibrit tablo görünümünde listelenir.\n- Öğretmen detayları konum sorulmadan PDF olarak `Masaüstü/Ek Ders Hakediş Sistemi/Çıktılar/Öğretmen Detayları` altında kaydedilir; kayıt klasörü açılır. Kısa tarih/saat adları ve tekrar kayıtlarda numaralı ek kullanılır.\n- Kurulum ve taşınabilir paket deneme öğretmeni, hakediş kaydı veya kişisel veri içermez. Mevcut kullanıcı kayıtları güncellemede korunur.\n- Doğrulama: 505 Release birim testi geçti; tam ekran açılışı, 24 deneme öğretmeniyle arayüz, çok sayfalı PDF, otomatik klasör açılışı ve tekrar kayıt kontrolleri doğrulandı.\n\nPaketler: Türkçe Windows x64 kurulum EXE, taşınabilir ZIP ve SHA256SUMS.txt. Yeni kurulum deneme verisi içermez; güncelleme mevcut kullanıcı kayıtlarını korur.",
+    "url": "https://github.com/m-calimlier/Ek-Ders-Hakedis-Sistemi/releases/tag/v1.0.21"
+  },
+  "TEHYS": {
+    "version": "v1.0.5",
+    "date": "2026-12-22T08:49:06Z",
+    "body": "Windows x64 için kararlı kurulum paketi.\n\n- Yeni taşıma hakedişlerinde Gelir/Kurumlar Vergisi oranı ve bu kaleme ait kuruş düzeltmesi kapatıldı. İlgili alana GVK 42 açıklaması eklendi. Daha önce kaydedilen hakedişlerin tutarları ve arşivleri korunur.\n- Kesintiler, hakediş tablosundaki ilgili hat satırından düzenlenir.\n- Hat listesinde Artış ve Süre Uzatımı ayrı gösterilir. Aynı sözleşme ve yükleniciye ait hatlara ortak bir tarihle toplu artış uygulanabilir. İş artışı bilgisi, sonraki dönemlerde de eski ve yeni onaylı bedel ile yürürlük tarihini gösterir.\n- Artış ve uzatım kararlarına onay makamı girilebilir. Girilen makam, ilgili resmî belgelerde gösterilir.\n- Hizmet İşleri Hakediş Raporu mahsup edilen avans toplamını ve varsa resmî sözleşme numarasını gösterir. Kabul Tutanağı, süre alanında sözleşme iş gününü doğru birimle belirtir.\n- Onay ve uzatım kararları ana sayfaya sığmadığında PDF’ye devam sayfaları eklenir.\n\nMevcut kayıtlarınızı koruyarak yükseltmek için kurulumda **Temiz kurulum** kutusunu boş bırakın. Kurulum paketi kullanıcı verisi içermez.\n",
+    "url": "https://github.com/m-calimlier/TEHYS/releases/tag/v1.0.5"
+  },
+  "Gorev-Yolluklari-Hesaplama-Sistemi": {
+    "version": "v1.0.2",
+    "date": "2026-12-19T15:50:01Z",
+    "body": "Her iki görev türünde canlı 3×3 gider kartları. Kaynaklar ve Sabitler ekranları yenilendi. Taşınabilir Windows x64 ZIP yalnız uygulamayı ve kullanım kılavuzunu içerir.\r\n",
+    "url": "https://github.com/m-calimlier/Gorev-Yolluklari-Hesaplama-Sistemi/releases/tag/v1.0.2"
+  },
+  "MTSK": {
+    "version": "v1.0.0",
+    "date": "2027-01-01T20:07:50Z",
+    "body": "**[Windows kurulum dosyasını indir](https://github.com/m-calimlier/MTSK/releases/download/v1.0.0/MTSK-Hakedis-Sistemi-Kurulum-1.0.0.exe)**\n\n- Kurulum personel, sınav ve ödeme kaydı içermez. Office, Python veya ayrı bir .NET kurulumu gerekmez.\n- Ödeme dönemine göre 2027 ve 2026 ücret gelir vergisi dilimleri uygulanır.\n- Görevli ve ücret dosyalarını yükleyin, toplu görev atayın, iki sınavın bordro ve banka listelerini ayrı alın.\n- Kurumunuzu ve dönem sabitlerini ilk kullanımdan önce kontrol edin.\n\n[Programın ekranı ve kullanım bilgileri](https://github.com/m-calimlier/MTSK#readme)",
+    "url": "https://github.com/m-calimlier/MTSK/releases/tag/v1.0.0"
+  },
+  "DogruTemin": {
+    "version": "v4.6.2",
+    "date": "2026-12-28T17:15:40Z",
+    "body": "# DoğruTemin 4.6.2\n\nYayın tarihi 28/12/2026.\n\n- Yedek geri yükleme kayıt modeli ve desteklenen şema sürümünü doğrular. Geçersiz yedekler mevcut veriler değiştirilmeden reddedilir.\n- Bütünlük kontrolü kayıt okumayla aynı doğrulamayı kullanır. Uygulamanın açamayacağı kayıtlar sağlıklı gösterilmez.\n- ZIP yedekleri benzersiz geçici dosyada hazırlanıp kontrol edildikten sonra yayımlanır. Başarısız yenilemede önceki sağlam yedek korunur.\n- İşlem, gezinme ve teklif düzenleme için modül sözleşmeleri eklendi. Modüller arası iç değişken erişimleri kaldırıldı.\n- Karşılama ekranı kaldırıldı. Program doğrudan ana arayüzle açılır.\n\nWindows 10/11 x64 kurulum ve taşınabilir paketleri .NET çalışma zamanını içerir. Dağıtım paketleri kullanıcı kaydı, örnek veri, kurum ayarı, yedek ve PDF çıktısı içermez. Normal güncelleme mevcut kullanıcı verilerini korur.\n\nDoğrulama kapsamında 173 otomatik test geçti. Paketlerin SHA-256 değerleri SHA256SUMS.txt dosyasındadır.\n\nBu sürüm önceki dağıtımlardaki gibi Authenticode imzası olmadan yayımlanır. Windows SmartScreen bilinmeyen yayıncı uyarısı gösterebilir.\n",
+    "url": "https://github.com/m-calimlier/DogruTemin/releases/tag/v4.6.2"
+  }
+}</script>
+        <div class="ideas-callout"><span class="ideas-icon" aria-hidden="true">✦</span><div><strong>Yeni program fikirleriniz mi var?</strong><p>Kurumunuzun ihtiyaç duyduğu programı birlikte düşünelim.</p><a href="#gorus-oneri" class="feedback-trigger">Görüş ve önerilerinizi iletin <span aria-hidden="true">↗</span></a></div></div>
         <div class="upcoming-programs" aria-labelledby="upcoming-title">
-          <h3 id="upcoming-title">Geliştirilmekte olan programlar</h3>
+          <h3 id="upcoming-title">Geliştirme aşamasında</h3>
           <div class="upcoming-grid">
-            <article class="upcoming-card"><span class="upcoming-status">Yapım aşamasında · Yakında</span><h4>MTSK Hakediş</h4><p>Motorlu taşıt sürücüleri kurslarına ilişkin hakediş süreçlerine yönelik geliştiriliyor.</p></article>
             <article class="upcoming-card"><span class="upcoming-status">Yapım aşamasında · Yakında</span><h4>Görevlendirme Takip Sistemi</h4><p>Görevlendirme işlemlerinin düzenli takibine yönelik geliştiriliyor.</p></article>
           </div>
         </div>
@@ -3351,7 +3461,7 @@
         <div class="lightbox-title" id="lightbox-title">
           <span class="mark" aria-hidden="true">▦</span>
           <span id="lb-program-name">Ek Ders Hakediş Sistemi (EDHS)</span>
-          <span class="version-pill" id="lb-program-version">v1.0.20</span>
+          <span class="version-pill" id="lb-program-version">v1.0.21</span>
         </div>
         <div class="lightbox-controls">
           <button type="button" class="lb-btn" id="lb-prev" aria-label="Önceki program ekranı">← Önceki</button>
@@ -3585,7 +3695,7 @@
     const programs = [
       {
         name: 'DoğruFatura',
-        version: 'v1.2.1',
+        version: 'v1.2.2',
         repo: 'DogruFatura',
         url: 'https://github.com/m-calimlier/DogruFatura/releases/latest',
         image: 'dogrufatura-gercek.png',
@@ -3595,7 +3705,7 @@
       },
       {
         name: 'Ek Ders Hakediş Sistemi (EDHS)',
-        version: 'v1.0.20',
+        version: 'v1.0.21',
         repo: 'Ek-Ders-Hakedis-Sistemi',
         url: 'https://github.com/m-calimlier/Ek-Ders-Hakedis-Sistemi/releases/latest',
         image: 'ek-ders-gercek.png',
@@ -3669,7 +3779,7 @@
             <div class="mock-main">
               <div class="mock-topbar">
                 <div class="mock-pill-box">Aktif Kurum: <strong>Cumhuriyet İlkokulu</strong></div>
-                <div class="mock-pill-gold">SÜRÜM v1.2.1</div>
+                <div class="mock-pill-gold">SÜRÜM v1.2.2</div>
               </div>
               <div class="mock-heading">
                 <h4>Fatura Girişi</h4>
@@ -3842,8 +3952,72 @@
        5. PROGRAM SEÇİMİ, İNDİRME SATIRLARI & CANLI GITHUB API SÜRÜM SENKRONİZASYONU
        ========================================================================== */
     const tabsContainer = document.querySelector('.tabs');
-    const downloadMem = document.querySelector('#download-mem');
-    const downloadSchool = document.querySelector('#download-school');
+    const savedNotes = JSON.parse(document.querySelector('#release-snapshot').textContent);
+    const notesDialog = document.querySelector('#release-notes');
+    const notesContent = notesDialog.querySelector('.release-content');
+    const notesBody = notesDialog.querySelector('.release-text');
+    notesDialog.querySelector('button').addEventListener('click', () => notesDialog.close());
+    notesDialog.addEventListener('click', event => {
+      if (event.target !== notesDialog) return;
+      const box = notesDialog.getBoundingClientRect();
+      if (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom) notesDialog.close();
+    });
+
+    function showNotes(item) {
+      const saved = savedNotes[item.repo];
+      const release = item.liveNotes || (saved?.version === item.version ? saved : null);
+      const date = release?.date && new Date(release.date).toLocaleDateString('tr-TR', {
+        day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Istanbul'
+      });
+      notesDialog.dataset.repo = item.repo;
+      notesDialog.querySelector('h3').textContent = item.name;
+      notesDialog.querySelector('.release-meta').textContent = [item.version, date].filter(Boolean).join(' · ');
+      notesDialog.querySelector('a').href = release?.url || item.url;
+      notesBody.replaceChildren();
+      // Release text is external. Never inject HTML or executable links.
+      let list;
+      for (const raw of (release?.body || '').split(/\r?\n/)) {
+        const line = raw.trim().replace(/^#+\s*/, '').replace(/\*\*|\x60/g, '');
+        if (!line || /^\[.*?\]\(https?:\/\/.*\)$/.test(line)) continue;
+        const bullet = /^[-*+]\s+/.test(line);
+        if (bullet && !list) {
+          list = document.createElement('ul');
+          notesBody.append(list);
+        }
+        if (!bullet) list = null;
+        const entry = document.createElement(bullet ? 'li' : 'p');
+        entry.textContent = line.replace(/^[-*+]\s+/, '').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+        (list || notesBody).append(entry);
+      }
+      if (!notesBody.childElementCount) notesBody.textContent = 'Bu sürüm için değişiklik notu bulunamadı. Ayrıntıları GitHub’da inceleyebilirsiniz.';
+      if (!notesDialog.open) {
+        notesDialog.showModal();
+        notesContent.scrollTop = 0;
+      }
+    }
+
+    const grid = document.querySelector('#rows');
+    const filters = document.querySelector('.program-filters');
+    const results = document.querySelector('#program-results');
+    const audiences = { all: 'Tümü', mem: 'İl / İlçe MEM', school: 'Okul / Kurum' };
+    const audienceOf = item => item.audience || 'mem';
+
+    for (const [key, label] of Object.entries(audiences)) {
+      const count = programs.filter(item => key === 'all' || audienceOf(item) === key).length;
+      const filter = document.createElement('button');
+      filter.type = 'button';
+      filter.dataset.filter = key;
+      filter.textContent = `${label} · ${count}`;
+      filter.setAttribute('aria-pressed', String(key === 'all'));
+      filter.setAttribute('aria-controls', grid.id);
+      filter.addEventListener('click', () => {
+        for (const btn of filters.children) btn.setAttribute('aria-pressed', String(btn === filter));
+        for (const card of grid.children) card.hidden = key !== 'all' && card.dataset.audience !== key;
+        results.textContent = `${label}, ${count} program gösteriliyor.`;
+      });
+      filters.append(filter);
+    }
+
     const productTitleEl = document.querySelector('#product');
     const productDescEl = document.querySelector('#desc');
     const productVersionEl = document.querySelector('#product-version');
@@ -3928,18 +4102,17 @@
       tabBtn.addEventListener('click', () => selectProgram(index));
       tabsContainer.appendChild(tabBtn);
 
-      const row = document.createElement('div');
-      row.className = 'row';
-
-      const info = document.createElement('div');
-      info.className = 'row-info';
-
+      const row = document.createElement('article');
+      row.className = 'program-card';
+      row.dataset.audience = audienceOf(item);
       const titleLine = document.createElement('div');
-      titleLine.className = 'row-title-line';
-
-      const titleBold = document.createElement('b');
-      titleBold.textContent = item.name;
-      titleLine.appendChild(titleBold);
+      titleLine.className = 'program-meta';
+      const badge = document.createElement('span');
+      badge.className = 'audience-label';
+      badge.textContent = audiences[row.dataset.audience].toLocaleUpperCase('tr-TR');
+      titleLine.append(badge);
+      const title = document.createElement('h3');
+      title.textContent = item.name;
 
       const verTag = document.createElement('span');
       verTag.className = 'row-version';
@@ -3950,23 +4123,27 @@
       liveStat.className = 'row-live-stat';
       liveStat.hidden = !item.releaseDate;
       if (item.releaseDate) liveStat.textContent = `● ${item.releaseDate}`;
-      titleLine.appendChild(liveStat);
+
 
       const descSpan = document.createElement('span');
       descSpan.className = 'row-desc';
       const compactDescriptions = { MTSK: 'Direksiyon sınavı bordroları ve banka listeleri', DogruFatura: 'Fatura ve ödeme listeleri', 'Ek-Ders-Hakedis-Sistemi': 'Ücretli öğretmen hakedişleri', DogruTemin: 'Doğrudan temin işlemleri', TEHYS: 'Taşımalı eğitim hakedişleri', 'Gorev-Yolluklari-Hesaplama-Sistemi': 'Geçici ve sürekli görev yollukları' };
       descSpan.textContent = compactDescriptions[item.repo] || item.description;
 
-      info.appendChild(titleLine);
-      info.appendChild(descSpan);
-      row.appendChild(info);
+      row.append(titleLine, title, descSpan, liveStat);
       if (item.image) {
         const preview = document.createElement('img');
         preview.className = 'download-preview';
         preview.src = item.image;
         preview.alt = item.name + ' gerçek program ekranı';
         preview.loading = 'lazy';
-        row.appendChild(preview);
+        const zoom = document.createElement('button');
+        zoom.type = 'button';
+        zoom.className = 'preview-button';
+        zoom.setAttribute('aria-label', item.name + ' ekranını büyüt');
+        zoom.addEventListener('click', () => openLightbox(index));
+        zoom.append(preview);
+        row.prepend(zoom);
       }
 
       let linkEl = null;
@@ -3977,7 +4154,19 @@
         linkEl.target = '_blank';
         linkEl.rel = 'noopener noreferrer';
         linkEl.textContent = 'GitHub’da indir ↗';
-        row.appendChild(linkEl);
+        linkEl.setAttribute('aria-label', item.name + ' GitHub’da indir');
+        const actions = document.createElement('div');
+        actions.className = 'card-actions';
+        const changes = document.createElement('button');
+        changes.className = 'changes-link';
+        changes.type = 'button';
+        changes.textContent = 'Son değişiklikler';
+        changes.setAttribute('aria-label', 'Son değişiklikler · ' + item.name);
+        changes.setAttribute('aria-haspopup', 'dialog');
+        changes.setAttribute('aria-controls', 'release-notes');
+        changes.addEventListener('click', () => showNotes(item));
+        actions.append(linkEl, changes);
+        row.append(actions);
       } else {
         const soon = document.createElement('span');
         soon.className = 'row-soon-pill';
@@ -3985,9 +4174,11 @@
         row.appendChild(soon);
       }
 
-      (item.audience === 'school' ? downloadSchool : downloadMem).appendChild(row);
+      grid.append(row);
       downloadRowRefs.push({ verTag, liveStat, linkEl });
     });
+
+    grid.append(...grid.querySelectorAll('[data-audience="school"]'));
 
     async function syncLiveGitHubReleases() {
       await Promise.all(
@@ -4006,6 +4197,8 @@
               item.url = data.html_url;
             }
 
+            item.liveNotes = { date: data.published_at, body: data.body, url: item.url };
+            if (notesDialog.open && notesDialog.dataset.repo === item.repo) showNotes(item);
             const refs = downloadRowRefs[index];
             if (refs) {
               refs.verTag.textContent = data.tag_name;
