@@ -1590,9 +1590,10 @@
       transform: translateX(-10%) translateY(-26px) rotate(3deg) scale(0.98);
     }
 
-    /* Seçili ekranı merkeze alan dört programlı sahne. */
+    /* Seçili ekranı merkeze alan sahne. */
     @media (min-width: 821px) {
       .fan-gallery .fan-card { top: 5%; transform-origin: center; transition: transform .65s var(--ease-spring), opacity .4s ease, filter .4s ease, border-color .3s ease, box-shadow .35s ease; }
+      .fan-gallery .fan-card.stage-off { display:none; }
       .fan-gallery .fan-card.stage-main { z-index: 4; opacity: 1; filter: none; transform: translateX(-50%) translateY(-8px) scale(1); }
       .fan-gallery .fan-card.stage-left { z-index: 2; opacity: .8; filter: brightness(.75); transform: translateX(-104%) translateY(32px) rotateY(13deg) scale(.72); }
       .fan-gallery .fan-card.stage-right { z-index: 2; opacity: .8; filter: brightness(.75); transform: translateX(4%) translateY(32px) rotateY(-13deg) scale(.72); }
@@ -2861,6 +2862,34 @@
               <span class="fan-version-tag" data-ver-badge="3">v1.0.5</span>
             </span>
           </button>
+          <button type="button" class="fan-card fan-far-right" data-program="4" aria-pressed="false">
+            <span class="fan-card-bar">
+              <i></i><i></i><i></i>
+              <span>Görev Yolluğu Hesaplayıcısı</span>
+              <span class="fan-zoom-pill" data-open-lightbox="4">Büyüt ⤢</span>
+            </span>
+            <span class="fan-card-screen">
+              <img src="gyh-gercek.png" data-program-key="gyh" data-file="gyh-gercek.png" data-compact="1" width="1920" height="1080" alt="Görev Yolluğu Hesaplayıcısı ekranı">
+            </span>
+            <span class="fan-card-caption">
+              <span class="fan-card-meta"><span>05 / GÖREV YOLLUĞU</span><b>GYH</b></span>
+              <span class="fan-version-tag" data-ver-badge="4">v1.0.2</span>
+            </span>
+          </button>
+          <button type="button" class="fan-card fan-far-right" data-program="5" aria-pressed="false">
+            <span class="fan-card-bar">
+              <i></i><i></i><i></i>
+              <span>MTSK — Sınav Görevleri</span>
+              <span class="fan-zoom-pill" data-open-lightbox="5">Büyüt ⤢</span>
+            </span>
+            <span class="fan-card-screen">
+              <img src="mtsk-gercek.png" data-program-key="mtsk" data-file="mtsk-gercek.png" data-compact="1" width="1920" height="1080" alt="MTSK — Sınav Görevleri ekranı">
+            </span>
+            <span class="fan-card-caption">
+              <span class="fan-card-meta"><span>06 / DİREKSİYON SINAVI</span><b>MTSK Hakediş Sistemi</b></span>
+              <span class="fan-version-tag" data-ver-badge="5">v1.0.0</span>
+            </span>
+          </button>
         </div>
 
         <div class="stage-controls" aria-label="Program ekranları arasında gezinme">
@@ -3040,7 +3069,7 @@
       <section id="yorumlar" class="reviews-section">
         <div class="reviews-panel">
           <div class="reviews-heading"><div><span class="reviews-kicker">KULLANICI GÖRÜŞLERİ</span><h2>Deneyimleriniz bizim için değerli.</h2><p>Programlar hakkındaki görüşlerinizi paylaşın.</p></div><button type="button" class="reviews-button" id="review-open">Değerlendirme yap</button></div>
-          <div class="reviews-grid"><div><div class="reviews-score" id="review-average">— / 5</div><div class="reviews-stars" id="review-score-stars">☆☆☆☆☆</div><div class="reviews-muted" id="review-count">Henüz değerlendirme yok</div><div class="reviews-bars" id="review-bars"></div></div><div><div class="review-filter"><label for="review-program-filter">Programa göre filtrele</label><select id="review-program-filter"><option value="">Tüm programlar</option><option>Ek Ders Hakediş Sistemi</option><option>DoğruFatura</option><option>DoğruTemin</option><option>TEHYS</option><option>Görev Yolluğu Hesaplayıcısı</option></select></div><div id="review-list" aria-live="polite"></div><button type="button" class="reviews-button secondary review-toggle" id="review-toggle" aria-controls="review-list" aria-expanded="false" hidden>Tüm değerlendirmeleri gör</button></div></div>
+          <div class="reviews-grid"><div><div class="reviews-score" id="review-average">— / 5</div><div class="reviews-stars" id="review-score-stars">☆☆☆☆☆</div><div class="reviews-muted" id="review-count">Henüz değerlendirme yok</div><div class="reviews-bars" id="review-bars"></div></div><div><div class="review-filter"><label for="review-program-filter">Programa göre filtrele</label><select id="review-program-filter"><option value="">Tüm programlar</option><option>Ek Ders Hakediş Sistemi</option><option>DoğruFatura</option><option>DoğruTemin</option><option>TEHYS</option><option>Görev Yolluğu Hesaplayıcısı</option><option>MTSK Hakediş Sistemi</option></select></div><div id="review-list" aria-live="polite"></div><button type="button" class="reviews-button secondary review-toggle" id="review-toggle" aria-controls="review-list" aria-expanded="false" hidden>Tüm değerlendirmeleri gör</button></div></div>
           <div class="reviews-demo-actions"><span class="reviews-demo-note">Yerel önizleme: Yorumlar yalnızca bu tarayıcıda saklanır.</span><button class="review-link" type="button" id="review-admin-open">Önizlemede onay ekranını dene</button></div>
         </div>
       </section>
@@ -3097,7 +3126,7 @@
               <option>DoğruFatura</option>
               <option>DoğruTemin</option>
               <option>TEHYS</option>
-              <option>Görev Yolluğu Hesaplayıcısı</option>
+              <option>Görev Yolluğu Hesaplayıcısı</option><option>MTSK Hakediş Sistemi</option>
             </select>
           </label>
           <label>Yorumunuz<textarea name="message" required maxlength="600" placeholder="Deneyiminizi paylaşın..."></textarea></label>
@@ -3605,6 +3634,16 @@
         fallbackKey: null,
         description: 'Geçici ve sürekli görev yolluğunu mevzuat katsayılarıyla hesaplayın, yolculuk ve konaklama kalemlerini düzenli PDF cetveli olarak alın.',
         features: ['Geçici & Sürekli Görev Yolluğu', 'Otomatik Gündelik & Yol Hesabı', 'PDF Hesap Cetveli']
+      },
+      {
+        name: 'MTSK Hakediş Sistemi',
+        version: 'v1.0.0',
+        repo: 'MTSK',
+        url: 'https://github.com/m-calimlier/MTSK/releases/tag/v1.0.0',
+        image: 'mtsk-gercek.png',
+        fallbackKey: null,
+        description: 'Direksiyon sınavı görevlerini atayın, iki sınavın hakedişlerini ayrı hesaplayın. Memur ve işçi bordrolarıyla ortak banka listesini PDF veya Excel olarak alın.',
+        features: ['Görevli ve ücret aktarımı', 'Toplu görev atama', 'Bordro ve banka listesi']
       }
     ];
 
@@ -3874,11 +3913,11 @@
         const isSelected = cardIndex === index;
         card.classList.toggle('is-selected', isSelected);
         card.setAttribute('aria-pressed', String(isSelected));
-        if (index < 4) {
-          const relative = (cardIndex - index + 4) % 4;
-          card.classList.remove('stage-main', 'stage-left', 'stage-right', 'stage-back');
-          card.classList.add(['stage-main', 'stage-right', 'stage-back', 'stage-left'][relative]);
-        }
+        const relative = (cardIndex - index + programs.length) % programs.length;
+        const places = ['stage-main', 'stage-right', 'stage-back'];
+        const position = relative === programs.length - 1 ? 'stage-left' : places[relative];
+        card.classList.remove(...places, 'stage-left', 'stage-off');
+        card.classList.add(position || 'stage-off');
       });
     }
 
@@ -3915,7 +3954,7 @@
 
       const descSpan = document.createElement('span');
       descSpan.className = 'row-desc';
-      const compactDescriptions = { DogruFatura: 'Fatura ve ödeme listeleri', 'Ek-Ders-Hakedis-Sistemi': 'Ücretli öğretmen hakedişleri', DogruTemin: 'Doğrudan temin işlemleri', TEHYS: 'Taşımalı eğitim hakedişleri', 'Gorev-Yolluklari-Hesaplama-Sistemi': 'Geçici ve sürekli görev yollukları' };
+      const compactDescriptions = { MTSK: 'Direksiyon sınavı bordroları ve banka listeleri', DogruFatura: 'Fatura ve ödeme listeleri', 'Ek-Ders-Hakedis-Sistemi': 'Ücretli öğretmen hakedişleri', DogruTemin: 'Doğrudan temin işlemleri', TEHYS: 'Taşımalı eğitim hakedişleri', 'Gorev-Yolluklari-Hesaplama-Sistemi': 'Geçici ve sürekli görev yollukları' };
       descSpan.textContent = compactDescriptions[item.repo] || item.description;
 
       info.appendChild(titleLine);
@@ -4024,8 +4063,8 @@
       }
     });
 
-    document.querySelector('#stage-prev').addEventListener('click', () => selectProgram((Math.min(selectedProgramIndex, 3) + 3) % 4));
-    document.querySelector('#stage-next').addEventListener('click', () => selectProgram((Math.min(selectedProgramIndex, 3) + 1) % 4));
+    document.querySelector('#stage-prev').addEventListener('click', () => selectProgram((selectedProgramIndex + programs.length - 1) % programs.length));
+    document.querySelector('#stage-next').addEventListener('click', () => selectProgram((selectedProgramIndex + 1) % programs.length));
     selectProgram(1);
 
     document.querySelectorAll('.step-card').forEach((card) => {
@@ -4048,7 +4087,7 @@
     const lbNextBtn = document.querySelector('#lb-next');
     const lbCloseBtn = document.querySelector('#lb-close');
 
-    const visualPrograms = [0, 1, 2, 3, 4];
+    const visualPrograms = programs.map((p,i) => p.image ? i : -1).filter(i => i >= 0);
     let currentLightboxIndex = 1;
     let lastFocusedElement = null;
 
