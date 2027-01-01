@@ -41,12 +41,13 @@ module.exports = async function visits(req, res) {
         await put(counterPath, JSON.stringify(next), options);
         return res.status(200).json({ count: next.count });
       } catch (error) {
+        console.error('Visit counter write failed', { errorName: error?.name, hasEtag: Boolean(etag), attempt });
         // The initial write also needs a retry if another request created the file first.
         if (etag && !(error instanceof BlobPreconditionFailedError)) throw error;
       }
     }
-  } catch {
-    console.error('Visit counter unavailable');
+  } catch (error) {
+    console.error('Visit counter unavailable', { errorName: error?.name });
     return res.status(503).json({ error: 'unavailable' });
   }
   return res.status(503).json({ error: 'unavailable' });
