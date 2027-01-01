@@ -3229,6 +3229,7 @@
     </form>
   </dialog>
 
+  <script src="daily-visit.js"></script>
   <script>
     document.getElementById('site-privacy-open').addEventListener('click', event => {
       event.preventDefault();
@@ -3268,22 +3269,16 @@
 
     (async function displayVisitCount() {
       if (location.hostname !== 'www.mebyazilim.com.tr') return;
-      const storageKey = 'mebyazilim-visit-id';
-      let visitId = globalThis.crypto?.randomUUID?.();
-      let counted = false;
+      let visit = null;
       try {
-        visitId = sessionStorage.getItem(storageKey) || visitId;
-        if (visitId) sessionStorage.setItem(storageKey, visitId);
-        counted = sessionStorage.getItem(`${storageKey}-counted`) === '1';
-      } catch {
-        // The counter still works when browser storage is unavailable.
-      }
+        visit = globalThis.dailyVisit?.prepare(localStorage, new Date(), () => globalThis.crypto?.randomUUID?.());
+      } catch { /* Only display the count if local storage is unavailable. */ }
 
       try {
-        const recorded = !counted && visitId ? await fetch('/api/visits', {
+        const recorded = visit && !visit.counted ? await fetch('/api/visits', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ visitId }),
+          body: JSON.stringify({ visitId: visit.id }),
           signal: AbortSignal.timeout?.(3500)
         }).catch(() => null) : null;
         const response = recorded?.ok ? recorded : await fetch('/api/visits');
@@ -3313,7 +3308,7 @@
           }, { threshold: 0.5 });
           observer.observe(counter);
         }
-        if (recorded?.ok) sessionStorage.setItem(`${storageKey}-counted`, '1');
+        if (recorded?.ok) visit.markCounted();
       } catch {
         // Keep the footer card visible when the total cannot be loaded.
       }
