@@ -2600,18 +2600,62 @@
     .upcoming-status::before { content:'✦'; }
     @media(max-width:780px) { .upcoming-grid { grid-template-columns:1fr; } }
     #nasil-calisir a { color:#f3ce85; text-decoration:underline; text-underline-offset:3px; }
-    .install-warning { display:flex; align-items:flex-start; gap:16px; margin-top:18px; padding:22px; border:1px solid #736042; border-radius:16px; background:linear-gradient(125deg,#2c2a28,#112238 85%); color:#d9e3ef; }
-    .install-warning svg { flex:none; color:#f0c577; }
-    .install-warning div { min-width:0; }
-    .install-warning h3 { font-size:18px; color:#ffe0a4; line-height:1.35; }
-    .install-warning p,.install-warning details { margin:8px 0 0; font-size:14px; line-height:1.65; }
-    .install-warning summary { color:#f0c577; font-weight:650; cursor:pointer; padding:6px 0; }
-    .install-warning code { display:block; background:#081628; padding:12px; border-radius:8px; margin:12px 0; overflow-wrap:anywhere; white-space:pre-wrap; }
-    .install-warning details a { display:inline-block; margin-top:10px; }
+    #nasil-calisir .workflow-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+    #nasil-calisir .step-card { min-width:0; padding:22px 18px; }
+    #nasil-calisir .smart-step { border-color:#87683c; background:linear-gradient(145deg,#302b25,#10223b); }
+    .smart-step strong { color:#ffdf9c; }
+    #nasil-calisir .step-card strong { font-weight:650; }
+    @media(max-width:1080px) { #nasil-calisir .workflow-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media(max-width:620px) { #nasil-calisir .workflow-grid { grid-template-columns:1fr; } }
+    #sss .faq-list h3 { font-size:18px; line-height:1.4; color:#f3ce85; margin:18px 0 2px; }
+    #sss .faq-list h3:first-child { margin-top:0; }
+    #sss .faq-answer a { color:#f3ce85; text-decoration:underline; text-underline-offset:3px; }
+    #sss .faq-answer strong { color:#f2f6fa; }
+    #sss .faq-answer ul { padding-left:20px; list-style:disc; margin:10px 0 0; }
+    #sss .faq-answer li { margin:5px 0; }
+    #sss .faq-answer li::marker { color:#edc176; }
+    #sss .faq-answer code { display:block; background:#081628; padding:12px; border-radius:8px; margin:12px 0; overflow-wrap:anywhere; white-space:pre-wrap; }
+    #sss .faq-item { min-width:0; scroll-margin-top:110px; }
+    #sss .faq-chevron { flex:none; }
+    #sss .faq-question:focus-visible { outline:2px solid #efc777; outline-offset:-3px; }
+    @media(max-width:620px) { #sss .faq-question { padding:15px; font-size:15px; } #sss .faq-answer { padding:14px 15px; } }
     #avantajlar .bento-card { background:linear-gradient(125deg,#142a44,#0c1b30); }
     #avantajlar .bento-card:nth-child(2), #avantajlar .bento-card:nth-child(3) { background:linear-gradient(120deg,#12343d,#0d2031); }
     #avantajlar .bento-card:nth-child(2) .bento-icon, #avantajlar .bento-card:nth-child(3) .bento-icon { color:#99e8d1; border-color:#397168; background:#1c4148; }
-    @media(max-width:520px) { .install-warning { display:block; padding:17px; } .install-warning svg { margin-bottom:8px; } }
+    #urunler .gallery-selection { max-width:1080px; margin:auto; }
+    .gallery-selection .selection-label { color:#f3cc82; font-size:12px; letter-spacing:.16em; }
+    #urunler .tabs { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:8px; margin:18px 0; }
+    #urunler .tabs button { white-space:normal; line-height:1.3; min-width:0; min-height:46px; border:1px solid #364e68; border-radius:12px; color:#d2dfef; padding:9px 6px; font-size:14px; }
+    #urunler .tabs button[aria-pressed="true"] { background:#edc176; color:#0c1b2f; border-color:#edc176; box-shadow:none; }
+    #urunler .tabs button:hover { border-color:#f4ca7b; }
+    #selected-summary { display:grid; grid-template-columns:minmax(0,1fr) minmax(235px,28%); gap:24px; text-align:left; background:linear-gradient(115deg,#152e4b,#0c1a2f); }
+    #selected-summary .program-details { min-width:0; }
+    #selected-summary .summary-meta { display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+    #selected-summary #product { font-size:clamp(26px,3vw,37px); line-height:1.16; margin:14px 0 10px; text-wrap:balance; }
+    #selected-summary #desc { margin:0 0 18px; line-height:1.6; color:#ccdaea; }
+    #selected-summary .feature-pills { justify-content:flex-start; margin:0; }
+    #selected-summary .feature-pill { white-space:normal; text-align:left; }
+    #selected-summary .summary-actions { grid-column:1/-1; display:flex; justify-content:flex-start; flex-wrap:wrap; padding-top:20px; border-top:1px solid #354b66; gap:12px; }
+    #selected-summary button[hidden] { display:none; }
+    #selected-summary .team-panel { align-self:center; padding:20px 16px; border-radius:16px; background:#0a192c; border:1px solid #314b66; }
+    .team-panel h4 { margin:0 0 15px; font-size:12px; letter-spacing:.1em; color:#edc176; }
+    .team-panel ul { list-style:none; padding:0; margin:0; display:grid; gap:14px; }
+    .team-panel li { display:flex; align-items:center; gap:10px; color:#f2f6fb; font-size:14px; font-weight:600; }
+    .team-panel li span { display:grid; place-items:center; flex:none; width:36px; height:36px; font-size:12px; border-radius:50%; background:#223e5d; color:#bbddff; }
+    .team-panel li:nth-child(2) span { background:#154441; color:#9ce9d1; }
+    @media(max-width:920px) {
+      #urunler .tabs { grid-template-columns:repeat(3,minmax(0,1fr)); }
+      #selected-summary { grid-template-columns:1fr; gap:18px; }
+      .team-panel ul { grid-template-columns:repeat(auto-fit,minmax(195px,1fr)); }
+    }
+    @media(max-width:560px) {
+      #urunler .tabs { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      #selected-summary { padding:17px; grid-template-columns:minmax(0,1fr); }
+      #selected-summary .summary-actions > :is(a,button) { width:100%; white-space:normal; justify-content:center; }
+      #selected-summary .team-panel { padding:14px 12px; }
+      .team-panel ul { grid-template-columns:1fr; }
+      .team-panel li { font-size:13px; }
+    }
     .program-filters { display:flex; flex-wrap:wrap; gap:9px; margin:24px 0 20px; }
     .program-filters button {
       min-height:44px; padding:9px 17px; border-radius:25px; border:1px solid #425c79;
@@ -2956,12 +3000,18 @@
           <div class="tabs" aria-label="Program seçimi"></div>
 
           <div class="selected-summary" id="selected-summary" aria-live="polite">
-            <span class="version-pill" id="product-version">v1.0.21</span>
-            <h3 id="product"></h3>
-            <p id="desc"></p>
-            <div class="feature-pills" id="feature-pills"></div>
-            <div class="blueprint-banner" id="blueprint-banner" hidden>
-              <strong>Görev Yollukları Yol Haritası:</strong> Geçici ve sürekli görev yollukları için gündelik, konaklama ve yol masrafı hesaplama motoru ile resmî PDF cetvel çıktısı geliştirme aşamasındadır.
+            <div class="program-details">
+              <div class="summary-meta">
+                <span class="audience-label" id="program-audience"></span>
+                <span class="version-pill" id="product-version"></span>
+              </div>
+              <h3 id="product"></h3>
+              <p id="desc"></p>
+              <div class="feature-pills" id="feature-pills"></div>
+            </div>
+            <div class="team-panel">
+              <h4>YAZILIM EKİBİ</h4>
+              <ul id="program-team"></ul>
             </div>
             <div class="summary-actions">
               <a class="cta magnetic" id="download-cta" href="#indir">GitHub sürümünü indir <span aria-hidden="true">↗</span></a>
@@ -2987,7 +3037,7 @@
             HIZLI BAŞLANGIÇ REHBERİ
           </span>
           <h2>Windows’ta ilk kurulum</h2>
-          <p>İlk kurulumda bu üç adımı izleyin. Güncelleme yapıyorsanız önce mevcut kayıtlarınızı yedekleyin.</p>
+          <p>Tüm programlar için dört adım. Güncelleme yapıyorsanız önce kayıtlarınızı yedekleyin.</p>
         </div>
 
         <div class="workflow-grid">
@@ -2996,42 +3046,34 @@
               <span class="step-num">01.</span>
               <span class="step-tag">İndirme</span>
             </div>
-            <h3>Doğru paketi indirin</h3>
-            <p><a href="#indir">İndirmelerden</a> programınızı seçin. GitHub’da sürümün <strong>Assets</strong> bölümünü açın. Windows için yayımlanan <strong>.exe</strong> veya taşınabilir <strong>.zip</strong> dosyasını indirin. “Source code” bağlantıları kaynak kod içindir.</p>
+            <h3>Paketi indirin</h3>
+            <p><a href="#indir">Programınızı seçin</a> ve <strong>GitHub’da indir</strong> düğmesine basın. <strong>Assets</strong> altında programın .exe veya .zip dosyasını indirin.</p>
           </article>
-
           <article class="step-card">
             <div class="step-top">
               <span class="step-num">02.</span>
               <span class="step-tag">Kurulum</span>
             </div>
-            <h3>Programı hazırlayın</h3>
-            <p>Kurulum dosyasını açıp sihirbazdaki adımları izleyin. Taşınabilir ZIP indirdiyseniz sağ tıklayıp <strong>Tümünü ayıkla</strong> seçeneğini kullanın. Programı çıkardığınız klasörden açın.</p>
+            <h3>Dosyayı açın</h3>
+            <p>Kurulum dosyasını çift tıklayın. ZIP indirdiyseniz sağ tıklayıp <strong>Tümünü ayıkla</strong> seçeneğini kullanın. Uygulamayı çıkan klasörden açın.</p>
           </article>
-
-          <article class="step-card">
+          <article class="step-card smart-step">
             <div class="step-top">
               <span class="step-num">03.</span>
+              <span class="step-tag">SmartScreen</span>
+            </div>
+            <h3>Uyarı çıkarsa</h3>
+            <p>“Windows bilgisayarınızı korudu” ekranında <strong>Ek bilgi</strong> seçeneğine tıklayın. Kaynağı doğruladıysanız <strong>Yine de çalıştır</strong> düğmesine basın. Emin değilseniz durun.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-num">04.</span>
               <span class="step-tag">İlk açılış</span>
             </div>
-            <h3>İlk kaydı kontrol edin</h3>
-            <p>Önce kurum adını ve varsa yetkili bilgilerini girin. İşlem dönemini ve hesaplamada kullanılan oranları kontrol edin. İlk belgenizi kaynak evrakla karşılaştırın ve kayıt klasörünü doğrulayın.</p>
+            <h3>Ayarları kontrol edin</h3>
+            <p>Kurum bilgilerini girin. Varsa dönem ve oranları kontrol edin. İlk belgeyi kaynak evrakla karşılaştırın ve kayıt klasörünü doğrulayın.</p>
           </article>
         </div>
-        <aside class="install-warning" aria-labelledby="smart-heading">
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 22S4 18 4 11V5l8-3 8 3v6c0 7-8 11-8 11Z"/><path d="M12 7v6m0 2v2"/></svg>
-          <div>
-            <h3 id="smart-heading">Windows “Bilgisayarınızı korudu” uyarısı gösterirse</h3>
-            <p>Dijital imzası olmayan veya henüz yeterince tanınmayan dosyalar için Microsoft Defender SmartScreen uyarı verebilir. <strong>Ek bilgi</strong> bölümünden dosya adını ve yayımcıyı inceleyin. İndirdiğiniz dosyanın bu siteden ulaştığınız GitHub sürümüne ait olduğunu doğrulayın.</p>
-            <details>
-              <summary>Dosyayı nasıl doğrularım?</summary>
-              <p>GitHub sürümünde SHA-256 değeri veya SHA256SUMS.txt dosyası varsa PowerShell’de aşağıdaki komutu çalıştırın. Tırnak içindeki yolu indirdiğiniz dosyanın tam yoluyla değiştirin.</p>
-              <code>Get-FileHash -Algorithm SHA256 -LiteralPath "C:&#92;Dosyalar&#92;Kurulum.exe"</code>
-              <p>Hash sütunundaki değer, aynı dosya adı için yayımlanan değerle eşleşmelidir. Kaynağı doğrulayamıyorsanız, değerler farklıysa veya Windows tehdit bildiriyorsa dosyayı çalıştırmayın. Kurum kısıtlamalarında bilgi işlem biriminize başvurun. SmartScreen’i kapatmayın.</p>
-              <a href="https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation" target="_blank" rel="noopener noreferrer">Microsoft SmartScreen açıklaması ↗</a>
-            </details>
-          </div>
-        </aside>
       </section>
 
       <!-- 5. BÖLÜM: MİMARİ BENTO GRID ("NEDEN BU YAZILIMLAR?" / #avantajlar & #hakkinda) -->
@@ -3272,48 +3314,111 @@
             MERAK EDİLENLER
           </span>
           <h2>Sık Sorulan Sorular</h2>
-          <p>Okul yöneticileri, mutemetler ve idari personelin en sık sorduğu soruların yanıtları.</p>
+          <p>Program seçimi, kurulum, yedekleme ve güncelleme hakkında en çok merak edilenler.</p>
         </div>
 
         <div class="faq-list">
-          <details class="faq-item" open>
-            <summary class="faq-question">
-              <span>Programlar internet bağlantısı olmadan çalışır mı?</span>
-              <span class="faq-chevron" aria-hidden="true">+</span>
-            </summary>
-            <div class="faq-answer">
-              Evet. EDHS, DoğruFatura ve DoğruTemin tamamen yerel Windows masaüstü mimarisiyle geliştirilmiştir. İndirip bilgisayarınıza kurduktan sonra internet bağlantısına ihtiyaç duymadan tüm hesaplama ve çıktı işlemlerini anında gerçekleştirebilirsiniz.
-            </div>
-          </details>
-
+          <h3>Program seçimi</h3>
           <details class="faq-item">
             <summary class="faq-question">
-              <span>Öğretmen ve kurum verilerimiz harici bir sunucuya gönderiliyor mu?</span>
+              <span>Hangi programı indirmeliyim?</span>
               <span class="faq-chevron" aria-hidden="true">+</span>
             </summary>
-            <div class="faq-answer">
-              Hayır. Girdiğiniz öğretmen kimlik/IBAN bilgileri, okul hizmet numaraları, fatura kayıtları ve harcama belgeleri yalnızca kendi bilgisayarınızdaki yerel veri dosyalarında saklanır; üçüncü taraf bulut sunucularına aktarılmaz.
-            </div>
+            <div class="faq-answer"><a href="#indir">İndirmeler</a> bölümünde kurum türünüzü seçin. İşinize uygun programı aşağıdaki listeden bulabilirsiniz.
+<ul><li><strong>DoğruFatura</strong> ile fatura ve ödeme listeleri hazırlayın.</li><li><strong>Ek Ders Hakediş Sistemi (EDHS)</strong> ile ücretli öğretmenlerin hakedişlerini hesaplayın.</li><li><strong>TEHYS</strong> ile taşımalı eğitim hakedişlerini ve icmallerini hazırlayın.</li><li><strong>Görev Yolluğu Hesaplayıcısı (GYH)</strong> ile geçici ve sürekli görev yolluklarını hesaplayın.</li><li><strong>MTSK Hakediş Sistemi</strong> ile direksiyon sınavı görevlilerinin bordrolarını ve banka listesini oluşturun.</li><li><strong>DoğruTemin</strong> ile okul veya kurumunuzun doğrudan temin belgelerini hazırlayın.</li></ul></div>
           </details>
-
           <details class="faq-item">
             <summary class="faq-question">
-              <span>Yeni dönem katsayıları veya mevzuat güncellemeleri nasıl yapılıyor?</span>
+              <span>Telefonda veya tablette kullanabilir miyim?</span>
               <span class="faq-chevron" aria-hidden="true">+</span>
             </summary>
-            <div class="faq-answer">
-              Programların içindeki <em>Dönem Sabitleri</em> ve <em>Ayarlar</em> panellerinden yeni katsayıları doğrudan güncelleyebilirsiniz. Ayrıca yeni özellik ve mevzuat iyileştirmeleri yayınlandığında bu sayfadaki İndirmeler bölümünden güncel sürümü tek tıkla edinebilirsiniz.
-            </div>
+            <div class="faq-answer">Siteyi telefonda inceleyebilirsiniz. Masaüstü programlarını çalıştırmak için Windows 10 veya 11 yüklü bir bilgisayar kullanın. İndirmeden önce sürüm sayfasındaki sistem gereksinimlerini kontrol edin.</div>
           </details>
-
           <details class="faq-item">
             <summary class="faq-question">
-              <span>Kurumumuza özel uyarlama veya teknik destek alabilir miyiz?</span>
+              <span>İnternet bağlantısı gerekiyor mu?</span>
               <span class="faq-chevron" aria-hidden="true">+</span>
             </summary>
-            <div class="faq-answer">
-              Elbette. Sağ üstteki veya aşağıdaki <strong>WhatsApp İletişim</strong> düğmesi üzerinden doğrudan ulaşarak görüş, öneri ve kurum ihtiyaçlarınızı iletebilirsiniz.
-            </div>
+            <div class="faq-answer">Günlük hesaplama ve belge hazırlama işlemlerini bilgisayarınızda çevrimdışı yapabilirsiniz. İlk indirme, yeni sürümleri edinme ve çevrim içi destek için internet gerekir.</div>
+          </details>
+          <h3>İndirme ve kurulum</h3>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>GitHub’da hangi dosyaya tıklamalıyım?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Program kartındaki <strong>GitHub’da indir</strong> düğmesini seçin. Açılan sayfada <strong>Assets</strong> başlığını genişletin. Kurulum için Windows .exe dosyasını, taşınabilir sürüm için programın adını taşıyan .zip dosyasını indirin. “Source code” bağlantıları kaynak kodu içerir.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>EXE ve ZIP dosyalarını nasıl açarım?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Kurulum dosyasını çift tıklayın ve sihirbazdaki adımları izleyin. ZIP indirdiyseniz dosyaya sağ tıklayıp <strong>Tümünü ayıkla</strong> seçeneğine basın. Çıkarılan klasördeki uygulamayı açın. Klasördeki yardımcı dosyaları birlikte tutun.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>SmartScreen neden uyarı veriyor? “Yine de çalıştır” görünmüyorsa ne yapmalıyım?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Dijital imzası olmayan veya henüz yeterince tanınmayan uygulamalar için SmartScreen uyarı verebilir. <strong>Ek bilgi</strong> seçeneğinden dosya adını ve yayımcıyı inceleyin. Kurum politikası devam etmenizi engelliyorsa bilgi işlem biriminize başvurun. SmartScreen’i kapatmayın. Tehdit bildirimi alırsanız dosyayı çalıştırmayın. <a href="https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation" target="_blank" rel="noopener noreferrer">Microsoft’un açıklaması ↗</a></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>İndirdiğim dosyayı nasıl doğrularım?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Program kartından açılan GitHub sürümündeki dosya adıyla indirdiğiniz dosyayı karşılaştırın. Sürümde SHA-256 değeri veya <strong>SHA256SUMS.txt</strong> varsa PowerShell’de aşağıdaki komutu kullanın. Tırnak içindeki yolu kendi dosyanızın tam yoluyla değiştirin.<code>Get-FileHash -Algorithm SHA256 -LiteralPath "C:&#92;Dosyalar&#92;Kurulum.exe"</code>Hash sütunundaki değer, aynı dosya için yayımlanan değerle eşleşmelidir. Değerler farklıysa veya kaynaktan emin değilseniz dosyayı çalıştırmayın.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Program ilk açıldığında hangi bilgileri kontrol etmeliyim?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Kurum adını ve varsa yetkili bilgilerini girin. İşlem dönemini, oranları ve katsayıları kontrol edin. İlk belgeyi kaynak evrakla karşılaştırın ve hangi klasöre kaydedildiğini doğrulayın.</div>
+          </details>
+          <h3>Kayıtlar, güncelleme ve destek</h3>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Kayıtlarım nerede saklanıyor? Siteye gönderiliyor mu?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Masaüstü uygulamalarındaki personel, kurum ve işlem kayıtları bilgisayarınızda tutulur. Sitedeki iletişim ve yorum formları ayrı çalışır. Bu alanlarda kimlik, IBAN veya bordro bilgisi paylaşmayın.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Güncellemeden veya bilgisayar değiştirmeden önce ne yapmalıyım?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Varsa programın yedekleme seçeneğini kullanın. Yoksa programı kapatıp veri klasörünün tamamını kurumunuzun izin verdiği güvenli bir konuma kopyalayın. Yeni kurulumda eski kayıtları doğrulayana kadar yedeği saklayın. Kayıtlarınızı korumak istiyorsanız “Temiz kurulum” seçeneğini işaretlemeyin.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Yeni sürümü ve son değişiklikleri nasıl görebilirim?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer"><a href="#indir">Program kartındaki</a> <strong>Son değişiklikler</strong> bağlantısı sürüm numarasını, yayın tarihini ve notları açar. Kullandığınız sürümle karşılaştırın. Güncelleme gerekiyorsa kayıtlarınızı yedekleyip aynı karttaki GitHub bağlantısını kullanın.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Yeni dönemde vergi dilimleri ve katsayılar otomatik değişir mi?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Bu işlem programa ve sürüme göre değişir. Yıl veya dönem değiştiğinde ilgili ayarlar ekranındaki tutarları ve oranları güncel resmî değerlerle karşılaştırın. Dönem desteklenmiyorsa sürüm notlarını kontrol edin ve hesaplamayı onaylamadan önce destek alın.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Dosya aktarımında veya hesaplamada fark görürsem neyi kontrol etmeliyim?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Doğru dönem ve kurumu seçtiğinizi, kaynak dosyanın istenen biçimde olduğunu ve aynı işlemi iki kez eklemediğinizi kontrol edin. Hata bir satır veya sütun belirtiyorsa önce o hücreyi inceleyin. Fark açıklığa kavuşana kadar çıktıyı onaylamayın.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Teknik destek veya kuruma özel uyarlama için nasıl ulaşabilirim?</span>
+              <span class="faq-chevron" aria-hidden="true">+</span>
+            </summary>
+            <div class="faq-answer">Sayfadaki WhatsApp bağlantısını ya da <a class="feedback-trigger" href="#gorus-oneri">görüş ve öneri formunu</a> kullanın. Program adı, sürüm numarası, yaptığınız işlem ve hata metnini belirtin. Ekran görüntüsü gönderiyorsanız kişisel verileri ve kurum içi bilgileri gizleyin.</div>
           </details>
         </div>
 
@@ -3700,8 +3805,10 @@
         url: 'https://github.com/m-calimlier/DogruFatura/releases/latest',
         image: 'dogrufatura-gercek.png',
         fallbackKey: 'dogrufatura',
-        description: 'Fatura ve kurum bilgilerini kaydedin, KDV matrahı ve damga vergisi hesabını aynı ekranda tek fatura türüne kilitli ödeme listeleriyle takip edin.',
-        features: ['İl / ilçe millî eğitim müdürlüklerine yönelik', 'KDV & Damga Vergisi', 'Kurum Hizmet No Hafızası']
+        shortName: 'DoğruFatura',
+        team: ['Murat ÇALIMLIER'],
+        description: 'Faturaları kurum ve hizmet numarasıyla takip edin. KDV ve damga vergisi hesaplarını kontrol edip ödeme listesini hazırlayın.',
+        features: ['Fatura kaydı', 'Vergi kontrolü', 'Ödeme listesi']
       },
       {
         name: 'Ek Ders Hakediş Sistemi (EDHS)',
@@ -3710,8 +3817,10 @@
         url: 'https://github.com/m-calimlier/Ek-Ders-Hakedis-Sistemi/releases/latest',
         image: 'ek-ders-gercek.png',
         fallbackKey: 'edhs',
-        description: 'Ücretli öğretmen ve usta öğreticilerin bilgilerini, dönem sabitlerini ve aylık ders girişlerini tek ekrandan yönetin; kişisel bordro ve çıktıları hazırlayın.',
-        features: ['Millî eğitim müdürlüklerine yönelik', 'Temel Eğitim & DYK Modülleri', 'Anlık Önizleme & Kişisel Bordro']
+        shortName: 'Ek Ders',
+        team: ['Murat ÇALIMLIER'],
+        description: 'Ücretli öğretmenlerin aylık ders girişlerini yapın. Hakedişleri öğretmen bazında inceleyip kişisel bordroları hazırlayın.',
+        features: ['Öğretmen kartları', 'Temel Eğitim ve DYK', 'Kişisel bordro']
       },
       {
         name: 'DoğruTemin',
@@ -3722,8 +3831,10 @@
         url: 'https://github.com/m-calimlier/DogruTemin/releases/tag/v4.6.2',
         image: 'dogrutemin-gercek.png',
         fallbackKey: 'dogrutemin',
-        description: 'Mal ve hizmet kalemlerini, firma tekliflerini, onay belgelerini ve harcama tutanaklarını doğrudan temin sürecine uygun olarak bir arada yönetin.',
-        features: ['Okullara yönelik', 'Yaklaşık Maliyet & Teklif Kıyaslama', 'Resmî Piyasa Araştırma Çıktıları']
+        shortName: 'DoğruTemin',
+        team: ['Murat ÇALIMLIER'],
+        description: 'Alınacak mal veya hizmetleri listeleyin. Firma tekliflerini karşılaştırıp piyasa araştırması ve onay belgelerini hazırlayın.',
+        features: ['Yaklaşık maliyet', 'Teklif karşılaştırma', 'Onay belgeleri']
       },
       {
         name: 'Taşımalı Eğitim Hakediş Yönetim Sistemi (TEHYS)',
@@ -3732,8 +3843,10 @@
         url: 'https://github.com/m-calimlier/TEHYS/releases/tag/v1.0.5',
         image: 'tehys-gercek.png',
         fallbackKey: 'tehys',
-        description: 'Millî eğitim müdürlükleri için taşımalı eğitim hakediş hesaplama, icmal ve raporlama masaüstü programı. Yazılım ekibi: Murat ÇALIMLIER ve Aşkın KESKİNBALTA.',
-        features: ['Millî eğitim müdürlüklerine yönelik', 'Hakediş ve icmal işlemleri', 'Yazılım ekibi: Murat ÇALIMLIER ve Aşkın KESKİNBALTA']
+        shortName: 'TEHYS',
+        team: ['Aşkın KESKİNBALTA', 'Murat ÇALIMLIER'],
+        description: 'Taşımalı eğitimde taşıma ve rehber personel hizmetlerini ayrı izleyin. Kesintileri inceleyip hakediş ve icmal belgelerini hazırlayın.',
+        features: ['Taşıma ve rehber', 'Kesinti kontrolü', 'Hakediş ve icmal']
       },
       {
         name: 'Görev Yolluğu Hesaplayıcısı (GYH)',
@@ -3742,8 +3855,10 @@
         url: 'https://github.com/m-calimlier/Gorev-Yolluklari-Hesaplama-Sistemi/releases/tag/v1.0.2',
         image: 'gyh-gercek.png',
         fallbackKey: null,
-        description: 'Geçici ve sürekli görev yolluğunu mevzuat katsayılarıyla hesaplayın, yolculuk ve konaklama kalemlerini düzenli PDF cetveli olarak alın.',
-        features: ['Geçici & Sürekli Görev Yolluğu', 'Otomatik Gündelik & Yol Hesabı', 'PDF Hesap Cetveli']
+        shortName: 'Görev Yolluğu',
+        team: ['Murat ÇALIMLIER'],
+        description: 'Geçici ve sürekli görev yollukları için gündelik, ulaşım ve konaklama giderlerini hesaplayın. Giderleri kontrol edip hesap cetvelini PDF olarak alın.',
+        features: ['Geçici ve sürekli görev', 'Gündelik hesabı', 'PDF cetveli']
       },
       {
         name: 'MTSK Hakediş Sistemi',
@@ -3752,8 +3867,10 @@
         url: 'https://github.com/m-calimlier/MTSK/releases/tag/v1.0.0',
         image: 'mtsk-gercek.png',
         fallbackKey: null,
-        description: 'Direksiyon sınavı görevlerini atayın, iki sınavın hakedişlerini ayrı hesaplayın. Memur ve işçi bordrolarıyla ortak banka listesini PDF veya Excel olarak alın.',
-        features: ['Görevli ve ücret aktarımı', 'Toplu görev atama', 'Bordro ve banka listesi']
+        shortName: 'MTSK',
+        team: ['Murat ÇALIMLIER', 'Aşkın KESKİNBALTA'],
+        description: 'Direksiyon sınavı görevlerini topluca atayın. İki sınavın ödemelerini ayrı hesaplayın. Her sınav için memur ve işçi bordrolarını ayrı, banka listesini ortak hazırlayın.',
+        features: ['Görevli ve ücret aktarımı', 'Toplu görev atama', 'PDF ve Excel']
       }
     ];
 
@@ -4022,7 +4139,7 @@
     const productDescEl = document.querySelector('#desc');
     const productVersionEl = document.querySelector('#product-version');
     const featurePillsEl = document.querySelector('#feature-pills');
-    const blueprintBannerEl = document.querySelector('#blueprint-banner');
+    const teamList = document.querySelector('#program-team');
     const downloadCtaEl = document.querySelector('#download-cta');
     const inspectCtaEl = document.querySelector('#inspect-cta');
     const videoOpenEl = document.querySelector('#video-open');
@@ -4061,7 +4178,17 @@
         featurePillsEl.appendChild(pill);
       });
 
-      blueprintBannerEl.hidden = Boolean(item.url);
+      const audience = audienceOf(item);
+      document.querySelector('#selected-summary').dataset.audience = audience;
+      document.querySelector('#program-audience').textContent = audiences[audience].toLocaleUpperCase('tr-TR');
+      teamList.replaceChildren(...item.team.map(name => {
+        const person = document.createElement('li');
+        const initials = document.createElement('span');
+        initials.setAttribute('aria-hidden', 'true');
+        initials.textContent = name.split(' ').map(word => word[0]).join('');
+        person.append(initials, name);
+        return person;
+      }));
 
       if (item.url) {
         downloadCtaEl.href = item.url;
@@ -4098,7 +4225,9 @@
     programs.forEach((item, index) => {
       const tabBtn = document.createElement('button');
       tabBtn.type = 'button';
-      tabBtn.textContent = item.name;
+      tabBtn.textContent = item.shortName;
+      tabBtn.setAttribute('aria-label', item.name);
+      tabBtn.setAttribute('aria-controls', 'selected-summary');
       tabBtn.addEventListener('click', () => selectProgram(index));
       tabsContainer.appendChild(tabBtn);
 
