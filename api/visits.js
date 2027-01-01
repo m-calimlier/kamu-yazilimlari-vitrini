@@ -1,5 +1,7 @@
 const { get, put, BlobPreconditionFailedError } = require('@vercel/blob');
 const counterPath = 'visit-counter.json';
+// Site sahibinin belirlediği başlangıç değeri; doğrulanmış geçmiş ziyaret sayısı değildir.
+const minimumCount = 215;
 
 async function readCounter() {
   const blob = await get(counterPath, { access: 'private', useCache: false });
@@ -26,22 +28,23 @@ module.exports = async function visits(req, res) {
   try {
     if (req.method === 'GET') {
       const { count } = await readCounter();
-      return res.status(200).json({ count });
+      return res.status(200).json({ count: Math.max(count, minimumCount) });
     }
 
     const id = visitId.toLowerCase();
     for (let attempt = 0; attempt < 3; attempt += 1) {
       const { count, recentVisits, etag } = await readCounter();
-      if (recentVisits.includes(id)) return res.status(200).json({ count });
+      if (recentVisits.includes(id)) return res.status(200).json({ count: Math.max(count, minimumCount) });
 
-      const next = { count: count + 1, recentVisits: [...recentVisits.slice(-127), id] };
+      const next = { count: Math.max(count, minimumCount) + 1, recentVisits: [...recentVisits.slice(-127), id] };
       const options = { access: 'private', contentType: 'application/json', allowOverwrite: Boolean(etag) };
-      if (etag) options.ifMatch = etag;
+      // Blob GET may return a weak ETag (W/"..."); conditional writes require
+      // the corresponding strong object ETag. A mismatch still prevents writes.
+      if (etag) options.ifMatch = etag.replace(/^W\//i, '');
       try {
         await put(counterPath, JSON.stringify(next), options);
         return res.status(200).json({ count: next.count });
       } catch (error) {
-        console.error('Visit counter write failed', { errorName: error?.name, etag, attempt });
         // The initial write also needs a retry if another request created the file first.
         if (etag && !(error instanceof BlobPreconditionFailedError)) throw error;
       }
